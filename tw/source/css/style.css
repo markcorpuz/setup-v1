@@ -1,0 +1,33 @@
+@import "tailwindcss/base";
+
+@import "/setup-wp.css";
+
+@import "/gp/00-reset.css";
+@import "/gp/01-elements.css";
+@import "/gp/02-forms.css";
+@import "/gp/03-links.css";
+@import "/gp/04-alignments.css";
+@import "/gp/05-accessibility.css";
+@import "/gp/06-navigation.css";
+@import "/gp/07-dropdownmenus.css";
+@import "/gp/08-sidebarnavigation.css";
+@import "/gp/09-postnavigation.css";
+@import "/gp/10-header.css";
+@import "/gp/11-postcontent.css";
+@import "/gp/12-media.css";
+@import "/gp/13-captions.css";
+@import "/gp/14-galleries.css";
+@import "/gp/15-postloopblock.css";
+@import "/gp/16-widgets.css";
+@import "/gp/17-contentlayout.css";
+@import "/gp/18-onecontainer.css";
+@import "/gp/19-separatecontainers.css";
+@import "/gp/20-fullwidthcontent.css";
+@import "/gp/21-containedcontent.css";
+@import "/gp/22-sidebars.css";
+@import "/gp/23-footer.css";
+@import "/gp/24-featuredimages.css";
+@import "/gp/25-icons.css";
+@import "/gp/26-compatibility.css";
+@import "/gp/27-mobile.css";
+@import "/gp/28-breakpoint.css";
