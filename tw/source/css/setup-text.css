@@ -1,0 +1,73 @@
+.tiny3x {
+	@apply text-tiny3x;
+}
+
+.tiny2x {
+	@apply text-tiny2x;
+}
+
+.tiny {
+	@apply text-tiny;
+}
+
+.smaller {
+	@apply text-smaller;
+}
+
+.small,
+h6 {
+	@apply text-small;
+}
+
+.base {
+	@apply text-small mediumxscreen:text-base;
+}
+
+.main,
+h5 {
+	@apply text-base mediumxscreen:text-main;
+}
+
+.medium,
+h4 {
+	@apply text-main mediumxscreen:text-medium;
+}
+
+.medium2x,
+h3 {
+	@apply text-medium mediumxscreen:text-medium2x;
+}
+
+.medium3x {
+	@apply text-medium2x largexscreen:text-medium3x;
+}
+
+.medium4x {
+	@apply text-medium3x largexscreen:text-medium4x;
+}
+
+.large,
+h2 {
+	@apply text-medium2x smallscreen:text-medium3x mediumxscreen:text-medium4x largexscreen:text-large;
+}
+
+.larger,
+h1 {
+	@apply text-medium3x smallscreen:text-medium4x mediumxscreen:text-large largexscreen:text-larger;
+}
+
+.largest {
+	@apply text-medium4x smallscreen:text-large mediumxscreen:text-larger largexscreen:text-largest;
+}
+
+.huge {
+	@apply text-large smallscreen:text-larger mediumxscreen:text-largest largexscreen:text-huge;
+}
+
+.huge2x {
+	@apply text-larger smallscreen:text-largest mediumxscreen:text-huge largexscreen:text-huge2x;
+}
+
+.huge3x {
+	@apply text-largest smallscreen:text-huge mediumxscreen:text-huge2x largexscreen:text-huge3x;
+}

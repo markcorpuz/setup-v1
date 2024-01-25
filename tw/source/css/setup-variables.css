@@ -1,0 +1,137 @@
+:root {
+
+	--color-main: 				#555555;
+	--maindm: 					#f0f0f0;
+	--accent: 					#1e73be;
+	--accentdm: 				#d0e5f8;
+	--highlight: 				#4799e2;
+	--highlightdm: 				#f2f8fd;
+
+	--black: 					#000000;
+	--darkest: 					#0C0C0C;
+	--darker: 					#191919;
+	--dark: 					#333333;
+	--mid3x: 					#444444;
+	--mid2x: 					#555555;
+	--mid: 						#666666;
+	--light: 					#999999;
+	--lighter: 					#cccccc;
+	--lightest: 				#e5e5e5;
+	--lightest2x: 				#efefef;
+	--lightest3x: 				#f0f0f0;
+	--lightest4x: 				#f9f9f9;
+	--white: 					#ffffff;
+
+	--bg-body: 					#f5f5f5;		/* Body */
+	--bg-container: 			#f0f0f0;    /* Content */
+	--bg-sitecontent: 			white;
+	--bg-contentarea: 			transparent;
+	--bg-siteheader: 			#dddddd;
+	--bg-sitemain: 				#fdf1cb;
+	--bg-mainnavigation: 		transparent;	/* Primary Navigation */
+	--bg-post: 					transparent;
+	--bg-insidearticle: 		transparent;
+	--bg-sidebar: 				#fdf5e2;
+	--bg-sidebarwidget: 		transparent;	/* Sidebar Widgets */
+	--bg-sitefooter: 			transparent;
+	--bg-footerwidgets: 		transparent;	/* Footer Widgets */
+	--bg-siteinfo: 				transparent;    /* Footer Bar */
+
+	--font-main: 				-apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+	--weight-main: 				400;
+
+	--line-borderwidth: 		1px;
+
+	--size-entrytitle:			2.25rem;
+	--size-entrytitle-archive:	2rem;
+	--size-blockheading:		1.25rem;
+
+	--size-line:				0.063rem;
+	--size-line2x:				0.125rem;
+	--size-tiny3x: 				0.3125rem;
+	--size-tiny2x: 				0.5rem;
+	--size-tiny: 				0.625rem;
+	--size-smaller: 			0.75rem;
+	--size-small: 				0.875rem;
+	--size-base:				1rem;
+	--size-main:				1.125rem;
+	--size-medium:				1.25rem;
+	--size-medium2x:			1.5rem;
+	--size-medium3x:			1.875rem;
+	--size-medium4x:			2rem;
+	--size-large:				2.25rem;
+	--size-larger:				3rem;
+	--size-largest:				3.75rem;
+	--size-huge:				4.5rem;
+	--size-huge2x:				6rem;
+	--size-huge3x:				8rem;
+
+	--leading-tiny3x:			0.4rem;
+	--leading-tiny2x:			0.6rem;
+	--leading-tiny:				0.8rem;
+	--leading-smaller:			1rem;
+	--leading-small:			1.25rem;
+	--leading-base:				1.5rem;
+	--leading-main:				1.6rem;
+	--leading-medium:			1.75rem;
+	--leading-medium2x:			2rem;
+	--leading-medium3x:			2rem;
+	--leading-medium4x:			2.25rem;
+	--leading-large:			2.5rem;
+	--leading-larger:			3.25rem;
+	--leading-largest:			4rem;
+	--leading-huge:				4.5rem;
+	--leading-huge2x:			6rem;
+	--leading-huge3x:			8rem;
+
+	--width-sitecontainer:		67.5rem;		/* 1088px */
+
+	--width-tiny: 				20rem;			/* 320px */
+	--width-small: 				32rem;			/* 512px */
+	--width-medium: 			48rem;			/* 768px */
+	--width-mediumx: 			51rem;			/* 832px */
+	--width-large: 				64rem;			/* 1024px */
+	--width-largex: 			67.5rem;		/* 1088px */
+	--width-larger: 			71rem;			/* 1136px */
+	--width-largerx: 			75rem;			/* 1200px */
+
+	--width-edges: 				2rem;
+	--width-edges-2x: 			4rem;
+
+	--width-edges-medium: 		1.5rem;
+	--width-edges-medium2x: 	3rem;
+
+	--width-edges-small: 		1rem;
+	--width-edges-small2x: 		2rem;
+
+	--width-edges-larger: 		5.5rem;
+	--width-edges-larger2x: 	11rem;
+
+	--width-mobile: 			48rem;
+	--width-tablet: 			64rem;
+	--width-desktop: 			80rem;
+
+	--shadow-inner-top: inset 0px 100px 20px -100px rgba(0,0,0,0.15);
+	--shadow-inner-dark-top: inset 0px 100px 40px -100px rgba(0,0,0,0.25);
+	--shadow-inner-darker-top: inset 0px 100px 60px -100px rgba(0,0,0,0.5);
+	--shadow-inner-bottom: inset 0px -100px 20px -100px rgba(0,0,0,0.15);
+	--shadow-inner-dark-bottom: inset 0px -100px 40px -100px rgba(0,0,0,0.25);
+	--shadow-inner-darker-bottom: inset 0px -100px 60px -100px rgba(0,0,0,0.5);
+
+	--shadow-outer-lighter: 2px 2px 4px 0px rgba(0,0,0,0.15);
+	--shadow-outer-light: 3px 3px 8px 0px rgba(0,0,0,0.15);
+	--shadow-outer: 5px 5px 20px 0px rgba(0,0,0,0.25);
+	--shadow-outer-dark: 5px 5px 20px 0px rgba(0,0,0,0.5);
+	--shadow-outer-darker: 5px 5px 20px 0px rgba(0,0,0,0.75);
+
+	--shadow-edge-top: 0 -8px 6px -6px rgba(0,0,0,0.25);
+	--shadow-edge-dark-top: 0 -8px 6px -6px rgba(0,0,0,0.5);
+	--shadow-edge-darker-top: 0 -8px 6px -6px rgba(0,0,0,0.75);
+
+	--shadow-edge-bottom: 0 8px 6px -6px rgba(0,0,0,0.25);
+	--shadow-edge-dark-bottom: 0 8px 6px -6px rgba(0,0,0,0.5);
+	--shadow-edge-darker-bottom: 0 8px 6px -6px rgba(0,0,0,0.75);
+
+	--shadow-floater: 0px 0px 60px 0px rgba(85,85,85,0.12);
+
+}

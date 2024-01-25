@@ -1,0 +1,111 @@
+/*--------------------------------------------------------------
+# Post Content
+--------------------------------------------------------------*/
+.sticky {
+	display: block;
+}
+
+.posted-on .updated,
+.entry-header .gp-icon {
+	display: none;
+}
+
+.byline,
+.single .byline,
+.group-blog .byline,
+.entry-header .cat-links,
+.entry-header .tags-links,
+.entry-header .comments-link {
+	display: inline;
+}
+
+footer.entry-meta .byline,
+footer.entry-meta .posted-on {
+	display: block;
+}
+
+.page-content:not(:first-child),
+.entry-content:not(:first-child),
+.entry-summary:not(:first-child) {
+	margin-top: 2em;
+}
+
+.page-links {
+	clear: both;
+	margin: 0 0 1.5em;
+}
+
+.blog .format-status .entry-title,
+.archive .format-status .entry-title,
+.blog .format-aside .entry-header,
+.archive .format-aside .entry-header,
+.blog .format-status .entry-header,
+.archive .format-status .entry-header,
+.blog .format-status .entry-meta,
+.archive .format-status .entry-meta {
+	display: none;
+}
+
+.blog .format-aside .entry-content,
+.archive .format-aside .entry-content,
+.blog .format-status .entry-content,
+.archive .format-status .entry-content {
+	margin-top: 0;
+}
+
+.blog .format-status .entry-content p:last-child,
+.archive .format-status .entry-content p:last-child {
+	margin-bottom: 0;
+}
+
+.site-content,
+.entry-header {
+	word-wrap: break-word;
+}
+
+.entry-title {
+	@apply text-medium2x smallscreen:text-medium3x mediumxscreen:text-medium4x largexscreen:text-large;
+	margin-bottom: 0;
+}
+
+	.blog .entry-title {
+		@apply text-medium3x largexscreen:text-medium4x;
+	}
+
+.author .page-header .page-title {
+	display: flex;
+	align-items: center;
+}
+
+.author .page-header .avatar {
+	margin-right: 20px;
+}
+
+.page-header > *:last-child,
+.page-header .author-info > *:last-child {
+	margin-bottom: 0;
+}
+
+.entry-meta {
+	@apply text-smaller;
+	margin-top: .5em;
+	line-height: 1.5;
+}
+
+footer.entry-meta {
+	margin-top: 2em;
+}
+
+.cat-links,
+.tags-links,
+.comments-link {
+	display: block;
+}
+
+.taxonomy-description p:last-child,
+.read-more-container,
+.page-content > p:last-child,
+.entry-content > p:last-child,
+.entry-summary > p:last-child {
+	margin-bottom: 0;
+}
