@@ -1,0 +1,44 @@
+.thinnest {
+	font-weight: 100;
+}
+
+.thinner {
+	font-weight: 200;
+}
+
+.thin,
+.thinnest > strong {
+	font-weight: 300;
+}
+
+.fit,
+.thinner > strong {
+	font-weight: 400;
+}
+
+.thick,
+.thin > strong {
+	font-weight: 500;
+}
+
+.semibold,
+.fit > strong {
+	font-weight: 600;
+}
+
+.bold,
+.thick > strong {
+	font-weight: 700;
+}
+
+.extrabold,
+.bold > strong,
+.semibold > strong {
+	font-weight: 800;
+}
+
+.boldest,
+.extrabold > strong,
+.boldest > strong {
+	font-weight: 900;
+}

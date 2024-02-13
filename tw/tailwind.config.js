@@ -54,6 +54,9 @@ module.exports =
       borderRadius: {},
       spacing: {  
         'zero':               '0',                          // 0
+        'px':                 '1px',                        // 1px
+        'line':               'var(--size-line)',           // 1px
+        'line2x':             'var(--size-line2x)',         // 2px
         'tiny3x':             'var(--size-tiny3x)',         // 5px
         'tiny2x':             'var(--size-tiny2x)',         // 8px
         'tiny':               'var(--size-tiny)',           // 10px

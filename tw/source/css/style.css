@@ -34,3 +34,7 @@
 @import "/gp/28-breakpoint.css";
 
 @import "setup-text.css";
+@import "setup-weight.css";
+@import "setup-lead.css";
+@import "setup-space.css";
+@import "setup-grid.css";

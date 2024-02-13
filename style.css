@@ -177,22 +177,26 @@ textarea {
 	--white: 					#ffffff;
 
 	--bg-body: 					#f5f5f5;		/* Body */
-	--bg-container: 			#f0f0f0;    /* Content */
+	--bg-container: 			#f0f0f0;    	/* Content */
 	--bg-sitecontent: 			white;
 	--bg-contentarea: 			transparent;
-	--bg-siteheader: 			#dddddd;
-	--bg-sitemain: 				#fdf1cb;
+	--bg-siteheader: 			#ffffff;
+	--bg-sitemain: 				white;
 	--bg-mainnavigation: 		transparent;	/* Primary Navigation */
 	--bg-post: 					transparent;
 	--bg-insidearticle: 		transparent;
-	--bg-sidebar: 				#fdf5e2;
+	--bg-sidebar: 				transparent;
 	--bg-sidebarwidget: 		transparent;	/* Sidebar Widgets */
 	--bg-sitefooter: 			transparent;
 	--bg-footerwidgets: 		transparent;	/* Footer Widgets */
 	--bg-siteinfo: 				transparent;    /* Footer Bar */
 
-	--font-main: 				-apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+	--font-serif: 				Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Times, Source Serif Pro, serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+	--font-sansserif: 			-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif;
+
+	--font-main: 				-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif;
 	--weight-main: 				400;
+	--letters-main:				-0.025em;
 
 	--line-borderwidth: 		1px;
 
@@ -238,14 +242,19 @@ textarea {
 	--leading-huge2x:			6rem;
 	--leading-huge3x:			8rem;
 
-	--width-sitecontainer:		67.5rem;		/* 1088px */
+	--width-sitecontainer:		68rem;			/* 1088px */
+	--width-bothsidebars:		89.5rem;		/* 1432px */
+	--width-bothsidebars-px:	1432px;
 
 	--width-tiny: 				20rem;			/* 320px */
 	--width-small: 				32rem;			/* 512px */
+	--width-smallx: 			36rem;			/* 576px */
 	--width-medium: 			48rem;			/* 768px */
-	--width-mediumx: 			51rem;			/* 832px */
+	--width-mediumx: 			52rem;			/* 832px */
+	--width-mediumx-px:			832px;
 	--width-large: 				64rem;			/* 1024px */
-	--width-largex: 			67.5rem;		/* 1088px */
+	--width-largex: 			68rem;			/* 1088px */
+	--width-largex-px:			1088px;
 	--width-larger: 			71rem;			/* 1136px */
 	--width-largerx: 			75rem;			/* 1200px */
 
@@ -303,6 +312,7 @@ textarea {
 	font-size: var(--size-main);
 	font-weight: var(--weight-main);
 	line-height: var(--leading-main);
+	letter-spacing: var(--letters-main);
 	text-transform: none;
 }
 
@@ -397,7 +407,7 @@ h1 {
 	line-height: var(--leading-larger);
 	font-weight: var(--weight-main);
 	text-transform: none;
-	margin-bottom: 1.2em;
+	margin-bottom: 1.5em;
 }
 
 h2 {
@@ -405,7 +415,7 @@ h2 {
 	line-height: var(--leading-large);
 	font-weight: var(--weight-main);
 	text-transform: none;
-	margin-bottom: 1.3em;
+	margin-bottom: 1.5em;
 }
 
 h3 {
@@ -413,7 +423,7 @@ h3 {
 	line-height: var(--leading-medium2x);
 	font-weight: var(--weight-main);
 	text-transform: none;
-	margin-bottom: 1.4em;
+	margin-bottom: 1.5em;
 }
 
 h4 {
@@ -962,7 +972,7 @@ nav ul ul .menu-item-has-children .dropdown-menu-toggle,
 }
 
 .inside-header {
-	padding: 1.5rem 2rem;
+	padding: 0.8rem 2rem;
 }
 
 .main-title {
@@ -2210,5 +2220,905 @@ h1 {
     font-size: var(--size-huge3x);
     line-height: var(--leading-huge3x);
   }
+}
+
+.thinnest {
+	font-weight: 100;
+}
+
+.thinner {
+	font-weight: 200;
+}
+
+.thin,
+.thinnest > strong {
+	font-weight: 300;
+}
+
+.fit,
+.thinner > strong {
+	font-weight: 400;
+}
+
+.thick,
+.thin > strong {
+	font-weight: 500;
+}
+
+.semibold,
+.fit > strong {
+	font-weight: 600;
+}
+
+.bold,
+.thick > strong {
+	font-weight: 700;
+}
+
+.extrabold,
+.bold > strong,
+.semibold > strong {
+	font-weight: 800;
+}
+
+.boldest,
+.extrabold > strong,
+.boldest > strong {
+	font-weight: 900;
+}
+
+.lead-px {
+  margin-top: 1px;
+}
+
+.lead-line {
+  margin-top: var(--size-line);
+}
+
+.lead-line2x {
+  margin-top: var(--size-line2x);
+}
+
+.lead-tiny3x {
+  margin-top: var(--size-tiny3x);
+}
+
+.lead-tiny2x {
+  margin-top: var(--size-tiny2x);
+}
+
+.lead-tiny {
+  margin-top: var(--size-tiny);
+}
+
+.lead-smaller {
+  margin-top: var(--size-smaller);
+}
+
+.lead-small {
+  margin-top: var(--size-small);
+}
+
+.lead-base {
+  margin-top: var(--size-base);
+}
+
+.lead-main {
+  margin-top: var(--size-main);
+}
+
+.lead {
+  margin-top: var(--size-main);
+}
+
+.lead-medium {
+  margin-top: var(--size-medium);
+}
+
+.lead-medium2x {
+  margin-top: var(--size-medium2x);
+}
+
+.lead-medium3x {
+  margin-top: var(--size-medium3x);
+}
+
+.lead-medium4x {
+  margin-top: var(--size-medium4x);
+}
+
+.lead-large {
+  margin-top: var(--size-large);
+}
+
+.lead-larger {
+  margin-top: var(--size-larger);
+}
+
+.lead-largest {
+  margin-top: var(--size-largest);
+}
+
+.lead-huge {
+  margin-top: var(--size-huge);
+}
+
+.lead-huge2x {
+  margin-top: var(--size-huge2x);
+}
+
+.lead-huge3x {
+  margin-top: var(--size-huge3x);
+}
+
+.nolead {
+  margin-top: 0px;
+}
+
+.space-px {
+  margin-bottom: 1px;
+}
+
+.space-line {
+  margin-bottom: var(--size-line);
+}
+
+.space-line2x {
+  margin-bottom: var(--size-line2x);
+}
+
+.space-tiny3x {
+  margin-bottom: var(--size-tiny3x);
+}
+
+.space-tiny2x {
+  margin-bottom: var(--size-tiny2x);
+}
+
+.space-tiny {
+  margin-bottom: var(--size-tiny);
+}
+
+.space-smaller {
+  margin-bottom: var(--size-smaller);
+}
+
+.space-small {
+  margin-bottom: var(--size-small);
+}
+
+.space-base {
+  margin-bottom: var(--size-base);
+}
+
+.space-main {
+  margin-bottom: var(--size-main);
+}
+
+.space {
+  margin-bottom: var(--size-main);
+}
+
+.space-medium {
+  margin-bottom: var(--size-medium);
+}
+
+.space-medium2x {
+  margin-bottom: var(--size-medium2x);
+}
+
+.space-medium3x {
+  margin-bottom: var(--size-medium3x);
+}
+
+.space-medium4x {
+  margin-bottom: var(--size-medium4x);
+}
+
+.space-large {
+  margin-bottom: var(--size-large);
+}
+
+.space-larger {
+  margin-bottom: var(--size-larger);
+}
+
+.space-largest {
+  margin-bottom: var(--size-largest);
+}
+
+.space-huge {
+  margin-bottom: var(--size-huge);
+}
+
+.space-huge2x {
+  margin-bottom: var(--size-huge2x);
+}
+
+.space-huge3x {
+  margin-bottom: var(--size-huge3x);
+}
+
+.nospace {
+  margin-bottom: 0px;
+}
+
+.grid-2columns,
+.grid-3columns,
+.grid-4columns,
+.grid-5columns,
+.grid-6columns,
+.grid-7columns,
+.grid-8columns,
+.grid-9columns,
+.grid-2columns > .wp-block-group__inner-container,
+.grid-3columns > .wp-block-group__inner-container,
+.grid-4columns > .wp-block-group__inner-container,
+.grid-5columns > .wp-block-group__inner-container,
+.grid-6columns > .wp-block-group__inner-container,
+.grid-7columns > .wp-block-group__inner-container,
+.grid-8columns > .wp-block-group__inner-container,
+.grid-9columns > .wp-block-group__inner-container {
+  display: grid;
+}
+
+.grid-2columns.wp-block-group,
+.grid-3columns.wp-block-group,
+.grid-4columns.wp-block-group,
+.grid-5columns.wp-block-group,
+.grid-6columns.wp-block-group,
+.grid-7columns.wp-block-group,
+.grid-8columns.wp-block-group,
+.grid-9columns.wp-block-group {
+	display: block;
+}
+
+.grid-gap,
+.grid-gap > .wp-block-group__inner-container {
+  gap: var(--size-main);
+}
+
+.grid-gap-medium,
+	.grid-gap-medium > .wp-block-group__inner-container {
+  gap: var(--size-medium);
+}
+
+.grid-gap-medium2x,
+	.grid-gap-medium2x > .wp-block-group__inner-container {
+  gap: var(--size-medium2x);
+}
+
+.grid-gap-medium3x,
+	.grid-gap-medium3x > .wp-block-group__inner-container {
+  gap: var(--size-medium3x);
+}
+
+.grid-gap-medium4x,
+	.grid-gap-medium4x > .wp-block-group__inner-container {
+  gap: var(--size-medium4x);
+}
+
+.grid-gap-large,
+	.grid-gap-large > .wp-block-group__inner-container {
+  gap: var(--size-large);
+}
+
+.grid-gap-larger,
+	.grid-gap-larger > .wp-block-group__inner-container {
+  gap: var(--size-larger);
+}
+
+.grid-row-gap,
+.grid-row-gap > .wp-block-group__inner-container {
+  row-gap: var(--size-main);
+}
+
+.grid-row-gap-medium,
+	.grid-row-gap-medium > .wp-block-group__inner-container {
+  row-gap: var(--size-medium);
+}
+
+.grid-row-gap-medium2x,
+	.grid-row-gap-medium2x > .wp-block-group__inner-container {
+  row-gap: var(--size-medium2x);
+}
+
+.grid-row-gap-medium3x,
+	.grid-row-gap-medium3x > .wp-block-group__inner-container {
+  row-gap: var(--size-medium3x);
+}
+
+.grid-row-gap-medium4x,
+	.grid-row-gap-medium4x > .wp-block-group__inner-container {
+  row-gap: var(--size-medium4x);
+}
+
+.grid-row-gap-large,
+	.grid-row-gap-large > .wp-block-group__inner-container {
+  row-gap: var(--size-large);
+}
+
+.grid-row-gap-larger,
+	.grid-row-gap-larger > .wp-block-group__inner-container {
+  row-gap: var(--size-larger);
+}
+
+.grid-column-gap,
+.grid-column-gap > .wp-block-group__inner-container {
+  -moz-column-gap: var(--size-main);
+  column-gap: var(--size-main);
+}
+
+.grid-column-gap-medium,
+	.grid-column-gap-medium > .wp-block-group__inner-container {
+  -moz-column-gap: var(--size-medium);
+  column-gap: var(--size-medium);
+}
+
+.grid-column-gap-medium2x,
+	.grid-column-gap-medium2x > .wp-block-group__inner-container {
+  -moz-column-gap: var(--size-medium2x);
+  column-gap: var(--size-medium2x);
+}
+
+.grid-column-gap-medium3x,
+	.grid-column-gap-medium3x > .wp-block-group__inner-container {
+  -moz-column-gap: var(--size-medium3x);
+  column-gap: var(--size-medium3x);
+}
+
+.grid-column-gap-medium4x,
+	.grid-column-gap-medium4x > .wp-block-group__inner-container {
+  -moz-column-gap: var(--size-medium4x);
+  column-gap: var(--size-medium4x);
+}
+
+.grid-column-gap-large,
+	.grid-column-gap-large > .wp-block-group__inner-container {
+  -moz-column-gap: var(--size-large);
+  column-gap: var(--size-large);
+}
+
+.grid-column-gap-larger,
+	.grid-column-gap-larger > .wp-block-group__inner-container {
+  -moz-column-gap: var(--size-larger);
+  column-gap: var(--size-larger);
+}
+
+.grid-2columns,
+.grid-2columns > .wp-block-group__inner-container {
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-3columns,
+.grid-3columns > .wp-block-group__inner-container {
+	grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-4columns,
+.grid-4columns > .wp-block-group__inner-container {
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-5columns,
+.grid-5columns > .wp-block-group__inner-container {
+	grid-template-columns: repeat(5, 1fr);
+}
+
+.grid-6columns,
+.grid-6columns > .wp-block-group__inner-container {
+	grid-template-columns: repeat(6, 1fr);
+}
+
+.grid-7columns,
+.grid-7columns > .wp-block-group__inner-container {
+	grid-template-columns: repeat(7, 1fr);
+}
+
+.grid-8columns,
+.grid-8columns > .wp-block-group__inner-container {
+	grid-template-columns: repeat(8, 1fr);
+}
+
+.grid-9columns,
+.grid-9columns > .wp-block-group__inner-container {
+	grid-template-columns: repeat(9, 1fr);
+}
+
+.grid-column-span-9,
+.grid-column-span-8,
+.grid-column-span-7,
+.grid-column-span-6,
+.grid-column-span-5,
+.grid-column-span-4,
+.grid-column-span-3,
+.grid-column-span-2,
+.grid-column-span-9 > .wp-block-group__inner-container,
+.grid-column-span-8 > .wp-block-group__inner-container,
+.grid-column-span-7 > .wp-block-group__inner-container,
+.grid-column-span-6 > .wp-block-group__inner-container,
+.grid-column-span-5 > .wp-block-group__inner-container,
+.grid-column-span-4 > .wp-block-group__inner-container,
+.grid-column-span-3 > .wp-block-group__inner-container,
+.grid-column-span-2 > .wp-block-group__inner-container {
+	grid-column: span 1;
+}
+
+@media (min-width: 832px) {
+
+	.grid-column-span-9,
+	.grid-column-span-9 > .wp-block-group__inner-container {
+		grid-column: span 9;
+	}
+	.grid-column-span-8,
+	.grid-column-span-8 > .wp-block-group__inner-container {
+		grid-column: span 8;
+	}
+	.grid-column-span-7,
+	.grid-column-span-7 > .wp-block-group__inner-container {
+		grid-column: span 7;
+	}
+	.grid-column-span-6,
+	.grid-column-span-6 > .wp-block-group__inner-container {
+		grid-column: span 6;
+	}
+	.grid-column-span-5,
+	.grid-column-span-5 > .wp-block-group__inner-container {
+		grid-column: span 5;
+	}
+	.grid-column-span-4,
+	.grid-column-span-4 > .wp-block-group__inner-container {
+		grid-column: span 4;
+	}
+	.grid-column-span-3,
+	.grid-column-span-3 > .wp-block-group__inner-container {
+		grid-column: span 3;
+	}
+	.grid-column-span-2,
+	.grid-column-span-2 > .wp-block-group__inner-container {
+		grid-column: span 2;
+	}
+
+}
+
+.grid-941,
+.grid-841,
+.grid-741,
+.grid-641,
+.grid-541,
+.grid-441,
+.grid-341,
+.grid-41,
+.grid-931,
+.grid-831,
+.grid-731,
+.grid-631,
+.grid-531,
+.grid-431,
+.grid-331,
+.grid-31,
+.grid-921,
+.grid-821,
+.grid-721,
+.grid-621,
+.grid-521,
+.grid-421,
+.grid-321,
+.grid-311,
+.grid-221,
+.grid-211,
+.grid-21,
+.grid-941 > .wp-block-group__inner-container,
+.grid-841 > .wp-block-group__inner-container,
+.grid-741 > .wp-block-group__inner-container,
+.grid-641 > .wp-block-group__inner-container,
+.grid-541 > .wp-block-group__inner-container,
+.grid-441 > .wp-block-group__inner-container,
+.grid-341 > .wp-block-group__inner-container,
+.grid-41 > .wp-block-group__inner-container,
+.grid-931 > .wp-block-group__inner-container,
+.grid-831 > .wp-block-group__inner-container,
+.grid-731 > .wp-block-group__inner-container,
+.grid-631 > .wp-block-group__inner-container,
+.grid-531 > .wp-block-group__inner-container,
+.grid-431 > .wp-block-group__inner-container,
+.grid-331 > .wp-block-group__inner-container,
+.grid-31 > .wp-block-group__inner-container,
+.grid-921 > .wp-block-group__inner-container,
+.grid-821 > .wp-block-group__inner-container,
+.grid-721 > .wp-block-group__inner-container,
+.grid-621 > .wp-block-group__inner-container,
+.grid-521 > .wp-block-group__inner-container,
+.grid-421 > .wp-block-group__inner-container,
+.grid-321 > .wp-block-group__inner-container,
+.grid-311 > .wp-block-group__inner-container,
+.grid-221 > .wp-block-group__inner-container,
+.grid-211 > .wp-block-group__inner-container,
+.grid-21 > .wp-block-group__inner-container {
+	grid-template-columns: 1fr;
+}
+
+.grid-942,
+.grid-842,
+.grid-742,
+.grid-642,
+.grid-542,
+.grid-442,
+.grid-342,
+.grid-42,
+.grid-932,
+.grid-832,
+.grid-732,
+.grid-632,
+.grid-532,
+.grid-432,
+.grid-332,
+.grid-32,
+.grid-922,
+.grid-822,
+.grid-722,
+.grid-622,
+.grid-522,
+.grid-422,
+.grid-422,
+.grid-322,
+.grid-942 > .wp-block-group__inner-container,
+.grid-842 > .wp-block-group__inner-container,
+.grid-742 > .wp-block-group__inner-container,
+.grid-642 > .wp-block-group__inner-container,
+.grid-542 > .wp-block-group__inner-container,
+.grid-442 > .wp-block-group__inner-container,
+.grid-342 > .wp-block-group__inner-container,
+.grid-42 > .wp-block-group__inner-container,
+.grid-932 > .wp-block-group__inner-container,
+.grid-832 > .wp-block-group__inner-container,
+.grid-732 > .wp-block-group__inner-container,
+.grid-632 > .wp-block-group__inner-container,
+.grid-532 > .wp-block-group__inner-container,
+.grid-432 > .wp-block-group__inner-container,
+.grid-332 > .wp-block-group__inner-container,
+.grid-32 > .wp-block-group__inner-container,
+.grid-922 > .wp-block-group__inner-container,
+.grid-822 > .wp-block-group__inner-container,
+.grid-722 > .wp-block-group__inner-container,
+.grid-622 > .wp-block-group__inner-container,
+.grid-522 > .wp-block-group__inner-container,
+.grid-422 > .wp-block-group__inner-container,
+.grid-422 > .wp-block-group__inner-container,
+.grid-322 > .wp-block-group__inner-container {
+	grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 512px) {
+
+	.grid-941,
+	.grid-841,
+	.grid-741,
+	.grid-641,
+	.grid-541,
+	.grid-441,
+	.grid-341,
+	.grid-41,
+	.grid-942,
+	.grid-842,
+	.grid-742,
+	.grid-642,
+	.grid-542,
+	.grid-442,
+	.grid-342,
+	.grid-42,
+	.grid-941 > .wp-block-group__inner-container,
+	.grid-841 > .wp-block-group__inner-container,
+	.grid-741 > .wp-block-group__inner-container,
+	.grid-641 > .wp-block-group__inner-container,
+	.grid-541 > .wp-block-group__inner-container,
+	.grid-441 > .wp-block-group__inner-container,
+	.grid-341 > .wp-block-group__inner-container,
+	.grid-41 > .wp-block-group__inner-container,
+	.grid-942 > .wp-block-group__inner-container,
+	.grid-842 > .wp-block-group__inner-container,
+	.grid-742 > .wp-block-group__inner-container,
+	.grid-642 > .wp-block-group__inner-container,
+	.grid-542 > .wp-block-group__inner-container,
+	.grid-442 > .wp-block-group__inner-container,
+	.grid-342 > .wp-block-group__inner-container,
+	.grid-42 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.grid-931,
+	.grid-831,
+	.grid-731,
+	.grid-631,
+	.grid-531,
+	.grid-431,
+	.grid-331,
+	.grid-31,
+	.grid-932,
+	.grid-832,
+	.grid-732,
+	.grid-632,
+	.grid-532,
+	.grid-432,
+	.grid-332,
+	.grid-32,
+	.grid-931 > .wp-block-group__inner-container,
+	.grid-831 > .wp-block-group__inner-container,
+	.grid-731 > .wp-block-group__inner-container,
+	.grid-631 > .wp-block-group__inner-container,
+	.grid-531 > .wp-block-group__inner-container,
+	.grid-431 > .wp-block-group__inner-container,
+	.grid-331 > .wp-block-group__inner-container,
+	.grid-31 > .wp-block-group__inner-container,
+	.grid-932 > .wp-block-group__inner-container,
+	.grid-832 > .wp-block-group__inner-container,
+	.grid-732 > .wp-block-group__inner-container,
+	.grid-632 > .wp-block-group__inner-container,
+	.grid-532 > .wp-block-group__inner-container,
+	.grid-432 > .wp-block-group__inner-container,
+	.grid-332 > .wp-block-group__inner-container,
+	.grid-32 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.grid-921,
+	.grid-821,
+	.grid-721,
+	.grid-621,
+	.grid-521,
+	.grid-421,
+	.grid-321,
+	.grid-221,
+	.grid-21,
+	.grid-922,
+	.grid-822,
+	.grid-722,
+	.grid-622,
+	.grid-522,
+	.grid-422,
+	.grid-322,
+	.grid-921 > .wp-block-group__inner-container,
+	.grid-821 > .wp-block-group__inner-container,
+	.grid-721 > .wp-block-group__inner-container,
+	.grid-621 > .wp-block-group__inner-container,
+	.grid-521 > .wp-block-group__inner-container,
+	.grid-421 > .wp-block-group__inner-container,
+	.grid-321 > .wp-block-group__inner-container,
+	.grid-221 > .wp-block-group__inner-container,
+	.grid-21 > .wp-block-group__inner-container,
+	.grid-922 > .wp-block-group__inner-container,
+	.grid-822 > .wp-block-group__inner-container,
+	.grid-722 > .wp-block-group__inner-container,
+	.grid-622 > .wp-block-group__inner-container,
+	.grid-522 > .wp-block-group__inner-container,
+	.grid-422 > .wp-block-group__inner-container,
+	.grid-322 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.grid-311,
+	.grid-211,
+	.grid-311 > .wp-block-group__inner-container,
+	.grid-211 > .wp-block-group__inner-container {
+		grid-template-columns: 1fr;
+	}
+
+}
+
+@media (min-width: 832px) {
+
+	.grid-942,
+	.grid-941,
+	.grid-932,
+	.grid-931,
+	.grid-922,
+	.grid-921,
+	.grid-942 > .wp-block-group__inner-container,
+	.grid-941 > .wp-block-group__inner-container,
+	.grid-932 > .wp-block-group__inner-container,
+	.grid-931 > .wp-block-group__inner-container,
+	.grid-922 > .wp-block-group__inner-container,
+	.grid-921 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(9, 1fr);
+	}
+
+	.grid-842,
+	.grid-841,
+	.grid-832,
+	.grid-831,
+	.grid-822,
+	.grid-821,
+	.grid-842 > .wp-block-group__inner-container,
+	.grid-841 > .wp-block-group__inner-container,
+	.grid-832 > .wp-block-group__inner-container,
+	.grid-831 > .wp-block-group__inner-container,
+	.grid-822 > .wp-block-group__inner-container,
+	.grid-821 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(8, 1fr);
+	}
+
+	.grid-742,
+	.grid-741,
+	.grid-732,
+	.grid-731,
+	.grid-722,
+	.grid-721,
+	.grid-742 > .wp-block-group__inner-container,
+	.grid-741 > .wp-block-group__inner-container,
+	.grid-732 > .wp-block-group__inner-container,
+	.grid-731 > .wp-block-group__inner-container,
+	.grid-722 > .wp-block-group__inner-container,
+	.grid-721 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(7, 1fr);
+	}
+
+	.grid-642,
+	.grid-641,
+	.grid-632,
+	.grid-631,
+	.grid-622,
+	.grid-621,
+	.grid-642 > .wp-block-group__inner-container,
+	.grid-641 > .wp-block-group__inner-container,
+	.grid-632 > .wp-block-group__inner-container,
+	.grid-631 > .wp-block-group__inner-container,
+	.grid-622 > .wp-block-group__inner-container,
+	.grid-621 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(6, 1fr);
+	}
+
+	.grid-542,
+	.grid-541,
+	.grid-532,
+	.grid-531,
+	.grid-522,
+	.grid-521,
+	.grid-542 > .wp-block-group__inner-container,
+	.grid-541 > .wp-block-group__inner-container,
+	.grid-532 > .wp-block-group__inner-container,
+	.grid-531 > .wp-block-group__inner-container,
+	.grid-522 > .wp-block-group__inner-container,
+	.grid-521 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(5, 1fr);
+	}
+
+	.grid-442,
+	.grid-441,
+	.grid-432,
+	.grid-431,
+	.grid-422,
+	.grid-421,
+	.grid-442 > .wp-block-group__inner-container,
+	.grid-441 > .wp-block-group__inner-container,
+	.grid-432 > .wp-block-group__inner-container,
+	.grid-431 > .wp-block-group__inner-container,
+	.grid-422 > .wp-block-group__inner-container,
+	.grid-421 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.grid-342,
+	.grid-341,
+	.grid-332,
+	.grid-331,
+	.grid-322,
+	.grid-321,
+	.grid-311,
+	.grid-342 > .wp-block-group__inner-container,
+	.grid-341 > .wp-block-group__inner-container,
+	.grid-332 > .wp-block-group__inner-container,
+	.grid-331 > .wp-block-group__inner-container,
+	.grid-322 > .wp-block-group__inner-container,
+	.grid-321 > .wp-block-group__inner-container,
+	.grid-311 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.grid-211,
+	.grid-211 > .wp-block-group__inner-container {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+}
+
+@media (min-width: 1088px) {
+
+	.grid-942,
+	.grid-842,
+	.grid-742,
+	.grid-642,
+	.grid-542,
+	.grid-442,
+	.grid-342,
+	.grid-42,
+	.grid-932,
+	.grid-832,
+	.grid-732,
+	.grid-632,
+	.grid-532,
+	.grid-432,
+	.grid-332,
+	.grid-32,
+	.grid-922,
+	.grid-822,
+	.grid-722,
+	.grid-622,
+	.grid-522,
+	.grid-422,
+	.grid-422,
+	.grid-322,
+	.grid-941,
+	.grid-841,
+	.grid-741,
+	.grid-641,
+	.grid-541,
+	.grid-441,
+	.grid-341,
+	.grid-41,
+	.grid-931,
+	.grid-831,
+	.grid-731,
+	.grid-631,
+	.grid-531,
+	.grid-431,
+	.grid-331,
+	.grid-31,
+	.grid-921,
+	.grid-821,
+	.grid-721,
+	.grid-621,
+	.grid-521,
+	.grid-421,
+	.grid-321,
+	.grid-21,
+	.grid-942 > .wp-block-group__inner-container,
+	.grid-842 > .wp-block-group__inner-container,
+	.grid-742 > .wp-block-group__inner-container,
+	.grid-642 > .wp-block-group__inner-container,
+	.grid-542 > .wp-block-group__inner-container,
+	.grid-442 > .wp-block-group__inner-container,
+	.grid-342 > .wp-block-group__inner-container,
+	.grid-42 > .wp-block-group__inner-container,
+	.grid-932 > .wp-block-group__inner-container,
+	.grid-832 > .wp-block-group__inner-container,
+	.grid-732 > .wp-block-group__inner-container,
+	.grid-632 > .wp-block-group__inner-container,
+	.grid-532 > .wp-block-group__inner-container,
+	.grid-432 > .wp-block-group__inner-container,
+	.grid-332 > .wp-block-group__inner-container,
+	.grid-32 > .wp-block-group__inner-container,
+	.grid-922 > .wp-block-group__inner-container,
+	.grid-822 > .wp-block-group__inner-container,
+	.grid-722 > .wp-block-group__inner-container,
+	.grid-622 > .wp-block-group__inner-container,
+	.grid-522 > .wp-block-group__inner-container,
+	.grid-422 > .wp-block-group__inner-container,
+	.grid-422 > .wp-block-group__inner-container,
+	.grid-322 > .wp-block-group__inner-container,
+	.grid-941 > .wp-block-group__inner-container,
+	.grid-841 > .wp-block-group__inner-container,
+	.grid-741 > .wp-block-group__inner-container,
+	.grid-641 > .wp-block-group__inner-container,
+	.grid-541 > .wp-block-group__inner-container,
+	.grid-441 > .wp-block-group__inner-container,
+	.grid-341 > .wp-block-group__inner-container,
+	.grid-41 > .wp-block-group__inner-container,
+	.grid-931 > .wp-block-group__inner-container,
+	.grid-831 > .wp-block-group__inner-container,
+	.grid-731 > .wp-block-group__inner-container,
+	.grid-631 > .wp-block-group__inner-container,
+	.grid-531 > .wp-block-group__inner-container,
+	.grid-431 > .wp-block-group__inner-container,
+	.grid-331 > .wp-block-group__inner-container,
+	.grid-31 > .wp-block-group__inner-container,
+	.grid-921 > .wp-block-group__inner-container,
+	.grid-821 > .wp-block-group__inner-container,
+	.grid-721 > .wp-block-group__inner-container,
+	.grid-621 > .wp-block-group__inner-container,
+	.grid-521 > .wp-block-group__inner-container,
+	.grid-421 > .wp-block-group__inner-container,
+	.grid-321 > .wp-block-group__inner-container,
+	.grid-21 > .wp-block-group__inner-container {}
+
 }
 /*# sourceMappingURL=style.css.map */

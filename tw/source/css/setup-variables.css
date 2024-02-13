@@ -23,22 +23,26 @@
 	--white: 					#ffffff;
 
 	--bg-body: 					#f5f5f5;		/* Body */
-	--bg-container: 			#f0f0f0;    /* Content */
+	--bg-container: 			#f0f0f0;    	/* Content */
 	--bg-sitecontent: 			white;
 	--bg-contentarea: 			transparent;
-	--bg-siteheader: 			#dddddd;
-	--bg-sitemain: 				#fdf1cb;
+	--bg-siteheader: 			#ffffff;
+	--bg-sitemain: 				white;
 	--bg-mainnavigation: 		transparent;	/* Primary Navigation */
 	--bg-post: 					transparent;
 	--bg-insidearticle: 		transparent;
-	--bg-sidebar: 				#fdf5e2;
+	--bg-sidebar: 				transparent;
 	--bg-sidebarwidget: 		transparent;	/* Sidebar Widgets */
 	--bg-sitefooter: 			transparent;
 	--bg-footerwidgets: 		transparent;	/* Footer Widgets */
 	--bg-siteinfo: 				transparent;    /* Footer Bar */
 
-	--font-main: 				-apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+	--font-serif: 				Iowan Old Style, Apple Garamond, Baskerville, Times New Roman, Droid Serif, Times, Source Serif Pro, serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+	--font-sansserif: 			-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif;
+
+	--font-main: 				-apple-system, BlinkMacSystemFont, avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif;
 	--weight-main: 				400;
+	--letters-main:				-0.025em;
 
 	--line-borderwidth: 		1px;
 
@@ -84,14 +88,19 @@
 	--leading-huge2x:			6rem;
 	--leading-huge3x:			8rem;
 
-	--width-sitecontainer:		67.5rem;		/* 1088px */
+	--width-sitecontainer:		68rem;			/* 1088px */
+	--width-bothsidebars:		89.5rem;		/* 1432px */
+	--width-bothsidebars-px:	1432px;
 
 	--width-tiny: 				20rem;			/* 320px */
 	--width-small: 				32rem;			/* 512px */
+	--width-smallx: 			36rem;			/* 576px */
 	--width-medium: 			48rem;			/* 768px */
-	--width-mediumx: 			51rem;			/* 832px */
+	--width-mediumx: 			52rem;			/* 832px */
+	--width-mediumx-px:			832px;
 	--width-large: 				64rem;			/* 1024px */
-	--width-largex: 			67.5rem;		/* 1088px */
+	--width-largex: 			68rem;			/* 1088px */
+	--width-largex-px:			1088px;
 	--width-larger: 			71rem;			/* 1136px */
 	--width-largerx: 			75rem;			/* 1200px */
 
