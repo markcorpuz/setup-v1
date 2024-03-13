@@ -30,7 +30,7 @@
 	@apply mb-main;
 }
 .space {
-	@apply mb-main;
+	@apply mb-default;
 }
 .space-medium {
 	@apply mb-medium;

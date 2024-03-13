@@ -1,0 +1,18 @@
+.lh-none {
+	line-height: 1;
+}
+.lh-tight {
+	line-height: 1.25;
+}
+.lh-snug {
+	line-height: 1.375;
+}
+.lh-normal {
+	line-height: 1.5;
+}
+.lh-relaxed {
+	line-height: 1.625;
+}
+.lh-loose {
+	line-height: 2;
+}

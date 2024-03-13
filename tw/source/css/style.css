@@ -33,8 +33,16 @@
 @import "/gp/27-mobile.css";
 @import "/gp/28-breakpoint.css";
 
+@import "setup-heading.css";
+@import "setup-feature.css";
+
+@import "setup-font.css";
 @import "setup-text.css";
+@import "setup-height.css";
 @import "setup-weight.css";
+@import "setup-align.css";
+@import "setup-edges.css";
 @import "setup-lead.css";
 @import "setup-space.css";
 @import "setup-grid.css";
+@import "swp-credit.css";

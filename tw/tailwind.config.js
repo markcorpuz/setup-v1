@@ -66,6 +66,7 @@ module.exports =
         'main':               'var(--size-main)',           // 18px
         'medium':             'var(--size-medium)',         // 20px
         'medium2x':           'var(--size-medium2x)',       // 24px
+        'default':            'var(--size-default)',        // 24px
         'medium3x':           'var(--size-medium3x)',       // 30px
         'medium4x':           'var(--size-medium4x)',       // 32px
         'large':              'var(--size-large)',          // 36px
@@ -74,6 +75,7 @@ module.exports =
         'huge':               'var(--size-huge)',           // 72px
         'huge2x':             'var(--size-huge2x)',         // 96px
         'huge3x':             'var(--size-huge3x)',         // 128px
+        'edges':              'var(--size-edges)',          // 32px
       },
       width: {
         'tinywidth':          'var(--width-tiny)',          // 320px

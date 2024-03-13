@@ -1,0 +1,7 @@
+.font-serif {
+	font-family: var(--font-serif);
+}
+
+.font-sansserif {
+	font-family: var(--font-sansserif);
+}

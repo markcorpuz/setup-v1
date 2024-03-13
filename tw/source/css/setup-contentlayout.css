@@ -2,15 +2,11 @@
 # Content Layout
 --------------------------------------------------------------*/
 .grid-container {
-	max-width: var(--width-sitecontainer);
-	margin-left: auto;
-	margin-right: auto;
+	max-width: unset;
 }
 
 	.site-header .grid-container {}
-	.site.grid-container {
-		max-width: unset;
-	}
+	.site.grid-container {}
 	.site-footer .grid-container {}
 
 .container {
@@ -18,17 +14,60 @@
 }
 
 .site-content {
-	max-width: var(--width-sitecontainer);
+	background-color: var(--bg-sitecontent);
+	max-width: var(--width-sitecontent);
 	margin-left: auto;
 	margin-right: auto;
 	display: flex;
+	justify-content: space-between;
 }
 
+	.no-sidebar .site-content {}
+	.left-sidebar .site-content {
+		max-width: var(--width-sitecontent-1sbar);
+	}
+	.right-sidebar .site-content {
+		max-width: var(--width-sitecontent-1sbar);
+	}
+	.both-sidebars .site-content {
+		max-width: var(--width-sitecontent-2sbar);
+	}
+	.both-left .site-content {
+		max-width: var(--width-sitecontent-2sbar);
+	}
+	.both-right .site-content {
+		max-width: var(--width-sitecontent-2sbar);
+	}
+
+	.sitecontent-nolead .site-content {
+		padding-top: 0;
+	}
+
+	.sitecontent-nospace .site-content {
+		padding-bottom: 0;
+	}
+
 .content-area {}
+
+	.no-sidebar .content-area {
+		max-width: 1024px;
+	}
+	.left-sidebar .content-area,
+	.right-sidebar .content-area {
+		max-width: 768px;
+	}
+	.both-sidebars .content-area,
+	.both-left .content-area,
+	.both-right .content-area {
+		max-width: 512px;
+		width: 46%;
+	}
 
 .site-main {
 	background-color: var(--bg-sitemain);
 }
+
+	.right-sidebar .site-main {}
 
 .sidebar .widget,
 .page-header,
@@ -36,12 +75,34 @@
 	margin-bottom: 20px;
 }
 
-.both-right .inside-left-sidebar,
-.both-left .inside-left-sidebar {
-	margin-right: 10px;
+.sidebar {}
+
+.is-right-sidebar {
+	background-color: var(--bg-sidebarright);
 }
 
-.both-right .inside-right-sidebar,
-.both-left .inside-right-sidebar {
-	margin-left: 10px;
+	.left-sidebar .is-right-sidebar,
+	.right-sidebar .is-right-sidebar {
+		max-width: 320px;
+	}
+	.both-sidebars .is-right-sidebar,
+	.both-left .is-right-sidebar,
+	.both-right .is-right-sidebar {
+		max-width: 320px;
+		width: 29%;
+	}
+
+.is-left-sidebar {
+	background-color: var(--bg-sidebarleft);
 }
+
+	.left-sidebar .is-left-sidebar,
+	.right-sidebar .is-left-sidebar {
+		max-width: 320px;
+	}
+	.both-sidebars .is-left-sidebar,
+	.both-left .is-left-sidebar,
+	.both-right .is-left-sidebar {
+		max-width: 320px;
+		width: 29%;
+	}

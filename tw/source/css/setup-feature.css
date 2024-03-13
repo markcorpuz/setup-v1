@@ -1,0 +1,77 @@
+.feature {}
+
+.feature .title {
+	@apply text-main mediumxscreen:text-medium;
+	font-weight: 700;
+	margin-bottom: 0.5rem;
+}
+
+	.feature.tinyset .title {
+		@apply text-smaller;
+	}
+
+	.feature.smallerset .title {
+		@apply text-small;
+	}
+
+	.feature.smallset .title {
+		@apply text-small mediumxscreen:text-base;
+	}
+
+	.feature.mediumset .title {
+		@apply text-medium2x largexscreen:text-medium3x;
+	}
+
+	.feature.largeset .title {
+		@apply text-medium2x smallscreen:text-medium3x mediumxscreen:text-medium4x largexscreen:text-large;
+	}
+
+	.feature.largerset .title {
+		@apply text-medium3x smallscreen:text-medium4x mediumxscreen:text-large largexscreen:text-larger;
+	}
+
+	.feature.hugeset .title {
+		@apply text-large smallscreen:text-larger mediumxscreen:text-largest largexscreen:text-huge;
+	}
+
+.feature .subtitle {}
+
+.feature .summary {
+	font-weight: 300;
+}
+
+	.feature.tinyset .summary {
+		@apply text-smaller;
+	}
+
+	.feature.smallerset .summary {
+		@apply text-small;
+	}
+
+	.feature.smallset .summary {
+		@apply text-small mediumxscreen:text-base;
+	}
+
+	.feature.mediumset .summary {
+		@apply text-main mediumxscreen:text-medium;
+	}
+
+	.feature.largeset .summary {
+		@apply text-medium mediumxscreen:text-medium2x;
+	}
+
+	.feature.largerset .summary {
+		@apply text-medium2x largexscreen:text-medium3x;
+	}
+
+	.feature.hugeset .summary {
+		@apply text-medium3x largexscreen:text-medium4x;
+	}
+
+.feature .cta {
+	font-weight: 300;
+}
+
+	.feature a.cta {}
+
+.feature .ctalink {}

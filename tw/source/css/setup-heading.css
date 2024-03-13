@@ -1,0 +1,99 @@
+.heading .title {
+	@apply text-main mediumxscreen:text-medium;
+	font-weight: 700;
+	margin-bottom: 0;
+}
+
+	.heading.tinyset .title {
+		@apply text-smaller;
+	}
+
+	.heading.smallerset .title {
+		@apply text-small;
+	}
+
+	.heading.smallset .title {
+		@apply text-small mediumxscreen:text-base;
+	}
+
+	.heading.mediumset .title {
+		@apply text-medium mediumxscreen:text-medium2x;
+	}
+
+	.heading.largeset .title {
+		@apply text-medium2x smallscreen:text-medium3x mediumxscreen:text-medium4x largexscreen:text-large;
+	}
+
+	.heading.largerset .title {
+		@apply text-medium3x smallscreen:text-medium4x mediumxscreen:text-large largexscreen:text-larger;
+	}
+
+	.heading.hugeset .title {
+		@apply text-large smallscreen:text-larger mediumxscreen:text-largest largexscreen:text-huge;
+	}
+
+.heading .summary {
+	@apply text-main mediumxscreen:text-medium;
+	font-weight: 300;
+	margin-bottom: 0;
+}
+
+	.heading.tinyset .summary {
+		@apply text-smaller;
+	}
+
+	.heading.smallerset .summary {
+		@apply text-small;
+	}
+
+	.heading.smallset .summary {
+		@apply text-small mediumxscreen:text-base;
+	}
+
+	.heading.mediumset .summary {
+		@apply text-medium mediumxscreen:text-medium2x;
+	}
+
+	.heading.largeset .summary {
+		@apply text-medium2x smallscreen:text-medium3x mediumxscreen:text-medium4x largexscreen:text-large;
+	}
+
+	.heading.largerset .summary {
+		@apply text-medium3x smallscreen:text-medium4x mediumxscreen:text-large largexscreen:text-larger;
+	}
+
+	.heading.hugeset .summary {
+		@apply text-large smallscreen:text-larger mediumxscreen:text-largest largexscreen:text-huge;
+	}
+
+.heading {
+	@apply mt-medium;
+}
+
+	.tinyset {
+		@apply mt-tiny;
+	}
+
+	.smallerset {
+		@apply mt-smaller;
+	}
+
+	.smallset {
+		@apply mt-base;
+	}
+
+	.mediumset {
+		@apply mt-medium2x;
+	}
+
+	.largeset {
+		@apply mt-large;
+	}
+
+	.largerset {
+		@apply mt-larger;
+	}
+
+	.hugeset {
+		@apply mt-huge;
+	}

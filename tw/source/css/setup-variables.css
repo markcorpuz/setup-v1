@@ -22,17 +22,26 @@
 	--lightest4x: 				#f9f9f9;
 	--white: 					#ffffff;
 
-	--bg-body: 					#f5f5f5;		/* Body */
+	--gui-margin:				#ffd700;
+	--gui-border:				#ff8c00;
+	--gui-actual:				#f0f0f0;
+	--gui-tooltip:				#F6546A;
+	--gui-outer:				#a9cce3;
+	--gui-inner:				#eaf2f8;
+
+	--bg-body: 					#c0c0c0;		/* Body */
 	--bg-container: 			#f0f0f0;    	/* Content */
-	--bg-sitecontent: 			white;
-	--bg-contentarea: 			transparent;
+	--bg-sitecontent: 			#f5f5f5;
+	--bg-contentarea: 			#fff2cc;
 	--bg-siteheader: 			#ffffff;
-	--bg-sitemain: 				white;
+	--bg-sitemain: 				#fff2cc;
 	--bg-mainnavigation: 		transparent;	/* Primary Navigation */
 	--bg-post: 					transparent;
 	--bg-insidearticle: 		transparent;
-	--bg-sidebar: 				transparent;
-	--bg-sidebarwidget: 		transparent;	/* Sidebar Widgets */
+	--bg-sidebar: 				#b0e0e6;
+	--bg-sidebarleft: 			#d0e0e3;
+	--bg-sidebarright: 			#f6546a;
+	--bg-sidebarwidget: 		orange;			/* Sidebar Widgets */
 	--bg-sitefooter: 			transparent;
 	--bg-footerwidgets: 		transparent;	/* Footer Widgets */
 	--bg-siteinfo: 				transparent;    /* Footer Bar */
@@ -50,25 +59,28 @@
 	--size-entrytitle-archive:	2rem;
 	--size-blockheading:		1.25rem;
 
-	--size-line:				0.063rem;
-	--size-line2x:				0.125rem;
-	--size-tiny3x: 				0.3125rem;
-	--size-tiny2x: 				0.5rem;
-	--size-tiny: 				0.625rem;
-	--size-smaller: 			0.75rem;
-	--size-small: 				0.875rem;
-	--size-base:				1rem;
-	--size-main:				1.125rem;
-	--size-medium:				1.25rem;
-	--size-medium2x:			1.5rem;
-	--size-medium3x:			1.875rem;
-	--size-medium4x:			2rem;
-	--size-large:				2.25rem;
-	--size-larger:				3rem;
-	--size-largest:				3.75rem;
-	--size-huge:				4.5rem;
-	--size-huge2x:				6rem;
-	--size-huge3x:				8rem;
+	--size-line:				0.063rem;		/* 1.008 */
+	--size-line2x:				0.125rem;		/* 2 */
+	--size-tiny3x: 				0.3125rem;		/* 5 */
+	--size-tiny2x: 				0.5rem;			/* 8 */
+	--size-tiny: 				0.625rem;		/* 10 */
+	--size-smaller: 			0.75rem;		/* 12 */
+	--size-small: 				0.875rem;		/* 14 */
+	--size-base:				1rem;			/* 16 */
+	--size-main:				1.125rem;		/* 18 */
+	--size-medium:				1.25rem;		/* 20 */
+	--size-medium2x:			1.5rem;			/* 24 */
+	--size-default:				1.5rem;			/* 24 */
+	--size-medium3x:			1.875rem;		/* 30 */
+	--size-medium4x:			2rem;			/* 32 */
+	--size-large:				2.25rem;		/* 36 */
+	--size-larger:				3rem;			/* 48 */
+	--size-largest:				3.75rem;		/* 60 */
+	--size-huge:				4.5rem;			/* 72 */
+	--size-huge2x:				6rem;			/* 96 */
+	--size-huge3x:				8rem;			/* 128 */
+
+	--size-edges:				2rem;
 
 	--leading-tiny3x:			0.4rem;
 	--leading-tiny2x:			0.6rem;
@@ -76,19 +88,28 @@
 	--leading-smaller:			1rem;
 	--leading-small:			1.25rem;
 	--leading-base:				1.5rem;
-	--leading-main:				1.6rem;
-	--leading-medium:			1.75rem;
-	--leading-medium2x:			2rem;
-	--leading-medium3x:			2rem;
-	--leading-medium4x:			2.25rem;
-	--leading-large:			2.5rem;
-	--leading-larger:			3.25rem;
+	--leading-main:				1.7em;
+	--leading-medium:			2rem;
+	--leading-medium2x:			2.25rem;
+	--leading-medium3x:			2.5rem;
+	--leading-medium4x:			3rem;
+	--leading-large:			3.25rem;
+	--leading-larger:			3.5rem;
 	--leading-largest:			4rem;
 	--leading-huge:				4.5rem;
 	--leading-huge2x:			6rem;
 	--leading-huge3x:			8rem;
 
-	--width-sitecontainer:		68rem;			/* 1088px */
+	--width-outer:				100%;
+	--width-inner:				68rem;			/* 1088px */
+
+	--width-container:			100%;
+	--width-sitecontent:		68rem;			/* 1088px */
+	--width-sitecontent-1sbar:	74rem;			/* 1184px */
+	--width-sitecontent-2sbar:	80rem;			/* 1280px */
+	--width-rightsidebar:		20rem;			/* 320px */
+	--width-leftsidebar:		20rem;			/* 320px */
+
 	--width-bothsidebars:		89.5rem;		/* 1432px */
 	--width-bothsidebars-px:	1432px;
 

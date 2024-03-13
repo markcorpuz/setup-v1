@@ -1,0 +1,26 @@
+.credit {}
+
+.credit .copyright,
+.credit .siteby {
+	@apply text-smaller;
+	text-align: center;
+}
+
+.credit .brand {
+	max-width: 150px;
+	margin-top: 0.5rem;
+	margin-right: auto;
+	margin-left: auto;
+}
+
+.credit .spk .brand-icon {
+	fill:#147fc4;
+}
+
+.credit .swp .brand-icon {
+	fill:#c00c00;
+}
+
+.credit .brand-text {
+	fill:#333;
+}

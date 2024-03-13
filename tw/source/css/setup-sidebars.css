@@ -1,9 +1,7 @@
 /*--------------------------------------------------------------
 # Sidebars
 --------------------------------------------------------------*/
-.sidebar {
-	background-color: var(--bg-sidebar);
-}
+.sidebar {}
 
 .sidebar .grid-container {
 	max-width: 100%;

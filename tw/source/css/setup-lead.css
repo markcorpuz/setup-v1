@@ -30,7 +30,7 @@
 	@apply mt-main;
 }
 .lead {
-	@apply mt-main;
+	@apply mt-default;
 }
 .lead-medium {
 	@apply mt-medium;
