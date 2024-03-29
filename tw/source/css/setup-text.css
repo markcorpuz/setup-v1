@@ -39,11 +39,11 @@ h3 {
 }
 
 .medium3x {
-	@apply text-medium2x largexscreen:text-medium3x;
+	@apply text-medium mediumxscreen:text-medium2x largexscreen:text-medium3x;
 }
 
 .medium4x {
-	@apply text-medium3x largexscreen:text-medium4x;
+	@apply text-medium2x mediumxscreen:text-medium3x largexscreen:text-medium4x;
 }
 
 .large,

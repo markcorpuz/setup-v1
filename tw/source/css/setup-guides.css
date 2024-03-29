@@ -1,0 +1,81 @@
+.tooltip.notooltipstyle {
+	padding-left: 0;
+	border-left: 0;
+}
+
+.tooltip {
+	@apply mt-huge mb-main;
+}
+.tooltip.nolead {
+	@apply mt-0;
+}
+.tooltip.nospace {
+	@apply mb-0;
+}
+
+.tooltip > .info {
+	max-width: 1024px;
+	margin-right: auto;
+	margin-left: auto;
+	padding-left: 1rem;
+    border-left: 5px solid #e3242b;
+}
+.tooltip.info-full .info {
+    max-width: none;
+}
+
+.tooltip > .info > .title {
+	@apply text-small;
+	font-weight: 500;
+}
+
+.tooltip > .info > .summary {
+	@apply text-smaller;
+	font-weight: 300;
+}
+
+.tooltip > .info > details {
+	@apply text-smaller;
+	font-weight: 300;	
+}
+
+.tooltip .info > details ul,
+.tooltip .info > details ol {
+	list-style-type: square;
+	padding-left: 1em;
+	margin-left: 0;
+}
+
+.tooltip .innerblock {
+	@apply mt-main;
+	outline: 1px dashed #ccc;
+}
+
+
+.marker-start {
+    @apply text-smaller;
+    line-height: 1;
+    border-bottom: 1px dashed #f6546a;
+    padding-bottom: 5px;
+    margin-bottom: 0;
+    color: #f6546a;
+}
+
+.marker-end {
+    @apply text-smaller;
+    line-height: 1;
+    border-top: 1px dashed #f6546a;
+    padding-top: 5px;
+    margin-bottom: 0;
+    color: #f6546a;
+}
+
+.marker-start .summary,
+.marker-end .summary {
+	@apply p-tiny;
+}
+
+.marker-start .summary :last-of-type,
+.marker-end .summary :last-of-type {
+	margin-bottom: 0;
+}

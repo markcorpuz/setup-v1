@@ -27,7 +27,7 @@ footer.entry-meta .posted-on {
 .page-content:not(:first-child),
 .entry-content:not(:first-child),
 .entry-summary:not(:first-child) {
-	margin-top: 2em;
+	margin-top: 0;
 }
 
 .page-links {

@@ -1,0 +1,21 @@
+.hero-headline-intromediumw {
+	display: grid;
+	grid-template-columns: 1fr minmax(320px, 768px) minmax(0, 320px) 1fr;
+	grid-template-areas: ". main . ."
+}
+
+.hero-headline-intromediumw .main {
+	grid-area: main;
+}
+
+	@media screen(largerxmaxscreen) {
+		.hero-headline-intromediumw {
+			display: block;
+		}
+		.hero-headline-intromediumw .main {
+			width: 100%;
+			max-width: 768px;
+		}	
+	}
+
+	@media screen(largerxscreen) {}

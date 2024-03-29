@@ -1,0 +1,50 @@
+.ls-main {
+	letter-spacing: var(--letters-main);
+}
+
+.medium3x,
+.medium4x,
+.large,
+h2,
+.larger,
+h1,
+.largest,
+.huge,
+.huge2x,
+.huge3x {
+	letter-spacing: -0.05em;
+}
+
+.font-serif,
+.ls-serif {
+	letter-spacing: -0.09em;
+}
+
+.font-sansserif,
+.ls-sansserif {
+	letter-spacing: -0.05em;
+}
+
+.ls-tighter {
+	letter-spacing: -0.05em;
+}
+
+.ls-tight {
+	letter-spacing: -0.25em;
+}
+
+.ls-normal {
+	letter-spacing: 0em;
+}
+
+.ls-wide {
+	letter-spacing: 0.025em;
+}
+
+.ls-wider {
+	letter-spacing: 0.05em;
+}
+
+.ls-widest {
+	letter-spacing: 1em;
+}

@@ -1,6 +1,4 @@
-.edges,
-.edges-noedges,
-.noedges-edges {
+.edges {
 	@apply p-edges;
 }
 
@@ -8,9 +6,15 @@
 		.noedges-edges {
 			@apply p-zero;
 		}
+		.edges-noedges {
+			@apply p-edges;
+		}		
 	}
 
 	@media screen(largerxscreen) {
+		.noedges-edges {
+			@apply p-edges;
+		}
 		.edges-noedges {
 			@apply p-zero;
 		}
@@ -61,22 +65,92 @@
 	.edges-medium4x {
 		@apply p-medium4x;
 	}
+	.edges-large {
+		@apply p-large;
+	}
+	.edges-larger {
+		@apply p-larger;
+	}
+	.edges-largest {
+		@apply p-largest;
+	}
+	.edges-huge {
+		@apply p-huge;
+	}
+	.edges-huge2x {
+		@apply p-huge2x;
+	}
+	.edges-huge3x {
+		@apply p-huge3x;
+	}
 
-.edges-v,
-.edges-v-noedges,
-.noedges-edges-v {
+.edges-v {
 	@apply pt-edges pb-edges;
 }
 
 	@media screen(largerxmaxscreen) {
-		.noedges-edges-v {
+		.noedgesv-edgesv {
 			@apply pt-zero pb-zero;
+		}
+		.edgesv-noedgesv {
+			@apply pt-edges pb-edges;
+		}
+		.edgesv-edgesvhuge {
+			@apply pt-edges pb-edges;
+		}
+		.edgesv-edgesvmedium {
+			@apply pt-edges pb-edges;
+		}
+		.edgesv-edgesvmedium2x {
+			@apply pt-edges pb-edges;
+		}
+		.edgesv-edgesvmedium3x {
+			@apply pt-edges pb-edges;
+		}
+		.edgesv-edgesvmedium4x {
+			@apply pt-edges pb-edges;
+		}
+		.edgesv-edgesvlarge {
+			@apply pt-edges pb-edges;
+		}
+		.edgesv-edgesvlarger {
+			@apply pt-edges pb-edges;
+		}
+		.edgesv-edgesvlargest {
+			@apply pt-edges pb-edges;
 		}
 	}
 
 	@media screen(largerxscreen) {
-		.edges-v-noedges {
+		.edgesv-noedgesv {
 			@apply pt-zero pb-zero;
+		}
+		.noedgesv-edgesv {
+			@apply pt-zero pb-zero;
+		}
+		.edgesv-edgesvmedium {
+			@apply pt-medium pb-medium;
+		}
+		.edgesv-edgesvmedium2x {
+			@apply pt-medium2x pb-medium2x;
+		}
+		.edgesv-edgesvmedium3x {
+			@apply pt-medium3x pb-medium3x;
+		}
+		.edgesv-edgesvmedium4x {
+			@apply pt-medium4x pb-medium4x;
+		}
+		.edgesv-edgesvlarge {
+			@apply pt-large pb-large;
+		}
+		.edgesv-edgesvlarger {
+			@apply pt-larger pb-larger;
+		}
+		.edgesv-edgesvlargest {
+			@apply pt-largest pb-largest;
+		}
+		.edgesv-edgesvhuge {
+			@apply pt-huge pb-huge;
 		}
 	}
 
@@ -141,20 +215,24 @@
 		@apply pt-huge3x pb-huge3x;
 	}
 
-.edges-h,
-.edges-h-noedges,
-.noedges-edges-h {
+.edges-h {
 	@apply pr-edges pl-edges;
 }
 
 	@media screen(largerxmaxscreen) {
-		.noedges-edges-h {
+		.edgesh-noedgesh {
+			@apply pr-edges pl-edges;
+		}
+		.noedgesh-edgesh {
 			@apply pr-zero pl-zero;
 		}
 	}
 
 	@media screen(largerxscreen) {
-		.edges-h-noedges {
+		.edgesh-noedgesh {
+			@apply pr-zero pl-zero;
+		}
+		.noedgesh-edgesh {
 			@apply pr-zero pl-zero;
 		}
 	}
@@ -212,6 +290,12 @@
 	}
 	.edges-h-huge {
 		@apply pr-huge pl-huge;
+	}
+	.edges-h-huge2x {
+		@apply pr-huge2x pl-huge2x;
+	}
+	.edges-h-huge3x {
+		@apply pr-huge3x pl-huge3x;
 	}
 
 .edges-t {
@@ -272,6 +356,77 @@
 	.edges-t-huge {
 		@apply pt-huge;
 	}
+	.edges-t-huge2x {
+		@apply pt-huge2x;
+	}
+	.edges-t-huge3x {
+		@apply pt-huge3x;
+	}
+
+.edges-r {
+	@apply pr-edges;
+}
+
+	.edges-r-px {
+		@apply pr-px;
+	}
+	.edges-r-line {
+		@apply pr-line;
+	}
+	.edges-r-line2x {
+		@apply pr-line2x;
+	}
+	.edges-r-tiny3x {
+		@apply pr-tiny3x;
+	}
+	.edges-r-tiny2x {
+		@apply pr-tiny2x;
+	}
+	.edges-r-tiny {
+		@apply pr-tiny;
+	}
+	.edges-r-smaller {
+		@apply pr-smaller;
+	}
+	.edges-r-small {
+		@apply pr-small;
+	}
+	.edges-r-base {
+		@apply pr-base;
+	}
+	.edges-r-main {
+		@apply pr-main;
+	}
+	.edges-r-medium {
+		@apply pr-medium;
+	}
+	.edges-r-medium2x {
+		@apply pr-medium2x;
+	}
+	.edges-r-medium3x {
+		@apply pr-medium3x;
+	}
+	.edges-r-medium4x {
+		@apply pr-medium4x;
+	}
+	.edges-r-large {
+		@apply pr-large;
+	}
+	.edges-r-larger {
+		@apply pr-larger;
+	}
+	.edges-r-largest {
+		@apply pr-largest;
+	}
+	.edges-r-huge {
+		@apply pr-huge;
+	}
+	.edges-r-huge2x {
+		@apply pr-huge2x;
+	}
+	.edges-r-huge3x {
+		@apply pr-huge3x;
+	}
 
 .edges-b {
 	@apply pb-edges;
@@ -330,6 +485,77 @@
 	}
 	.edges-b-huge {
 		@apply pb-huge;
+	}
+	.edges-b-huge2x {
+		@apply pb-huge2x;
+	}
+	.edges-b-huge3x {
+		@apply pb-huge3x;
+	}
+
+.edges-l {
+	@apply pl-edges;
+}
+
+	.edges-l-px {
+		@apply pl-px;
+	}
+	.edges-l-line {
+		@apply pl-line;
+	}
+	.edges-l-line2x {
+		@apply pl-line2x;
+	}
+	.edges-l-tiny3x {
+		@apply pl-tiny3x;
+	}
+	.edges-l-tiny2x {
+		@apply pl-tiny2x;
+	}
+	.edges-l-tiny {
+		@apply pl-tiny;
+	}
+	.edges-l-smaller {
+		@apply pl-smaller;
+	}
+	.edges-l-small {
+		@apply pl-small;
+	}
+	.edges-l-base {
+		@apply pl-base;
+	}
+	.edges-l-main {
+		@apply pl-main;
+	}
+	.edges-l-medium {
+		@apply pl-medium;
+	}
+	.edges-l-medium2x {
+		@apply pl-medium2x;
+	}
+	.edges-l-medium3x {
+		@apply pl-medium3x;
+	}
+	.edges-l-medium4x {
+		@apply pl-medium4x;
+	}
+	.edges-l-large {
+		@apply pl-large;
+	}
+	.edges-l-larger {
+		@apply pl-larger;
+	}
+	.edges-l-largest {
+		@apply pl-largest;
+	}
+	.edges-l-huge {
+		@apply pl-huge;
+	}
+	.edges-l-huge2x {
+		@apply pl-huge2x;
+	}
+	.edges-l-huge3x {
+		@apply pl-huge3x;
 	}
 
 .noedges {

@@ -1,0 +1,40 @@
+/*--------------------------------------------------------------
+# Links
+--------------------------------------------------------------*/
+a,
+button,
+input {
+	transition: color 0.1s ease-in-out, background-color 0.1s ease-in-out;
+}
+
+a,
+a:link,
+a:visited {
+	text-decoration: none;
+	color: var(--accent);
+}
+
+	a:hover,
+	a:active {
+		text-decoration: underline;
+		color: var(--highlight);
+	}
+
+.button,
+.wp-block-button .wp-block-button__link {
+	padding: 10px 20px;
+	display: inline-block;
+}
+
+.wp-block-button .wp-block-button__link {
+	font-size: inherit;
+	line-height: inherit;
+}
+
+.using-mouse :focus {
+	outline: 0;
+}
+
+.using-mouse ::-moz-focus-inner {
+	border: 0;
+}

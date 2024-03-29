@@ -23,3 +23,11 @@
 .one-container .site-content {
 	padding: 2rem;
 }
+
+	.one-container.sitecontent-nolead .site-content {
+		padding-top: 0;
+	}
+
+	.one-container.sitecontent-nospace .site-content {
+		padding-bottom: 0;
+	}

@@ -1,0 +1,56 @@
+.outline {
+	outline: var(--light) solid 1px;
+}
+
+	.outline2x {
+		outline: var(--light) solid 2px;
+	}
+
+	.outline5x {
+		outline: var(--light) solid 5px;
+	}
+
+.outline-dashed {
+	outline: var(--light) dashed 1px;
+}
+
+	.outline2x-dashed {
+		outline: var(--light) dashed 2px;
+	}
+
+	.outline5x-dashed {
+		outline: var(--light) dashed 5px;
+	}
+
+
+.outline-white {
+	outline-color: var(--white);
+}
+
+.outline-lightest {
+	outline-color: var(--lightest);
+}
+
+.outline-lighter {
+	outline-color: var(--lighter);
+}
+
+.outline-light {
+	outline-color: var(--light);
+}
+
+.outline-mid {
+	outline-color: var(--mid);
+}
+
+.outline-dark {
+	outline-color: var(--dark);
+}
+
+.outline-darker {
+	outline-color: var(--darker);
+}
+
+.outline-black {
+	outline-color: var(--black);
+}

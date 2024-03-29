@@ -33,7 +33,7 @@
 .grid-gap,
 .grid-gap > .wp-block-group__inner-container {
 	@apply
-		gap-main;
+		gap-default;
 }
 	.grid-gap-medium,
 	.grid-gap-medium > .wp-block-group__inner-container {
@@ -65,11 +65,16 @@
 		@apply
 			gap-larger;
 	}
+	.grid-gap-edges,
+	.grid-gap-edges > .wp-block-group__inner-container {
+		@apply
+			gap-edges;
+	}
 
 .grid-row-gap,
 .grid-row-gap > .wp-block-group__inner-container {
 	@apply
-		gap-y-main;
+		gap-y-default;
 }
 	.grid-row-gap-medium,
 	.grid-row-gap-medium > .wp-block-group__inner-container {
@@ -101,10 +106,16 @@
 		@apply
 			gap-y-larger;
 	}
+	.grid-row-gap-edges,
+	.grid-row-gap-edges > .wp-block-group__inner-container {
+		@apply
+			gap-y-edges;
+	}
+
 .grid-column-gap,
 .grid-column-gap > .wp-block-group__inner-container {
 	@apply
-		gap-x-main;
+		gap-x-default;
 }
 	.grid-column-gap-medium,
 	.grid-column-gap-medium > .wp-block-group__inner-container {
@@ -135,6 +146,11 @@
 	.grid-column-gap-larger > .wp-block-group__inner-container {
 		@apply
 			gap-x-larger;
+	}
+	.grid-column-gap-edges,
+	.grid-column-gap-edges > .wp-block-group__inner-container {
+		@apply
+			gap-x-edges;
 	}
 
 .grid-2columns,
