@@ -561,3 +561,27 @@
 .noedges {
 	@apply p-zero;
 }
+
+@media screen(smallmaxscreen) {
+
+	.noedges-t-smallscreen {
+		@apply pt-zero;
+	}
+
+	.noedges-r-smallscreen {
+		@apply pr-zero;
+	}
+
+	.noedges-b-smallscreen {
+		@apply pb-zero;
+	}
+
+	.noedges-l-smallscreen {
+		@apply pl-zero;
+	}
+
+	.noedges-smallscreen {
+		@apply p-zero;
+	}
+
+}

@@ -1,0 +1,31 @@
+.black {
+	color: var(--black);
+}
+
+.darker {
+	color: var(--darker);
+}
+
+.dark {
+	color: var(--dark);
+}
+
+.mid {
+	color: var(--mid);
+}
+
+.light {
+	color: var(--light);
+}
+
+.lighter {
+	color: var(--lighter);
+}
+
+.lightest {
+	color: var(--lightest);
+}
+
+.white {
+	color: var(--white);
+}

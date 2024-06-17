@@ -66,3 +66,17 @@
 .nospace {
 	@apply mb-0;
 }
+
+@media screen(smallmaxscreen) {
+
+	.nospace-smallscreen {
+		@apply mb-0;
+	}
+
+}
+
+@media screen(smallscreen) {}
+
+@media screen(mediumxscreen) {}
+
+@media screen(largexscreen) {}

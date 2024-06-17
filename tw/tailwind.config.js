@@ -85,7 +85,8 @@ module.exports =
         'largewidth':         'var(--width-large)',         // 1024px
         'largexwidth':        'var(--width-largex)',        // 1088px
         'largerwidth':        'var(--width-larger)',        // 1136px
-        'largerxwidth':       'var(--width-largerx)',       // 1200px
+        'largerxwidth':       'var(--width-largerx)',       // 1280px
+        'maxwidth':           'var(--width-max)',           // 2560px
       },
       maxWidth: {
         'tinywidth':          'var(--width-tiny)',          // 320px
@@ -95,7 +96,8 @@ module.exports =
         'largewidth':         'var(--width-large)',         // 1024px
         'largexwidth':        'var(--width-largex)',        // 1088px
         'largerwidth':        'var(--width-larger)',        // 1136px
-        'largerxwidth':       'var(--width-largerx)',       // 1200px
+        'largerxwidth':       'var(--width-largerx)',       // 1280px
+        'maxwidth':           'var(--width-max)',           // 2560px
       },
       screens: {
         'tinyscreen':         '320px',
@@ -105,9 +107,11 @@ module.exports =
         'largescreen':        '1024px',
         'largexscreen':       '1088px',
         'largerscreen':       '1136px',
-        'largerxscreen':      '1200px',
+        'largerxscreen':      '1280px',
+        'maxscreen':          '2560px',
 
-        'largerxmaxscreen':   {'max': '1200px'},
+        'maxscreen':          {'max': '2560px'},
+        'largerxmaxscreen':   {'max': '1280px'},
         'largermaxscreen':    {'max': '1136px'},
         'largexmaxscreen':    {'max': '1088px'},
         'largemaxscreen':     {'max': '1024px'},

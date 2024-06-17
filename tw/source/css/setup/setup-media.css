@@ -1,0 +1,10 @@
+/*--------------------------------------------------------------
+# Media
+--------------------------------------------------------------*/
+.img-curve img,
+.media.img-curve img,
+.pic.img-curve img,
+.card.img-curve img,
+img.img-curve {
+	border-radius: 1.125rem;
+}

@@ -6,7 +6,9 @@
 	position: relative;
 }
 
-.inside-header {}
+.inside-header {
+	padding: 1rem 2rem;
+}
 
 .main-title {
 	margin: 0;

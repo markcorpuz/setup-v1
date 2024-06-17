@@ -1,9 +1,5 @@
 <?php
 
-/**
- * Note: Check genesis parent theme /structure/footer.php line 77 to understand proper copyright schema applied to a website
- */
-
 add_filter ( 'generate_copyright', 'swp_add_credit' );
 function swp_add_credit() {
 

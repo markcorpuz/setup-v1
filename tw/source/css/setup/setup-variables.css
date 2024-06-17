@@ -123,7 +123,8 @@
 	--width-largex: 			68rem;			/* 1088px */
 	--width-largex-px:			1088px;
 	--width-larger: 			71rem;			/* 1136px */
-	--width-largerx: 			75rem;			/* 1200px */
+	--width-largerx: 			80rem;			/* 1280px */
+	--width-max: 				160rem;			/* 2560px */
 
 	--width-edges: 				2rem;
 	--width-edges-2x: 			4rem;
@@ -136,6 +137,7 @@
 
 	--width-edges-larger: 		5.5rem;
 	--width-edges-larger2x: 	11rem;
+	--width-edges-huge2x: 		6rem;
 
 	--width-mobile: 			48rem;
 	--width-tablet: 			64rem;

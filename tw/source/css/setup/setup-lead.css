@@ -66,3 +66,17 @@
 .nolead {
 	@apply mt-0;
 }
+
+@media screen(smallmaxscreen) {
+
+	.nolead-smallscreen {
+		@apply mt-0;
+	}
+
+}
+
+@media screen(smallscreen) {}
+
+@media screen(mediumxscreen) {}
+
+@media screen(largexscreen) {}
