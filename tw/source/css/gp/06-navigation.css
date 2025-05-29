@@ -1,0 +1,102 @@
+/*--------------------------------------------------------------
+# Navigation
+--------------------------------------------------------------*/
+.main-navigation {
+	z-index: 100;
+	padding: 0;
+	clear: both;
+	display: block;
+}
+
+.main-navigation a {
+	display: block;
+	text-decoration: none;
+	font-weight: normal;
+	text-transform: none;
+	font-size: 15px;
+}
+
+.main-navigation ul {
+	list-style: none;
+	margin: 0;
+	padding-left: 0;
+}
+
+.main-navigation .main-nav ul li a {
+	padding-left: 20px;
+	padding-right: 20px;
+	line-height: 60px;
+}
+
+.inside-navigation {
+	position: relative;
+}
+
+.main-navigation .inside-navigation {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+
+.main-navigation .main-nav > ul {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.main-navigation li {
+	position: relative;
+}
+
+.main-navigation .menu-bar-items {
+	display: flex;
+	align-items: center;
+	font-size: 15px;
+}
+
+.main-navigation .menu-bar-items a {
+	color: inherit;
+}
+
+.main-navigation .menu-bar-item {
+	position: relative;
+}
+
+.main-navigation .menu-bar-item.search-item {
+	z-index: 20;
+}
+
+.main-navigation .menu-bar-item > a {
+	padding-left: 20px;
+	padding-right: 20px;
+	line-height: 60px;
+}
+
+.sidebar .main-navigation .main-nav {
+	flex-basis: 100%;
+}
+
+.sidebar .main-navigation .main-nav > ul {
+	flex-direction: column;
+}
+
+.sidebar .main-navigation .menu-bar-items {
+	margin: 0 auto;
+}
+
+.sidebar .main-navigation .menu-bar-items .search-item {
+	order: 10;
+}
+
+.nav-align-center .inside-navigation {
+	justify-content: center;
+}
+
+.nav-align-center .main-nav > ul {
+	justify-content: center;
+}
+
+.nav-align-right .inside-navigation {
+	justify-content: flex-end;
+}

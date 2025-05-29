@@ -1,0 +1,14 @@
+/*--------------------------------------------------------------
+# Footer
+--------------------------------------------------------------*/
+.inside-site-info {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px 40px;
+}
+
+.site-info {
+	text-align: center;
+	font-size: 15px;
+}

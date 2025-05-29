@@ -1,0 +1,25 @@
+/*--------------------------------------------------------------
+## One Container
+--------------------------------------------------------------*/
+.one-container.right-sidebar .site-main,
+.one-container.both-right .site-main {
+	margin-right: 40px;
+}
+
+.one-container.left-sidebar .site-main,
+.one-container.both-left .site-main {
+	margin-left: 40px;
+}
+
+.one-container.both-sidebars .site-main {
+	margin: 0px 40px 0px 40px;
+}
+
+.one-container.archive .post:not(:last-child):not(.is-loop-template-item),
+.one-container.blog .post:not(:last-child):not(.is-loop-template-item) {
+	padding-bottom: 40px;
+}
+
+.one-container .site-content {
+	padding: 40px;
+}

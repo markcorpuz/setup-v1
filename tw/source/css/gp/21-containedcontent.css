@@ -1,0 +1,7 @@
+/*--------------------------------------------------------------
+## Contained Content
+--------------------------------------------------------------*/
+.contained-content.separate-containers .inside-article,
+.contained-content.one-container .site-content {
+	padding: 0;
+}
