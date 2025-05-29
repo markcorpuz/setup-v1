@@ -1,0 +1,9 @@
+.featureicon.centericon > svg {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.featureicon > svg {
+	width: 50px;
+	height: auto;
+}

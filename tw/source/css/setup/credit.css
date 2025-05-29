@@ -1,0 +1,36 @@
+.credit {}
+
+.credit .copyright,
+.credit .siteby {
+	@apply text-smaller-text text-center;
+}
+
+.credit .brand {
+	max-width: 150px;
+	margin-top: 0.5rem;
+
+	@apply mx-auto;
+}
+
+.credit .spk .brand-icon {
+	fill:#147fc4;
+}
+	.darkmode.credit .spk .brand-icon {
+		fill: var(--lightest3x);
+	}
+
+.credit .swp .brand-icon {
+	fill:#c00c00;
+}
+
+	.darkmode.credit .swp .brand-icon {
+		fill: var(--lightest3x);
+	}
+
+.credit .brand-text {
+	fill:#333;
+}
+
+	.darkmode.credit .brand-text {
+		fill: var(--lightest3x);
+	}

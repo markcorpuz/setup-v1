@@ -1,0 +1,22 @@
+.box-center-v {
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: row;
+	align-items: center;
+	align-content: center;
+}
+
+.box-43 {
+	width: 100%;
+	padding-top: 75%;
+}
+
+.box-32 {
+	width: 100%;
+	padding-top: 66.66%;
+}
+
+.box-169 {
+	width: 100%;
+	padding-top: 56.25%;
+}

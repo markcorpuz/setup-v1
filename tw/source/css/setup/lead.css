@@ -1,0 +1,71 @@
+.lead-px {
+	@apply mt-px;
+}
+
+.lead-line {
+	@apply mt-line;
+}
+.lead-line2x {
+	@apply mt-line2x;
+}
+.lead-tiny3x {
+	@apply mt-tiny3x;
+}
+.lead-tiny2x {
+	@apply mt-tiny2x;
+}
+.lead-tiny {
+	@apply mt-tiny;
+}
+.lead-smaller {
+	@apply mt-smaller;
+}
+.lead-small {
+	@apply mt-small;
+}
+.lead-base {
+	@apply mt-base;
+}
+.lead-main {
+	@apply mt-main;
+}
+.lead {
+	@apply mt-default;
+}
+.lead-medium {
+	@apply mt-medium;
+}
+.lead-medium2x {
+	@apply mt-medium2x;
+}
+.lead-medium3x {
+	@apply mt-medium3x;
+}
+.lead-medium4x {
+	@apply mt-medium4x;
+}
+.lead-edges {
+	@apply mt-edges;
+}
+.lead-large {
+	@apply mt-large;
+}
+.lead-larger {
+	@apply mt-larger;
+}
+.lead-largest {
+	@apply mt-largest;
+}
+.lead-huge {
+	@apply mt-huge;
+}
+.lead-huge2x {
+	@apply mt-huge2x;
+}
+.lead-huge3x {
+	@apply mt-huge3x;
+}
+
+.nolead {
+	@apply mt-0;
+}

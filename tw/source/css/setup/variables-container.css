@@ -1,0 +1,15 @@
+@theme {
+
+	--container-tiny:					20rem;			/* 320px */
+	--container-small:					32rem;			/* 512px */
+	--container-medium:					48rem;			/* 768px */
+	--container-large:					64rem;			/* 1024px */
+	--container-largewedges:			68rem;			/* 1088px */
+	--container-largex:					68rem;			/* 1088px */
+	--container-larger:					80rem;			/* 1280px */
+	--container-largest:				96rem;			/* 1536px */
+	--container-huge:					120rem;			/* 1920px */
+
+	--container-scratch:				32rem;			/* 512px */
+
+}

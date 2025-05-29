@@ -1,0 +1,151 @@
+.button,
+.wp-block-button .wp-block-button__link {
+	padding: var(--spacing-tiny) var(--spacing-medium);
+	display: inline-block;
+	border-radius: 0.5em;
+	cursor: pointer;
+}
+	.tiny.button,
+	.tiny.wp-block-button .wp-block-button__link,
+	.smaller.button,
+	.smaller.wp-block-button .wp-block-button__link {
+		padding: var(--spacing-tiny3x) var(--spacing-tiny);
+	}
+	.small.button,
+	.small.wp-block-button .wp-block-button__link {
+		padding: var(--spacing-tiny2x) var(--spacing-base);
+		border-radius: 0.5em;
+	}
+	.large.button,
+	.large.wp-block-button .wp-block-button__link {
+		padding: var(--spacing-base) var(--spacing-medium2x);
+		border-radius: 0.5em;		
+	}
+	.larger.button,
+	.larger.wp-block-button .wp-block-button__link {
+		padding: var(--spacing-medium) var(--spacing-medium4x);
+		border-radius: 0.35em;
+	}
+	.largest.button,
+	.largest.wp-block-button .wp-block-button__link,
+	.huge.button,
+	.huge.wp-block-button .wp-block-button__link,
+	.huge2x.button,
+	.huge2x.wp-block-button .wp-block-button__link,
+	.huge3x.button,
+	.huge3x.wp-block-button .wp-block-button__link {
+		padding: var(--spacing-medium2x) var(--spacing-large);
+		border-radius: 0.25em;
+	}
+
+button, 
+html input[type="button"], 
+input[type="reset"], 
+input[type="submit"], 
+a.button, 
+a.wp-block-button__link:not(.has-background) {
+	color: var(--color-button-text-link);
+	background-color: var(--color-button);
+	transition: 0.5s;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+
+button:hover, 
+html input[type="button"]:hover, 
+input[type="reset"]:hover, 
+input[type="submit"]:hover, 
+a.button:hover, button:focus, 
+html input[type="button"]:focus, 
+input[type="reset"]:focus, 
+input[type="submit"]:focus, 
+a.button:focus, 
+a.wp-block-button__link:not(.has-background):active, 
+a.wp-block-button__link:not(.has-background):focus, 
+a.wp-block-button__link:not(.has-background):hover {
+	color: var(--color-button-text-hover);
+	background-color: var(--color-button-hover);
+}
+
+.gb-button-text {
+	color: var(--color-button-text-link);
+	background-color: var(--color-button);
+}
+
+a.gb-button,
+a.gb-button:link,
+a.gb-button:visited {
+	color: var(--color-button-text-link);
+	background-color: var(--color-button);
+}
+	a.gb-button.dm,
+	a.gb-button.dm:link,
+	a.gb-button.dm:visited,
+	.darkmode a.gb-button,
+	.darkmode a.gb-button:link,
+	.darkmode a.gb-button:visited {
+		color: var(--color-button-text-link-dm);
+		background-color: var(--color-button-dm);
+	}
+
+a.gb-button:hover,
+a.gb-button:active {
+	color: var(--color-button-text-hover);
+	background-color: var(--color-button-hover);
+}
+
+	a.gb-button.dm:hover,
+	a.gb-button.dm:active,
+	.darkmode a.gb-button:hover,
+	.darkmode a.gb-button:active {
+		color: var(--color-button-text-hover-dm);
+		background-color: var(--color-button-hover-dm);
+	}
+
+.wp-block-button .wp-block-button__link {
+	font-size: inherit;
+	line-height: inherit;
+}
+
+a.wp-block-button__link,
+a.wp-block-button__link:link,
+a.wp-block-button__link:visited {
+	color: var(--color-button-text-link);
+	background-color: var(--color-button);
+	border-radius: 0;
+}
+	.dm > a.wp-block-button__link,
+	.dm > a.wp-block-button__link:link,
+	.dm > a.wp-block-button__link:visited,
+	.wp-block-buttons.dm a.wp-block-button__link,
+	.wp-block-buttons.dm a.wp-block-button__link:link,
+	.wp-block-buttons.dm a.wp-block-button__link:visited,
+	.darkmode a.wp-block-button__link,
+	.darkmode a.wp-block-button__link:link,
+	.darkmode a.wp-block-button__link:visited {
+		color: var(--color-button-text-link-dm);
+		background-color: var(--color-button-dm);
+	}
+
+a.wp-block-button__link:hover,
+a.wp-block-button__link:active {
+	color: var(--color-button-text-hover);
+	background-color: var(--bg-button-hover);
+}
+	.dm > a.wp-block-button__link:hover,
+	.dm > a.wp-block-button__link:active,
+	.wp-block-buttons.dm a.wp-block-button__link:hover,
+	.wp-block-buttons.dm a.wp-block-button__link:active,
+	.darkmode a.wp-block-button__link:hover,
+	.darkmode a.wp-block-button__link:active {
+		color: var(--color-button-text-hover-dm);
+		background-color: var(--bg-button-hover-dm);
+	}
+
+.using-mouse :focus {
+	outline: 0;
+}
+
+.using-mouse ::-moz-focus-inner {
+	border: 0;
+}

@@ -1,0 +1,17 @@
+.feature-mediainfo {
+	display: grid;
+	grid-template-rows: auto 1fr;
+	grid-template-areas: "media" "info";
+}
+
+.feature-mediainfo .media {}
+
+.feature-mediainfo .info {}
+
+.media {
+	grid-area: media;
+}
+
+.info {
+	grid-area: info;
+}

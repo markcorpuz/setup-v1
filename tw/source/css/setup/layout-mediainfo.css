@@ -1,0 +1,122 @@
+.mediainfo,
+.mediainfo-mediainfo {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-areas: 
+		"media"
+		"info";
+
+	@container contentarea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: 
+			"media info"
+	}
+	@container responsivearea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: 
+			"media info"
+	}
+}
+
+.infomedia,
+.infomedia-infomedia {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-areas: 
+		"info"
+		"media";
+
+	@container contentarea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: 
+			"info media"
+	}
+	@container responsivearea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: 
+			"info media"
+	}
+}
+
+.mediainfo-infomedia {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-areas: 
+		"info"
+		"media";
+
+	@container contentarea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: 
+			"media info"
+	}
+	@container responsivearea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: 
+			"media info"
+	}
+}
+
+.infomedia-mediainfo {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-areas: 
+		"media"
+		"info";
+
+	@container contentarea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: 
+			"info media"
+	}
+	@container responsivearea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas: 
+			"info media"
+	}
+}
+
+.media {
+	grid-area: media;
+}
+
+.info {
+	grid-area: info;
+}
+
+/* 
+ * Note: the mobile section is intentially left blank so the previous layout will take over. 
+ * This is just an amendment for desktop version.
+ */
+
+.mediainfo.mediafull,
+.mediainfo-mediainfo.mediafull,
+.mediainfo-infomedia {
+
+	@container contentarea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 512px 512px 1fr;
+		grid-template-areas: 
+			"media media info ."
+	}
+	@container responsivearea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 512px 512px 1fr;
+		grid-template-areas: 
+			"media media info ."
+	}
+}
+
+.infomedia.mediafull,
+.infomedia-infomedia.mediafull,
+.infomedia-mediainfo.mediafull {
+
+	@container contentarea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 512px 512px 1fr;
+		grid-template-areas: 
+			". info media media"
+	}
+	@container responsivearea (width >= theme('spacing.large-width')) {
+		grid-template-columns: 1fr 512px 512px 1fr;
+		grid-template-areas: 
+			". info media media"
+	}
+}

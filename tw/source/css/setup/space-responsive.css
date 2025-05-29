@@ -1,0 +1,60 @@
+.space-edges {
+	@apply mb-default @large/contentarea:mb-edges @large/responsivearea:mb-edges;
+}
+
+.space-right-top {
+	@apply mt-default @large/contentarea:mr-default @large/contentarea:mt-0;
+}
+
+.space-left-top {
+	@apply mt-default @large/contentarea:ml-default @large/contentarea:mt-0;
+}
+
+.space-right-bottom {
+	@apply mb-default @large/contentarea:mr-default @large/contentarea:mb-0;
+}
+
+.space-left-bottom {
+	@apply mb-default @large/contentarea:ml-default @large/contentarea:mb-0;
+}
+
+.nospace-small {
+	@container contentarea (width <= theme('spacing.small-width')) {
+		@apply mb-0;
+	}
+}
+	.responsivearea .nospace-small {
+		@container responsivearea (width <= theme('spacing.small-width')) {
+			@apply mb-0;
+		}
+	}
+.nospace-medium {
+	@container contentarea (width <= theme('spacing.medium-width')) {
+		@apply mb-0;
+	}
+}
+	.responsivearea .nospace-medium {
+		@container responsivearea (width <= theme('spacing.medium-width')) {
+			@apply mb-0;
+		}
+	}
+.nospace-large {
+	@container contentarea (width <= theme('spacing.large-width')) {
+		@apply mb-0;
+	}
+}
+	.responsivearea .nospace-large {
+		@container responsivearea (width <= theme('spacing.large-width')) {
+			@apply mb-0;
+		}
+	}
+.nospace-largewedges {
+	@container contentarea (width <= theme('spacing.largewedges-width')) {
+		@apply mb-0;
+	}
+}
+	.responsivearea .nospace-largewedges {
+		@container responsivearea (width <= theme('spacing.largewedges-width')) {
+			@apply mb-0;
+		}
+	}

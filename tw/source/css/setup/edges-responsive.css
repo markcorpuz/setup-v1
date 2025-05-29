@@ -1,0 +1,27 @@
+.content-wedges {
+	@apply p-default @large/contentarea:p-edges @large/contentarea:p-edges;
+}
+
+.content-wedges-v {
+	@apply py-default @large/contentarea:py-edges @large/contentarea:py-edges;
+}
+
+.content-wedges-h {
+	@apply px-default @large/contentarea:px-edges @large/contentarea:px-edges;
+}
+
+.edges-right-top {
+	@apply pt-default @large/contentarea:pr-edges @large/contentarea:pt-0;
+}
+
+.edges-left-top {
+	@apply pt-default @large/contentarea:pl-edges @large/contentarea:pt-0;
+}
+
+.edges-right-bottom {
+	@apply pb-default @large/contentarea:pr-edges @large/contentarea:pb-0;
+}
+
+.edges-left-bottom {
+	@apply pb-default @large/contentarea:pl-edges @large/contentarea:pb-0;
+}

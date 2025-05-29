@@ -1,0 +1,42 @@
+.responsivearea {
+	container-type: inline-size;
+	container-name: responsivearea;
+}
+
+.autosize {
+	container-type: inline-size;
+}
+
+.outer {}
+
+.inner-tiny {
+	@apply max-w-tiny-width mx-auto;
+}
+
+.inner-small {
+	@apply max-w-small-width mx-auto;
+}
+
+.inner-medium {
+	@apply max-w-medium-width mx-auto;
+}
+
+.inner-large {
+	@apply max-w-large-width mx-auto;
+}
+
+.inner-largewedges {
+	@apply max-w-largewedges-width mx-auto;
+}
+
+.inner-larger {
+	@apply max-w-larger-width mx-auto;
+}
+
+.inner-largest {
+	@apply max-w-largest-width mx-auto;
+}
+
+.inner-huge {
+	@apply max-w-huge-width mx-auto;
+}

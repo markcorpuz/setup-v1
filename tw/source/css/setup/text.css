@@ -1,0 +1,67 @@
+.tiny3x {
+	@apply text-tiny3x-text;
+}
+
+.tiny2x {
+	@apply text-tiny2x-text;
+}
+
+.tiny {
+	@apply text-tiny-text;
+}
+
+.smaller {
+	@apply text-smaller-text;
+}
+
+.small {
+	@apply text-small-text;
+}
+
+.base {
+	@apply text-small-text @medium:text-base-text;
+}
+
+.main {
+	@apply text-base-text @medium:text-main-text;
+}
+
+.medium {
+	@apply text-main-text @medium:text-medium-text;
+}
+
+.medium2x {
+	@apply text-medium-text @medium:text-medium2x-text @medium:tracking-tight;
+}
+
+.medium3x {
+	@apply text-medium-text tracking-tighter @medium:text-medium2x-text @large:text-medium3x-text;
+}
+
+.medium4x {
+	@apply text-medium2x-text tracking-tighter @medium:text-medium3x-text @large:text-medium4x-text;
+}
+
+.large {
+	@apply text-medium2x-text tracking-tighter @small:text-medium3x-text @medium:text-medium4x-text @large:text-large-text;
+}
+
+.larger {
+	@apply text-medium3x-text tracking-tighter @small:text-medium4x-text @medium:text-large-text @large:text-larger-text;
+}
+
+.largest {
+	@apply text-medium4x-text tracking-tighter @small:text-large-text @medium:text-larger-text @large:text-largest-text;
+}
+
+.huge {
+	@apply text-large-text tracking-tighter @small:text-larger-text @medium:text-largest-text @large:text-huge-text;
+}
+
+.huge2x {
+	@apply text-larger-text tracking-tighter @small:text-largest-text @medium:text-huge-text @large:text-huge2x-text;
+}
+
+.huge3x {
+	@apply text-largest-text tracking-tighter @small:text-huge-text @medium:text-huge2x-text @large:text-huge3x-text;
+}

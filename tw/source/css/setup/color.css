@@ -1,0 +1,35 @@
+.black {
+	@apply text-black;
+}
+
+.darkest {
+	@apply text-darkest;
+}
+
+.darker {
+	@apply text-darker;
+}
+
+.dark {
+	@apply text-dark;
+}
+
+.mid {
+	@apply text-mid;
+}
+
+.light {
+	@apply text-light;
+}
+
+.lighter {
+	@apply text-lighter;
+}
+
+.lightest {
+	@apply text-lightest;
+}
+
+.white {
+	@apply text-white;
+}

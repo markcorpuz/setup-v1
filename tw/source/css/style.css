@@ -1,32 +1,84 @@
-@import "./setup/wp.css";
+@import "./setup/wp";
 @import "tailwindcss";
 
-@import "./gp/00-reset.css";
-@import "./gp/01-elements.css";
-@import "./gp/02-forms.css";
-@import "./gp/03-links.css";
-@import "./gp/04-alignments.css";
-@import "./gp/05-accessibility.css";
-@import "./gp/06-navigation.css";
-@import "./gp/07-dropdownmenus.css";
-@import "./gp/08-sidebarnavigation.css";
-@import "./gp/09-postnavigation.css";
-@import "./gp/10-header.css";
-@import "./gp/11-postcontent.css";
-@import "./gp/12-media.css";
-@import "./gp/13-captions.css";
-@import "./gp/14-galleries.css";
-@import "./gp/15-postloopblock.css";
-@import "./gp/16-widgets.css";
-@import "./gp/17-contentlayout.css";
-@import "./gp/18-onecontainer.css";
-@import "./gp/19-separatecontainers.css";
-@import "./gp/20-fullwidthcontent.css";
-@import "./gp/21-containedcontent.css";
-@import "./gp/22-sidebars.css";
-@import "./gp/23-footer.css";
-@import "./gp/24-featuredimages.css";
-@import "./gp/25-icons.css";
-@import "./gp/26-compatibility.css";
-@import "./gp/27-mobile.css";
-@import "./gp/28-breakpoint.css";
+@import "./setup/variables-color";
+@import "./setup/variables-text";
+@import "./setup/variables-space";
+@import "./setup/variables-breakpoint";
+@import "./setup/variables-container";
+
+/* ELEMENTS */
+@import "./gp/00-reset";
+@import "./setup/elements";
+@import "./setup/fonts";
+
+/* LINKS & BUTTONS */
+@import "./setup/forms";
+@import "./setup/links";
+@import "./setup/buttons";
+
+@import "./setup/alignments";
+@import "./gp/05-accessibility";
+@import "./setup/navigation";
+@import "./gp/07-dropdownmenus";
+
+/* NAVIGATION */
+@import "./gp/08-sidebarnavigation";
+@import "./gp/09-postnavigation";
+
+/* HEADER */
+@import "./setup/header";
+
+@import "./gp/11-postcontent";
+@import "./gp/12-media";
+@import "./gp/13-captions";
+@import "./gp/14-galleries";
+@import "./gp/15-postloopblock";
+
+/* WIDGETS */
+@import "./setup/widgets";
+
+/* LAYOUTS */
+@import "./setup/contentlayout";
+@import "./setup/onecontainer";
+@import "./setup/separatecontainers";
+@import "./gp/20-fullwidthcontent";
+@import "./gp/21-containedcontent";
+@import "./gp/22-sidebars";
+
+/* FOOTER */
+@import "./setup/footer";
+
+@import "./gp/24-featuredimages";
+@import "./gp/25-icons";
+@import "./setup/compatibility";
+@import "./setup/mobile";
+@import "./gp/28-breakpoint";
+
+/* CREDIT */
+@import "./setup/credit";
+
+/* SELECTORS */
+@import "./setup/container";
+@import "./setup/box";
+@import "./setup/icon";
+@import "./setup/grid";
+@import "./setup/color";
+@import "./setup/space";
+@import "./setup/space-responsive";
+@import "./setup/lead";
+@import "./setup/lead-responsive";
+@import "./setup/edges";
+@import "./setup/edges-responsive";
+@import "./setup/text-intro";
+@import "./setup/text";
+@import "./setup/weight";
+
+/* BLOCKS */
+@import "./setup/details";
+
+/* LAYOUT */
+@import "./setup/layout-mainside";
+@import "./setup/layout-mediainfo";
+@import "./setup/layout-iconinfo";
+@import "./setup/layout-feature";

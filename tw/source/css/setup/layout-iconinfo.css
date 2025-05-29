@@ -1,0 +1,37 @@
+.iconinfo {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	grid-template-areas: 
+		"icon"
+		"info";
+
+	@container contentarea (width >= theme('spacing.medium-width')) {
+		grid-template-columns: auto 1fr;
+		grid-template-areas: 
+			"icon info";
+	}
+	@container responsivearea (width >= theme('spacing.medium-width')) {
+		grid-template-columns: auto 1fr;
+		grid-template-areas: 
+			"icon info";
+	}
+}
+
+.infoicon {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	grid-template-areas: 
+		"icon"
+		"info";
+
+	@container contentarea (width >= theme('spacing.medium-width')) {
+		grid-template-columns: 1fr auto;
+		grid-template-areas: 
+			"info icon";
+	}
+	@container responsivearea (width >= theme('spacing.medium-width')) {
+		grid-template-columns: 1fr auto;
+		grid-template-areas: 
+			"info icon";
+	}
+}

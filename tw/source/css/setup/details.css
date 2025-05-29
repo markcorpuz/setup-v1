@@ -1,0 +1,119 @@
+details {
+	@apply mb-main;
+}
+
+details > summary {
+	/* list-style-position: outside; */
+	display: grid;
+	grid-template-columns: auto 1fr;
+	grid-template-areas: "trigger .";
+	grid-gap: 0.5rem;
+}
+
+	.details-small > details > summary,
+	details.details-small > summary {
+		@apply text-small-text;
+	}
+	.details-medium > details > summary,
+	details.details-medium > summary {
+		@apply text-main-text md:text-medium-text;
+	}
+	.details-medium2x > details > summary,
+	details.details-medium2x > summary {
+		@apply text-medium-text md:text-medium2x-text;
+	}
+	.details-medium3x > details > summary,
+	details.details-medium3x > summary {
+		@apply text-medium-text md:text-medium2x-text lg:text-medium3x-text;
+	}
+	.details-medium4x > details > summary,
+	details.details-medium4x > summary {
+		@apply text-medium2x-text md:text-medium3x-text lg:text-medium4x-text;
+	}
+	.details-large > details > summary,
+	details.details-large > summary {
+		@apply text-medium2x-text sm:text-medium3x-text md:text-medium4x-text lg:text-large-text;
+	}
+	.details-larger > details > summary,
+	details.details-larger > summary {
+		@apply text-medium3x-text sm:text-medium4x-text md:text-large-text lg:text-larger-text;
+	}
+	.details-largest > details > summary,
+	details.details-largest > summary {
+		@apply text-medium4x-text sm:text-large-text md:text-larger-text lg:text-largest-text;
+	}
+
+.details-rtrigger > details > summary,
+details.details-rtrigger > summary {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	grid-template-areas: ". trigger";
+	grid-gap: 1.125rem;
+}
+
+.details-notrigger > details > summary,
+details.details-notrigger > summary {
+	display: block;
+}
+
+details > summary:link,
+details > summary:visited {
+	@apply text-link;
+}
+
+details > summary:hover,
+details > summary:active {
+	@apply text-link;
+}
+
+details > summary::marker {
+	content: none;
+}
+
+details > summary::after {
+	grid-area: trigger;
+	font-size: 1.25rem;
+	line-height: 1;
+	font-weight: 700;
+	content: "+";
+}
+.details-notrigger > details > summary::after,
+details.details-notrigger > summary::after {
+	content: none;
+}
+
+details[open] > summary::after {
+	content: "-";
+}
+
+.details-notrigger > details[open] > summary::after,
+details[open].details-notrigger > summary::after {
+	content: none;
+}
+
+details[open] > summary {
+	@apply mb-main;
+}
+
+details[open] > summary::marker {}
+
+details[open] {}
+
+summary {}
+
+summary::marker {}
+
+.details-wline > details,
+details.details-wline {
+	@apply pt-main pb-main mb-0 border-t border-lightest;
+}
+
+.details-tline > details,
+details.details-tline {
+	@apply pt-main pb-main mb-0 border-t border-lightest;
+}
+
+.details-bline > details,
+details.details-bline {
+	@apply pt-main pb-main mb-0 border-b border-lightest;
+}
