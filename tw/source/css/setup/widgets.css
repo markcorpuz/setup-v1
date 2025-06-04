@@ -2,7 +2,7 @@
 # Widgets
 --------------------------------------------------------------*/
 .widget-area .widget {
-	padding: 40px;
+	padding: 0;
 }
 
 .widget select {
@@ -15,11 +15,9 @@
 }
 
 .widget-title {
-	margin-bottom: 30px;
-	font-size: 20px;
-	line-height: 1.5;
 	font-weight: normal;
 	text-transform: none;
+	@apply text-medium-text mb-default;
 }
 
 .widget ul,
@@ -40,7 +38,7 @@
 }
 
 .footer-widgets .widget {
-	margin-bottom: 30px;
+	@apply mb-default;
 }
 
 .sidebar .widget:last-child,

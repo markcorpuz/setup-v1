@@ -1,11 +1,15 @@
 /*--------------------------------------------------------------
 # Footer
 --------------------------------------------------------------*/
+.site-footer {
+	@apply px-default py-tiny;
+}
+
 .inside-site-info {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	padding: 20px 40px;
+	padding: 0;
 }
 
 .site-info {

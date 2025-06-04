@@ -5,43 +5,25 @@
 .separate-containers .comments-area,
 .separate-containers .page-header,
 .separate-containers .paging-navigation {
-	padding: 40px;
+	padding: 0;
 }
 
-.separate-containers .site-main {
-	margin: 20px;
-}
+.separate-containers .site-main {}
 
-.separate-containers.no-sidebar .site-main {
-	margin-left: 0;
-	margin-right: 0;
-}
+.separate-containers.no-sidebar .site-main {}
 
 .separate-containers.right-sidebar .site-main,
-.separate-containers.both-right .site-main {
-	margin-left: 0;
-}
+.separate-containers.both-right .site-main {}
 
 .separate-containers.left-sidebar .site-main,
-.separate-containers.both-left .site-main {
-	margin-right: 0;
-}
+.separate-containers.both-left .site-main {}
 
 .separate-containers .inside-right-sidebar,
-.separate-containers .inside-left-sidebar {
-	margin-top: 20px;
-	margin-bottom: 20px;
-}
+.separate-containers .inside-left-sidebar {}
 
-.inside-page-header {
-	padding: 40px;
-}
+.inside-page-header {}
 
-.widget-area .main-navigation {
-	margin-bottom: 20px;
-}
+.widget-area .main-navigation {}
 
 .separate-containers .site-main > *:last-child,
-.one-container .site-main > *:last-child {
-	margin-bottom: 0;
-}
+.one-container .site-main > *:last-child {}

@@ -1,15 +1,270 @@
 /*--------------------------------------------------------------
 # Content Layout
 --------------------------------------------------------------*/
-.site-content {
-	display: flex;
+
+/* 
+ * body > 
+ * site grid-container container >
+ * site-content >
+ * content-area & sidebar(s) >
+ * site-main
+ * post
+ */
+
+body {
+	container-type: inline-size;
 }
 
-.grid-container {
-	margin-left: auto;
-	margin-right: auto;
-	max-width: 1200px;
+/* site grid-container container */
+
+.site {}
+
+.container.grid-container {
+	/* cancels gp defined width */
+	max-width: none;
 }
+
+.grid-container {}
+
+.container {}
+
+/* site-content */
+
+/*
+ * site-content has display flex by default
+ * site-content determines the padding around the main content area
+ */
+
+.site-content {
+	container-type: inline-size;
+	container-name: sitecontent;
+}
+
+	.one-container .site-content,
+	.grid-container .site-content {}
+	@media screen(mediummaxscreen) {
+		.one-container .site-content,
+		.grid-container .site-content {}
+	}
+	.sitecontent-noedges .site-content,
+	.sitecontent-noedges.one-container .site-content,
+	.sitecontent-noedges.grid-container .site-content {}
+	.sitecontent-noedges-v .site-content,
+	.sitecontent-noedges-v.one-container .site-content,
+	.sitecontent-noedges-v.grid-container .site-content {}
+	@media screen(mediummaxscreen) {
+		.sitecontent-noedges .site-content,
+		.sitecontent-noedges.one-container .site-content,
+		.sitecontent-noedges.grid-container .site-content {}
+		.sitecontent-noedges-v .site-content,
+		.sitecontent-noedges-v.one-container .site-content,
+		.sitecontent-noedges-v.grid-container .site-content {
+			/*
+			padding-top: 0;
+			padding-bottom: 0;
+			*/
+		}
+	}
+
+	.no-sidebar .site-content {}
+	@media screen(nosbarscreen) {
+		.no-sidebar .site-content {}
+		.no-sidebar.full-width-content .site-content {}
+	}
+
+	.left-sidebar .site-content {}
+	@media screen(onesbarscreen) {
+		.left-sidebar .site-content {}
+		.left-sidebar.full-width-content .site-content {}
+	}
+
+	.right-sidebar .site-content {}
+	@media screen(onesbarscreen) {
+		.right-sidebar .site-content {}
+		.right-sidebar.full-width-content .site-content {}
+	}
+
+	.both-sidebars .site-content {}
+	@media screen(twosbarscreen) {
+		.both-sidebars .site-content {}
+		.both-sidebars.full-width-content .site-content {}
+	}
+
+	.both-left .site-content {}
+	@media screen(twosbarscreen) {
+		.both-left .site-content {}
+		.both-left.full-width-content .site-content {}
+	}
+
+	.both-right .site-content {}
+	@media screen(twosbarscreen) {
+		.both-right .site-content {}
+		.both-right.full-width-content .site-content {}
+	}
+
+/* content-area editor */
+
+.editor-visual-editor {
+	container-type: inline-size;
+	container-name: contentarea;
+}
+
+/* content-area */
+
+.content-area {
+
+	container-type: inline-size;
+	container-name: contentarea;
+
+	background-color: #FCFCFC;
+
+	@apply px-default;
+
+    @container sitecontent (width >= theme('spacing.large-width')) {}
+	@container sitecontent (width >= theme('spacing.largewedges-width')) {
+		@apply px-0;
+	}
+    @container sitecontent (width >= theme('spacing.larger-width')) {}
+
+}
+
+	.no-sidebar .content-area {}
+
+	.site-content .content-area {}
+	@media screen(nosbarscreen) {
+		.site-content .content-area {}
+	}
+
+	.no-sidebar .content-area {}
+	@media screen(nosbarscreen) {
+		.no-sidebar .content-area {}
+		.no-sidebar.full-width-content .content-area {}
+	}
+
+	.left-sidebar .content-area,
+	.right-sidebar .content-area {}
+	@media screen(onesbarscreen) {
+		.left-sidebar .content-area,
+		.right-sidebar .content-area {}
+		.left-sidebar.full-width-content .content-area,
+		.right-sidebar.full-width-content .content-area {}
+	}
+
+	.both-sidebars .content-area,
+	.both-left .content-area,
+	.both-right .content-area {}
+	@media screen(twosbarscreen) {
+		.both-sidebars .content-area,
+		.both-left .content-area,
+		.both-right .content-area {}
+		.both-sidebars.full-width-content .content-area,
+		.both-left.full-width-content .content-area,
+		.both-right.full-width-content .content-area {}
+	}
+
+/* content-area > site-main */
+
+.site-main {
+	container-type: inline-size;
+	container-name: sitemain;
+
+	@apply max-w-large-width bg-white;
+}
+
+	.separate-containers.no-sidebar .site-main {
+		@apply mx-auto;
+	}
+
+	.right-sidebar .site-main {}
+
+.sidebar .widget,
+.page-header,
+.site-main > * {
+	/*
+	margin-bottom: 20px;
+	*/
+}
+
+/* container */
+
+@container sitecontent (width < 769px) {
+	.separate-containers .inside-article {
+		/*
+		padding: 0;
+		*/
+	}
+	.container .site-content .content-area {
+		/*
+		width: 100%;
+		*/
+	}	
+}
+
+@container sitecontent (width < 1088px) {
+	.content-area {
+		/*
+		padding-right: 2rem;
+		padding-left: 2rem;
+		width: 100%;
+		*/
+	}
+}
+
+@container sitecontent (width > 1087px) {
+	.content-area {
+		/*
+		padding-right: 2rem;
+		padding-left: 2rem;
+		*/
+	}
+	.site-main,
+	.separate-containers.no-sidebar .site-main {
+		/*
+		max-width: var(--width-large);
+		margin: 0 auto;
+		*/
+	}
+}
+
+@container contentarea (width > 1087px) {
+	.site-main {}
+}
+
+/* sidebar(s) */
+
+/*
+ * 320px is the maximum default with for the sidebar
+ */
+
+.sidebar {
+	margin-right: 2rem;
+	margin-left: 2rem;
+}
+
+	.is-right-sidebar {}
+
+	.both-sidebars .is-right-sidebar {}
+
+	.both-left .is-right-sidebar {}
+
+	.both-right .is-right-sidebar {}
+
+	.left-sidebar .is-right-sidebar,
+	.right-sidebar .is-right-sidebar {}
+	.both-sidebars .is-right-sidebar,
+	.both-left .is-right-sidebar,
+	.both-right .is-right-sidebar {}
+
+	.is-left-sidebar {}
+
+	.both-sidebars .is-left-sidebar {}
+
+	.both-left .is-left-sidebar {}
+
+	.both-right .is-left-sidebar {}
+
+
+/* content-area - sidebar(s) */
 
 .sidebar .widget,
 .page-header,
@@ -19,10 +274,20 @@
 
 .both-right .inside-left-sidebar,
 .both-left .inside-left-sidebar {
-	margin-right: 10px;
+	margin-right: 0;
 }
 
 .both-right .inside-right-sidebar,
 .both-left .inside-right-sidebar {
-	margin-left: 10px;
+	margin-left: 0;
 }
+
+	.sitecontent-nolead .site-content,
+	.sitecontent-nolead.one-container .site-content {
+		padding-top: 0;
+	}
+
+	.sitecontent-nospace .site-content,
+	.sitecontent-nospace.one-container .site-content {
+		padding-bottom: 0;
+	}

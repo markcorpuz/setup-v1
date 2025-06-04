@@ -3,12 +3,12 @@
 --------------------------------------------------------------*/
 .alignleft {
 	float: left;
-	margin-right: 1.5em;
+	@apply mr-main;
 }
 
 .alignright {
 	float: right;
-	margin-left: 1.5em;
+	@apply ml-main;
 }
 
 .aligncenter {
@@ -31,4 +31,66 @@
 	margin-right: calc( -100vw / 2 + 100% / 2);
 	max-width: 100vw;
 	width: auto;
+}
+
+.alignwide,
+.entry-content .alignwide {
+	margin-left: calc( -100vw / 2 + 100% / 2);
+	margin-right: calc( -100vw / 2 + 100% / 2);
+	max-width: 100vw;
+	width: auto;
+
+    @container contentarea (width >= theme('spacing.large-width')) {
+	    margin-left: calc(theme('spacing.default') * -1);
+	    width: calc(100% + calc(theme('spacing.default') * 2));
+	    max-width: calc(100% + calc(theme('spacing.default') * 2));
+    }
+    @container contentarea (width >= theme('spacing.largewedges-width')) {
+	    margin-left: calc(theme('spacing.edges') * -1);
+	    width: calc(100% + calc(theme('spacing.edges') * 2));
+	    max-width: calc(100% + calc(theme('spacing.edges') * 2));
+    }
+    @container contentarea (width >= theme('spacing.larger-width')) {}
+}
+
+.alignwide.alignwide-larger,
+.entry-content .alignwide.alignwide-larger {
+	margin-left: calc( -100vw / 2 + 100% / 2);
+	margin-right: calc( -100vw / 2 + 100% / 2);
+	max-width: 100vw;
+	width: auto;
+
+  	@container contentarea (width >= theme('spacing.larger-width')) {
+	    margin-left: calc(calc(( theme('spacing.larger-width') - theme('spacing.large-width') ) / 2) * -1);
+	    width: theme('spacing.larger-width');
+	    max-width: theme('spacing.larger-width');
+  	}
+}
+
+.alignwide.alignwide-largest,
+.entry-content .alignwide.alignwide-largest {
+	margin-left: calc( -100vw / 2 + 100% / 2);
+	margin-right: calc( -100vw / 2 + 100% / 2);
+	max-width: 100vw;
+	width: auto;
+
+  	@container contentarea (width >= theme('spacing.largest-width')) {
+	    margin-left: calc(calc(( theme('spacing.largest-width') - theme('spacing.large-width') ) / 2) * -1);
+	    width: theme('spacing.largest-width');
+	    max-width: theme('spacing.largest-width');
+  	}
+}
+
+.alignwide.alignwide-huge,
+.entry-content .alignwide.alignwide-huge {
+	margin-left: calc( -100vw / 2 + 100% / 2);
+	margin-right: calc( -100vw / 2 + 100% / 2);
+	max-width: 100vw;
+	width: auto;
+
+  	@container contentarea (width >= theme('spacing.huge-width')) {
+	    margin-left: calc(calc(( theme('spacing.huge-width') - theme('spacing.large-width') ) / 2) * -1);
+	    width: theme('spacing.huge-width');
+	    max-width: theme('spacing.huge-width');
+  	}
 }

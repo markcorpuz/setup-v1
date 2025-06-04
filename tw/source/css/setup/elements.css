@@ -6,16 +6,17 @@ button,
 input,
 select,
 textarea {
-	font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
-	font-weight: normal;
+	font-family: "Inter", -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 	text-transform: none;
-	font-size: 17px;
-	line-height: 1.5;
+	@apply bg-body text-text font-text;
 }
 
 p {
-	margin-bottom: 1.5em;
+	@apply mb-text;
 }
+	p.has-background {
+		@apply p-0;
+	}
 
 h1,
 h2,
@@ -27,6 +28,7 @@ h6 {
 	font-size: 100%;
 	font-style: inherit;
 	font-weight: inherit;
+	@apply mb-text;
 }
 
 pre {
@@ -34,10 +36,10 @@ pre {
 	font-family: inherit;
 	font-size: inherit;
 	line-height: normal;
-	margin-bottom: 1.5em;
 	padding: 20px;
 	overflow: auto;
 	max-width: 100%;
+	@apply mb-text;
 }
 
 blockquote {
@@ -96,50 +98,39 @@ fieldset {
 
 fieldset legend {
 	padding: 0;
-	margin-bottom: 1.5em;
+	@apply mb-text;
 }
 
 h1 {
-	font-size: 42px;
-	margin-bottom: 20px;
-	line-height: 1.2em;
-	font-weight: normal;
 	text-transform: none;
+	@apply text-medium3x-text tracking-tight @small:text-medium4x-text @medium:text-large-text @large:text-larger-text;
 }
 
 h2 {
-	font-size: 35px;
-	margin-bottom: 20px;
-	line-height: 1.2em;
-	font-weight: normal;
 	text-transform: none;
+	@apply text-medium2x-text tracking-tight @small:text-medium3x-text @medium:text-medium4x-text @large:text-large-text;
 }
 
 h3 {
-	font-size: 29px;
-	margin-bottom: 20px;
-	line-height: 1.2em;
-	font-weight: normal;
 	text-transform: none;
+	@apply text-medium-text @medium:text-medium2x-text @medium:tracking-tight;
 }
 
 h4 {
-	font-size: 24px;
+	@apply text-main-text @medium:text-medium-text;
 }
 
 h5 {
-	font-size: 20px;
+	@apply text-base-text @medium:text-main-text;
 }
 
-h4,
-h5,
 h6 {
-	margin-bottom: 20px;
+	@apply text-small-text;
 }
 
 ul,
 ol {
-	margin: 0 0 1.5em 3em;
+	@apply mb-text;
 }
 
 ul {

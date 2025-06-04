@@ -12,6 +12,8 @@ input[type="submit"] {
 	-webkit-appearance: button;
 	/* Corrects inability to style clickable 'input' types in iOS */
 	padding: 10px 20px;
+
+	@apply bg-button hover:bg-button-hover text-button-text hover:text-button-text-hover;
 }
 
 input[type="text"],

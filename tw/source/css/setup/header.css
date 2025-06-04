@@ -2,28 +2,29 @@
 # Header
 --------------------------------------------------------------*/
 .site-header {
+	container-type: inline-size;
+	container-name: siteheader;
 	position: relative;
+	@apply px-default py-tiny;
 }
 
 .inside-header {
-	padding: 20px 40px;
+	padding: 0;
 }
 
 .main-title {
 	margin: 0;
-	font-size: 25px;
-	line-height: 1.2em;
 	word-wrap: break-word;
-	font-weight: bold;
 	text-transform: none;
+
+	@apply text-medium2x-text md:text-large-text font-bold leading-[1.2];
 }
 
 .site-description {
 	margin: 0;
-	line-height: 1.5;
-	font-weight: normal;
 	text-transform: none;
-	font-size: 15px;
+
+	@apply text-main-text md:text-medium-text font-normal leading-[1.2];
 }
 
 .site-logo {
@@ -35,11 +36,6 @@
 	vertical-align: middle;
 }
 
-.inside-header {
-	display: flex;
-	align-items: center;
-}
-
 .header-widget {
 	margin-left: auto;
 }
@@ -49,7 +45,7 @@
 }
 
 .nav-float-right .header-widget {
-	margin-left: 20px;
+	@apply ml-default;
 }
 
 .nav-float-right #site-navigation {
@@ -63,8 +59,8 @@
 
 .nav-float-left .header-widget {
 	margin-left: 0;
-	margin-right: 20px;
 	order: -15;
+	@apply mr-default;
 }
 
 .header-aligned-center:not([class*="nav-float-"]) .inside-header {
@@ -100,5 +96,5 @@
 }
 
 .site-branding-container .site-logo {
-	margin-right: 1em;
+	@apply mr-default;
 }
