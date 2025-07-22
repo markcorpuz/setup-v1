@@ -116,7 +116,7 @@
 /* MEDIUM */
 
 .grid-963 {
-	@apply grid @medium/contentarea:grid-cols-6;
+	@apply grid @medium:grid-cols-6;
 }
 
 .grid-942,
@@ -136,7 +136,7 @@
 
 .grid-442,
 .grid-441 {
-	@apply grid @medium/contentarea:grid-cols-4;
+	@apply grid @medium:grid-cols-4;
 }
 
 .grid-932,
@@ -158,7 +158,7 @@
 .grid-431,
 
 .grid-332 {
-	@apply grid @medium/contentarea:grid-cols-3;
+	@apply grid @medium:grid-cols-3;
 }
 
 .grid-922,
@@ -183,7 +183,7 @@
 .grid-322,
 .grid-321,
 .grid-32 {
-	@apply grid @medium/contentarea:grid-cols-2;
+	@apply grid @medium:grid-cols-2;
 }
 
 .grid-41,
@@ -194,7 +194,7 @@
 .grid-221,
 .grid-211,
 .grid-21 {
-	@apply grid @medium/contentarea:grid-cols-1;
+	@apply grid @medium:grid-cols-1;
 }
 
 /* LARGE */
@@ -206,7 +206,7 @@
 .grid-931,
 .grid-922,
 .grid-921 {
-	@apply grid @large/contentarea:grid-cols-9;
+	@apply grid @large:grid-cols-9;
 }
 
 .grid-842,
@@ -215,7 +215,7 @@
 .grid-831,
 .grid-822,
 .grid-821 {
-	@apply grid @large/contentarea:grid-cols-8;
+	@apply grid @large:grid-cols-8;
 }
 
 .grid-742,
@@ -224,7 +224,7 @@
 .grid-731,
 .grid-722,
 .grid-721 {
-	@apply grid @large/contentarea:grid-cols-7;
+	@apply grid @large:grid-cols-7;
 }
 
 .grid-642,
@@ -233,7 +233,7 @@
 .grid-631,
 .grid-622,
 .grid-621 {
-	@apply grid @large/contentarea:grid-cols-6;
+	@apply grid @large:grid-cols-6;
 }
 
 .grid-542,
@@ -242,7 +242,7 @@
 .grid-531,
 .grid-522,
 .grid-521 {
-	@apply grid @large/contentarea:grid-cols-5;
+	@apply grid @large:grid-cols-5;
 }
 
 .grid-442,
@@ -253,7 +253,7 @@
 .grid-421,
 .grid-42,
 .grid-41 {
-	@apply grid @large/contentarea:grid-cols-4;
+	@apply grid @large:grid-cols-4;
 }
 
 .grid-332,
@@ -262,194 +262,224 @@
 .grid-311,
 .grid-32,
 .grid-31 {
-	@apply grid @large/contentarea:grid-cols-3;
+	@apply grid @large:grid-cols-3;
 }
 
 .grid-221,
 .grid-211,
 .grid-21 {
-	@apply grid @large/contentarea:grid-cols-2;
+	@apply grid @large:grid-cols-2;
 }
 
 
+.gap,
 .grid-gap,
 .grid-gap > .wp-block-group__inner-container {
 	@apply gap-default;
 }
+	.gap-tiny,
 	.grid-gap-tiny,
 	.grid-gap-tiny > .wp-block-group__inner-container {
 		@apply gap-tiny;
 	}
+	.gap-smaller,
 	.grid-gap-smaller,
 	.grid-gap-smaller > .wp-block-group__inner-container {
 		@apply gap-smaller;
 	}
+	.gap-small,
 	.grid-gap-small,
 	.grid-gap-small > .wp-block-group__inner-container {
 		@apply gap-small;
 	}
+	.gap-base,
 	.grid-gap-base,
 	.grid-gap-base > .wp-block-group__inner-container {
 		@apply gap-base;
 	}
+	.gap-default,
 	.grid-gap-default,
 	.grid-gap-default > .wp-block-group__inner-container {
 		@apply gap-default;
 	}
+	.gap-medium,
 	.grid-gap-medium,
 	.grid-gap-medium > .wp-block-group__inner-container {
 		@apply gap-medium;
 	}
+	.gap-medium2x,
 	.grid-gap-medium2x,
 	.grid-gap-medium2x > .wp-block-group__inner-container {
 		@apply gap-medium2x;
 	}
+	.gap-medium3x,
 	.grid-gap-medium3x,
 	.grid-gap-medium3x > .wp-block-group__inner-container {
 		@apply gap-medium3x;
 	}
+	.gap-medium4x,
 	.grid-gap-medium4x,
 	.grid-gap-medium4x > .wp-block-group__inner-container {
 		@apply gap-medium4x;
 	}
-	.grid-gap-edges,
-	.grid-gap-edges > .wp-block-group__inner-container {
-		@apply gap-edges;
-	}
+	.gap-large,
 	.grid-gap-large,
 	.grid-gap-large > .wp-block-group__inner-container {
 		@apply gap-large;
 	}
+	.gap-larger,
 	.grid-gap-larger,
 	.grid-gap-larger > .wp-block-group__inner-container {
 		@apply gap-larger;
 	}
+	.gap-largest,
 	.grid-gap-largest,
 	.grid-gap-largest > .wp-block-group__inner-container {
 		@apply gap-largest;
 	}
+	.gap-edges,
 	.grid-gap-edges,
 	.grid-gap-edges > .wp-block-group__inner-container {
 		@apply gap-edges;
 	}
 
+.gap-row,
 .grid-row-gap,
 .grid-row-gap > .wp-block-group__inner-container {
 	@apply gap-y-default;
 }
+	.gap-tiny-row,
 	.grid-row-gap-tiny,
 	.grid-row-gap-tiny > .wp-block-group__inner-container {
 		@apply gap-y-tiny;
 	}
+	.gap-smaller-row,
 	.grid-row-gap-smaller,
 	.grid-row-gap-smaller > .wp-block-group__inner-container {
 		@apply gap-y-smaller;
 	}
+	.gap-small-row,
 	.grid-row-gap-small,
 	.grid-row-gap-small > .wp-block-group__inner-container {
 		@apply gap-y-small;
 	}
+	.gap-base-row,
 	.grid-row-gap-base,
 	.grid-row-gap-base > .wp-block-group__inner-container {
 		@apply gap-y-base;
 	}
+	.gap-default-row,
 	.grid-row-gap-default,
 	.grid-row-gap-default > .wp-block-group__inner-container {
 		@apply gap-y-default;
 	}
+	.gap-medium-row,
 	.grid-row-gap-medium,
 	.grid-row-gap-medium > .wp-block-group__inner-container {
 		@apply gap-y-medium;
 	}
+	.gap-medium2x-row,
 	.grid-row-gap-medium2x,
 	.grid-row-gap-medium2x > .wp-block-group__inner-container {
 		@apply gap-y-medium2x;
 	}
+	.gap-medium3x-row,
 	.grid-row-gap-medium3x,
 	.grid-row-gap-medium3x > .wp-block-group__inner-container {
 		@apply gap-y-medium3x;
 	}
+	.gap-medium4x-row,
 	.grid-row-gap-medium4x,
 	.grid-row-gap-medium4x > .wp-block-group__inner-container {
 		@apply gap-y-medium4x;
 	}
-	.grid-row-gap-edges,
-	.grid-row-gap-edges > .wp-block-group__inner-container {
-		@apply gap-y-edges;
-	}
+	.gap-large-row,
 	.grid-row-gap-large,
 	.grid-row-gap-large > .wp-block-group__inner-container {
 		@apply gap-y-large;
 	}
+	.gap-larger-row,
 	.grid-row-gap-larger,
 	.grid-row-gap-larger > .wp-block-group__inner-container {
 		@apply gap-y-larger;
 	}
+	.gap-largest-row,
 	.grid-row-gap-largest,
 	.grid-row-gap-largest > .wp-block-group__inner-container {
 		@apply gap-y-largest;
 	}
+	.gap-edges-row,
 	.grid-row-gap-edges,
 	.grid-row-gap-edges > .wp-block-group__inner-container {
 		@apply gap-y-edges;
 	}
 
+.gap-column,
 .grid-column-gap,
 .grid-column-gap > .wp-block-group__inner-container {
 	@apply gap-x-default;
 }
+	.gap-tiny-column,
 	.grid-column-gap-tiny,
 	.grid-column-gap-tiny > .wp-block-group__inner-container {
 		@apply gap-x-tiny;
 	}
+	.gap-smaller-column,
 	.grid-column-gap-smaller,
 	.grid-column-gap-smaller > .wp-block-group__inner-container {
 		@apply gap-x-smaller;
 	}
+	.gap-small-column,
 	.grid-column-gap-small,
 	.grid-column-gap-small > .wp-block-group__inner-container {
 		@apply gap-x-small;
 	}
+	.gap-base-column,
 	.grid-column-gap-base,
 	.grid-column-gap-base > .wp-block-group__inner-container {
 		@apply gap-x-base;
 	}
+	.gap-default-column,
 	.grid-column-gap-default,
 	.grid-column-gap-default > .wp-block-group__inner-container {
 		@apply gap-x-default;
 	}
+	.gap-medium-column,
 	.grid-column-gap-medium,
 	.grid-column-gap-medium > .wp-block-group__inner-container {
 		@apply gap-x-medium;
 	}
+	.gap-medium2x-column,
 	.grid-column-gap-medium2x,
 	.grid-column-gap-medium2x > .wp-block-group__inner-container {
 		@apply gap-x-medium2x;
 	}
+	.gap-medium3x-column,
 	.grid-column-gap-medium3x,
 	.grid-column-gap-medium3x > .wp-block-group__inner-container {
 		@apply gap-x-medium3x;
 	}
+	.gap-medium4x-column,
 	.grid-column-gap-medium4x,
 	.grid-column-gap-medium4x > .wp-block-group__inner-container {
 		@apply gap-x-medium4x;
 	}
-	.grid-column-gap-edges,
-	.grid-column-gap-edges > .wp-block-group__inner-container {
-		@apply gap-x-edges;
-	}
+	.gap-large-column,
 	.grid-column-gap-large,
 	.grid-column-gap-large > .wp-block-group__inner-container {
 		@apply gap-x-large;
 	}
+	.gap-larger-column,
 	.grid-column-gap-larger,
 	.grid-column-gap-larger > .wp-block-group__inner-container {
 		@apply gap-x-larger;
 	}
+	.gap-largest-column,
 	.grid-column-gap-largest,
 	.grid-column-gap-largest > .wp-block-group__inner-container {
 		@apply gap-x-largest;
 	}
+	.grid-edges-column,
 	.grid-column-gap-edges,
 	.grid-column-gap-edges > .wp-block-group__inner-container {
 		@apply gap-x-edges;

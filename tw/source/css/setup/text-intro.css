@@ -1,5 +1,5 @@
 .intro {
-	@apply text-main-text @medium:text-intro-text font-intro;
+	@apply text-intro-text font-intro;
 }
 
 	.intro.tiny {
@@ -11,39 +11,59 @@
 	}
 
 	.intro.small {
-		@apply text-base-text @medium:text-main-text font-intro;
+		@apply text-main-text font-intro;
+	}
+
+	h6.intro {
+		@apply text-main-text font-intro;
 	}
 
 	.intro.main {
+		@apply text-intro-text font-intro;
+	}
+
+	h5.intro {
 		@apply text-main-text @medium:text-medium-text font-intro;
 	}
 
 	.intro.medium {
-		@apply text-medium-text @medium:text-medium2x-text font-intro;
+		@apply text-medium-text @medium:text-medium2x-text tracking-tight font-intro;
 	}
 
 	.intro.medium2x {
-		@apply text-medium-text @medium:text-medium2x-text @large:text-medium3x-text font-extralight;
+		@apply text-medium-text tracking-tighter @medium:text-medium2x-text @large:text-medium3x-text font-intro;
+	}
+
+	h4.intro {
+		@apply text-medium-text tracking-tighter @medium:text-medium2x-text @large:text-medium3x-text font-intro;
 	}
 
 	.intro.medium3x {
-		@apply text-medium2x-text @medium:text-medium3x-text @large:text-medium4x-text font-extralight;
+		@apply text-medium2x-text tracking-tighter @medium:text-medium3x-text @large:text-large-text font-intro;
 	}
 
-	.intro.medium4x {
-		@apply text-medium2x-text sm:text-medium3x-text @medium:text-medium4x-text @large:text-large-text font-extralight;
+	h3.intro {
+		@apply text-medium2x-text tracking-tighter @medium:text-medium3x-text @large:text-large-text font-extralight;
 	}
 
 	.intro.large {
-		@apply text-medium3x-text sm:text-medium4x-text @medium:text-large-text @large:text-larger-text font-thin;
+		@apply text-medium3x-text tracking-tighter @medium:text-large-text @large:text-larger-text font-thin;
+	}
+
+	h2.intro {
+		@apply text-medium3x-text tracking-tighter @medium:text-large-text @large:text-larger-text font-thin;
 	}
 
 	.intro.larger {
-		@apply text-medium4x-text sm:text-large-text @medium:text-larger-text @large:text-largest-text font-thin;
+		@apply text-large-text tracking-tighter @medium:text-larger-text @large:text-largest-text font-thin;
 	}
 
 	.intro.largest {
-		@apply text-large-text sm:text-larger-text @medium:text-largest-text @large:text-huge-text font-thin;
+		@apply text-larger-text tracking-tighter @medium:text-largest-text @large:text-huge-text font-thin;
+	}
+
+	h1.intro {
+		@apply text-larger-text tracking-tighter @medium:text-largest-text @large:text-huge-text font-thin;
 	}
 
 .darkheadline {

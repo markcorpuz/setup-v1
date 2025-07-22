@@ -1,11 +1,11 @@
 /*
-  Theme Name:   SETUP
-  Theme URI:    https://model.basestructure.com/setup
-  Description:  Custom theme designed by SmarterWebPackages.com
-  Author:       Mark Corpuz
-  Author URI:   https://markcorpuz.com
-  Template:     generatepress
-  Version:      1.03
+	Theme Name:   SETUP
+	Theme URI:    https://model.basestructure.com/setup
+	Description:  Custom theme designed by SmarterWebPackages.com
+	Author:       Mark Corpuz
+	Author URI:   https://markcorpuz.com
+	Template:     generatepress
+	Version:      1.04
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -42,36 +42,30 @@
     --color-light: #999999;
     --color-lighter: #cccccc;
     --color-lightest: #e5e5e5;
-    --text-intro-text: 1.25rem;
-    --text-tiny3x-text: 0.3125rem;
     --text-tiny2x-text: 0.5rem;
     --text-tiny-text: 0.625rem;
     --text-smaller-text: 0.75rem;
-    --text-small-text: 0.875rem;
-    --text-base-text: 1rem;
-    --text-main-text: 1.125rem;
-    --text-medium-text: 1.25rem;
-    --text-medium2x-text: 1.5rem;
-    --text-medium3x-text: 1.875rem;
-    --text-medium4x-text: 2rem;
-    --text-large-text: 2.25rem;
-    --text-larger-text: 3rem;
-    --text-largest-text: 3.75rem;
-    --text-huge-text: 4.5rem;
-    --text-huge2x-text: 6rem;
-    --text-huge3x-text: 8rem;
-    --text-intro-text--line-height: 1.75;
-    --text-tiny3x-text--line-height: 1.5;
+    --text-small-text: 1rem;
     --text-tiny2x-text--line-height: 1.5;
     --text-tiny-text--line-height: 1.5;
     --text-smaller-text--line-height: 1.5;
     --text-small-text--line-height: 1.5;
-    --text-base-text--line-height: 1.5;
+    --text-main-text: 1.125rem;
+    --text-intro-text: 1.25rem;
     --text-main-text--line-height: 1.5;
+    --text-intro-text--line-height: 1.5;
+    --text-medium-text: 1.5rem;
+    --text-medium2x-text: 2rem;
+    --text-medium3x-text: 2.5rem;
+    --text-large-text: 3rem;
+    --text-larger-text: 3.5rem;
+    --text-largest-text: 4rem;
+    --text-huge-text: 5rem;
+    --text-huge2x-text: 6rem;
+    --text-huge3x-text: 8rem;
     --text-medium-text--line-height: 1.5;
     --text-medium2x-text--line-height: 1.5;
     --text-medium3x-text--line-height: 1.5;
-    --text-medium4x-text--line-height: 1.5;
     --text-large-text--line-height: 1.3;
     --text-larger-text--line-height: 1.3;
     --text-largest-text--line-height: 1.3;
@@ -395,12 +389,8 @@ h1 {
   text-transform: none;
   font-size: var(--text-medium3x-text);
   line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
-  --tw-tracking: var(--tracking-tight);
-  letter-spacing: var(--tracking-tight);
-  @container (width >= 32rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
-  }
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
   @container (width >= 48rem) {
     font-size: var(--text-large-text);
     line-height: var(--tw-leading, var(--text-large-text--line-height));
@@ -414,15 +404,11 @@ h2 {
   text-transform: none;
   font-size: var(--text-medium2x-text);
   line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  --tw-tracking: var(--tracking-tight);
-  letter-spacing: var(--tracking-tight);
-  @container (width >= 32rem) {
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
     font-size: var(--text-medium3x-text);
     line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
-  }
-  @container (width >= 48rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-large-text);
@@ -433,13 +419,11 @@ h3 {
   text-transform: none;
   font-size: var(--text-medium-text);
   line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
   @container (width >= 48rem) {
     font-size: var(--text-medium2x-text);
     line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  }
-  @container (width >= 48rem) {
-    --tw-tracking: var(--tracking-tight);
-    letter-spacing: var(--tracking-tight);
   }
 }
 h4 {
@@ -451,12 +435,8 @@ h4 {
   }
 }
 h5 {
-  font-size: var(--text-base-text);
-  line-height: var(--tw-leading, var(--text-base-text--line-height));
-  @container (width >= 48rem) {
-    font-size: var(--text-main-text);
-    line-height: var(--tw-leading, var(--text-main-text--line-height));
-  }
+  font-size: var(--text-intro-text);
+  line-height: var(--tw-leading, var(--text-intro-text--line-height));
 }
 h6 {
   font-size: var(--text-small-text);
@@ -603,22 +583,22 @@ a {
   border-radius: 0.5em;
   cursor: pointer;
 }
-.tiny.button, .tiny.wp-block-button .wp-block-button__link, .smaller.button,  .smaller.wp-block-button .wp-block-button__link {
+.tiny.button,	.tiny.wp-block-button .wp-block-button__link,	.smaller.button,	.smaller.wp-block-button .wp-block-button__link {
   padding: var(--spacing-tiny3x) var(--spacing-tiny);
 }
-.small.button,  .small.wp-block-button .wp-block-button__link {
+.small.button,	.small.wp-block-button .wp-block-button__link {
   padding: var(--spacing-tiny2x) var(--spacing-base);
   border-radius: 0.5em;
 }
-.large.button,  .large.wp-block-button .wp-block-button__link {
+.large.button,	.large.wp-block-button .wp-block-button__link {
   padding: var(--spacing-base) var(--spacing-medium2x);
   border-radius: 0.5em;
 }
-.larger.button, .larger.wp-block-button .wp-block-button__link {
+.larger.button,	.larger.wp-block-button .wp-block-button__link {
   padding: var(--spacing-medium) var(--spacing-medium4x);
   border-radius: 0.35em;
 }
-.largest.button,  .largest.wp-block-button .wp-block-button__link,  .huge.button, .huge.wp-block-button .wp-block-button__link, .huge2x.button, .huge2x.wp-block-button .wp-block-button__link, .huge3x.button, .huge3x.wp-block-button .wp-block-button__link {
+.largest.button,	.largest.wp-block-button .wp-block-button__link,	.huge.button,	.huge.wp-block-button .wp-block-button__link,	.huge2x.button,	.huge2x.wp-block-button .wp-block-button__link,	.huge3x.button,	.huge3x.wp-block-button .wp-block-button__link {
   padding: var(--spacing-medium2x) var(--spacing-large);
   border-radius: 0.25em;
 }
@@ -641,7 +621,7 @@ a.gb-button, a.gb-button:link, a.gb-button:visited {
   color: var(--color-button-text-link);
   background-color: var(--color-button);
 }
-a.gb-button.dm, a.gb-button.dm:link,  a.gb-button.dm:visited, .darkmode a.gb-button,  .darkmode a.gb-button:link, .darkmode a.gb-button:visited {
+a.gb-button.dm,	a.gb-button.dm:link,	a.gb-button.dm:visited,	.darkmode a.gb-button,	.darkmode a.gb-button:link,	.darkmode a.gb-button:visited {
   color: var(--color-button-text-link-dm);
   background-color: var(--color-button-dm);
 }
@@ -649,7 +629,7 @@ a.gb-button:hover, a.gb-button:active {
   color: var(--color-button-text-hover);
   background-color: var(--color-button-hover);
 }
-a.gb-button.dm:hover, a.gb-button.dm:active,  .darkmode a.gb-button:hover,  .darkmode a.gb-button:active {
+a.gb-button.dm:hover,	a.gb-button.dm:active,	.darkmode a.gb-button:hover,	.darkmode a.gb-button:active {
   color: var(--color-button-text-hover-dm);
   background-color: var(--color-button-hover-dm);
 }
@@ -662,7 +642,7 @@ a.wp-block-button__link, a.wp-block-button__link:link, a.wp-block-button__link:v
   background-color: var(--color-button);
   border-radius: 0;
 }
-.dm > a.wp-block-button__link,  .dm > a.wp-block-button__link:link, .dm > a.wp-block-button__link:visited,  .wp-block-buttons.dm a.wp-block-button__link, .wp-block-buttons.dm a.wp-block-button__link:link,  .wp-block-buttons.dm a.wp-block-button__link:visited, .darkmode a.wp-block-button__link,  .darkmode a.wp-block-button__link:link, .darkmode a.wp-block-button__link:visited {
+.dm > a.wp-block-button__link,	.dm > a.wp-block-button__link:link,	.dm > a.wp-block-button__link:visited,	.wp-block-buttons.dm a.wp-block-button__link,	.wp-block-buttons.dm a.wp-block-button__link:link,	.wp-block-buttons.dm a.wp-block-button__link:visited,	.darkmode a.wp-block-button__link,	.darkmode a.wp-block-button__link:link,	.darkmode a.wp-block-button__link:visited {
   color: var(--color-button-text-link-dm);
   background-color: var(--color-button-dm);
 }
@@ -670,7 +650,7 @@ a.wp-block-button__link:hover, a.wp-block-button__link:active {
   color: var(--color-button-text-hover);
   background-color: var(--bg-button-hover);
 }
-.dm > a.wp-block-button__link:hover,  .dm > a.wp-block-button__link:active, .wp-block-buttons.dm a.wp-block-button__link:hover, .wp-block-buttons.dm a.wp-block-button__link:active,  .darkmode a.wp-block-button__link:hover,  .darkmode a.wp-block-button__link:active {
+.dm > a.wp-block-button__link:hover,	.dm > a.wp-block-button__link:active,	.wp-block-buttons.dm a.wp-block-button__link:hover,	.wp-block-buttons.dm a.wp-block-button__link:active,	.darkmode a.wp-block-button__link:hover,	.darkmode a.wp-block-button__link:active {
   color: var(--color-button-text-hover-dm);
   background-color: var(--bg-button-hover-dm);
 }
@@ -1323,10 +1303,10 @@ body {
 .both-right .inside-right-sidebar, .both-left .inside-right-sidebar {
   margin-left: 0;
 }
-.sitecontent-nolead .site-content,  .sitecontent-nolead.one-container .site-content {
+.sitecontent-nolead .site-content,	.sitecontent-nolead.one-container .site-content {
   padding-top: 0;
 }
-.sitecontent-nospace .site-content, .sitecontent-nospace.one-container .site-content {
+.sitecontent-nospace .site-content,	.sitecontent-nospace.one-container .site-content {
   padding-bottom: 0;
 }
 .separate-containers .inside-article, .separate-containers .comments-area, .separate-containers .page-header, .separate-containers .paging-navigation {
@@ -1556,14 +1536,14 @@ nav.toggled ul ul.sub-menu {
   .container .site-content .content-area {
     width: auto;
   }
-  .is-left-sidebar.sidebar, .is-right-sidebar.sidebar {
+  .is-left-sidebar.sidebar,	.is-right-sidebar.sidebar {
     width: auto;
     order: initial;
   }
   .is-left-sidebar + .is-right-sidebar .inside-right-sidebar {
     margin-top: 0;
   }
-  .both-right .inside-left-sidebar, .both-left .inside-left-sidebar,  .both-right .inside-right-sidebar,  .both-left .inside-right-sidebar {
+  .both-right .inside-left-sidebar,	.both-left .inside-left-sidebar,	.both-right .inside-right-sidebar,	.both-left .inside-right-sidebar {
     margin-right: 0;
     margin-left: 0;
   }
@@ -1574,7 +1554,7 @@ nav.toggled ul ul.sub-menu {
   body:not(.no-sidebar) #main {
     margin-bottom: 0;
   }
-  .alignleft, .alignright {
+  .alignleft,	.alignright {
     float: none;
     display: block;
     margin-left: auto;
@@ -1744,229 +1724,219 @@ nav.toggled ul ul.sub-menu {
 }
 .grid-963 {
   display: grid;
-  @container contentarea (width >= 48rem) {
+  @container (width >= 48rem) {
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 .grid-942, .grid-941, .grid-842, .grid-841, .grid-742, .grid-741, .grid-642, .grid-641, .grid-542, .grid-541, .grid-442, .grid-441 {
   display: grid;
-  @container contentarea (width >= 48rem) {
+  @container (width >= 48rem) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 .grid-932, .grid-931, .grid-832, .grid-831, .grid-732, .grid-731, .grid-632, .grid-631, .grid-532, .grid-531, .grid-432, .grid-431, .grid-332 {
   display: grid;
-  @container contentarea (width >= 48rem) {
+  @container (width >= 48rem) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 .grid-922, .grid-921, .grid-822, .grid-821, .grid-722, .grid-721, .grid-622, .grid-621, .grid-522, .grid-521, .grid-422, .grid-421, .grid-42, .grid-322, .grid-321, .grid-32 {
   display: grid;
-  @container contentarea (width >= 48rem) {
+  @container (width >= 48rem) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 .grid-41, .grid-311, .grid-31, .grid-221, .grid-211, .grid-21 {
   display: grid;
-  @container contentarea (width >= 48rem) {
+  @container (width >= 48rem) {
     grid-template-columns: repeat(1, minmax(0, 1fr));
   }
 }
 .grid-963, .grid-942, .grid-941, .grid-932, .grid-931, .grid-922, .grid-921 {
   display: grid;
-  @container contentarea (width >= 64rem) {
+  @container (width >= 64rem) {
     grid-template-columns: repeat(9, minmax(0, 1fr));
   }
 }
 .grid-842, .grid-841, .grid-832, .grid-831, .grid-822, .grid-821 {
   display: grid;
-  @container contentarea (width >= 64rem) {
+  @container (width >= 64rem) {
     grid-template-columns: repeat(8, minmax(0, 1fr));
   }
 }
 .grid-742, .grid-741, .grid-732, .grid-731, .grid-722, .grid-721 {
   display: grid;
-  @container contentarea (width >= 64rem) {
+  @container (width >= 64rem) {
     grid-template-columns: repeat(7, minmax(0, 1fr));
   }
 }
 .grid-642, .grid-641, .grid-632, .grid-631, .grid-622, .grid-621 {
   display: grid;
-  @container contentarea (width >= 64rem) {
+  @container (width >= 64rem) {
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 .grid-542, .grid-541, .grid-532, .grid-531, .grid-522, .grid-521 {
   display: grid;
-  @container contentarea (width >= 64rem) {
+  @container (width >= 64rem) {
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
 .grid-442, .grid-441, .grid-432, .grid-431, .grid-422, .grid-421, .grid-42, .grid-41 {
   display: grid;
-  @container contentarea (width >= 64rem) {
+  @container (width >= 64rem) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 .grid-332, .grid-322, .grid-321, .grid-311, .grid-32, .grid-31 {
   display: grid;
-  @container contentarea (width >= 64rem) {
+  @container (width >= 64rem) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 .grid-221, .grid-211, .grid-21 {
   display: grid;
-  @container contentarea (width >= 64rem) {
+  @container (width >= 64rem) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-.grid-gap, .grid-gap > .wp-block-group__inner-container {
+.gap, .grid-gap, .grid-gap > .wp-block-group__inner-container {
   gap: var(--spacing-default);
 }
-.grid-gap-tiny, .grid-gap-tiny > .wp-block-group__inner-container {
+.gap-tiny,	.grid-gap-tiny,	.grid-gap-tiny > .wp-block-group__inner-container {
   gap: var(--spacing-tiny);
 }
-.grid-gap-smaller,  .grid-gap-smaller > .wp-block-group__inner-container {
+.gap-smaller,	.grid-gap-smaller,	.grid-gap-smaller > .wp-block-group__inner-container {
   gap: var(--spacing-smaller);
 }
-.grid-gap-small,  .grid-gap-small > .wp-block-group__inner-container {
+.gap-small,	.grid-gap-small,	.grid-gap-small > .wp-block-group__inner-container {
   gap: var(--spacing-small);
 }
-.grid-gap-base, .grid-gap-base > .wp-block-group__inner-container {
+.gap-base,	.grid-gap-base,	.grid-gap-base > .wp-block-group__inner-container {
   gap: var(--spacing-base);
 }
-.grid-gap-default,  .grid-gap-default > .wp-block-group__inner-container {
+.gap-default,	.grid-gap-default,	.grid-gap-default > .wp-block-group__inner-container {
   gap: var(--spacing-default);
 }
-.grid-gap-medium, .grid-gap-medium > .wp-block-group__inner-container {
+.gap-medium,	.grid-gap-medium,	.grid-gap-medium > .wp-block-group__inner-container {
   gap: var(--spacing-medium);
 }
-.grid-gap-medium2x, .grid-gap-medium2x > .wp-block-group__inner-container {
+.gap-medium2x,	.grid-gap-medium2x,	.grid-gap-medium2x > .wp-block-group__inner-container {
   gap: var(--spacing-medium2x);
 }
-.grid-gap-medium3x, .grid-gap-medium3x > .wp-block-group__inner-container {
+.gap-medium3x,	.grid-gap-medium3x,	.grid-gap-medium3x > .wp-block-group__inner-container {
   gap: var(--spacing-medium3x);
 }
-.grid-gap-medium4x, .grid-gap-medium4x > .wp-block-group__inner-container {
+.gap-medium4x,	.grid-gap-medium4x,	.grid-gap-medium4x > .wp-block-group__inner-container {
   gap: var(--spacing-medium4x);
 }
-.grid-gap-edges,  .grid-gap-edges > .wp-block-group__inner-container {
-  gap: var(--spacing-edges);
-}
-.grid-gap-large,  .grid-gap-large > .wp-block-group__inner-container {
+.gap-large,	.grid-gap-large,	.grid-gap-large > .wp-block-group__inner-container {
   gap: var(--spacing-large);
 }
-.grid-gap-larger, .grid-gap-larger > .wp-block-group__inner-container {
+.gap-larger,	.grid-gap-larger,	.grid-gap-larger > .wp-block-group__inner-container {
   gap: var(--spacing-larger);
 }
-.grid-gap-largest,  .grid-gap-largest > .wp-block-group__inner-container {
+.gap-largest,	.grid-gap-largest,	.grid-gap-largest > .wp-block-group__inner-container {
   gap: var(--spacing-largest);
 }
-.grid-gap-edges,  .grid-gap-edges > .wp-block-group__inner-container {
+.gap-edges,	.grid-gap-edges,	.grid-gap-edges > .wp-block-group__inner-container {
   gap: var(--spacing-edges);
 }
-.grid-row-gap, .grid-row-gap > .wp-block-group__inner-container {
+.gap-row, .grid-row-gap, .grid-row-gap > .wp-block-group__inner-container {
   row-gap: var(--spacing-default);
 }
-.grid-row-gap-tiny, .grid-row-gap-tiny > .wp-block-group__inner-container {
+.gap-tiny-row,	.grid-row-gap-tiny,	.grid-row-gap-tiny > .wp-block-group__inner-container {
   row-gap: var(--spacing-tiny);
 }
-.grid-row-gap-smaller,  .grid-row-gap-smaller > .wp-block-group__inner-container {
+.gap-smaller-row,	.grid-row-gap-smaller,	.grid-row-gap-smaller > .wp-block-group__inner-container {
   row-gap: var(--spacing-smaller);
 }
-.grid-row-gap-small,  .grid-row-gap-small > .wp-block-group__inner-container {
+.gap-small-row,	.grid-row-gap-small,	.grid-row-gap-small > .wp-block-group__inner-container {
   row-gap: var(--spacing-small);
 }
-.grid-row-gap-base, .grid-row-gap-base > .wp-block-group__inner-container {
+.gap-base-row,	.grid-row-gap-base,	.grid-row-gap-base > .wp-block-group__inner-container {
   row-gap: var(--spacing-base);
 }
-.grid-row-gap-default,  .grid-row-gap-default > .wp-block-group__inner-container {
+.gap-default-row,	.grid-row-gap-default,	.grid-row-gap-default > .wp-block-group__inner-container {
   row-gap: var(--spacing-default);
 }
-.grid-row-gap-medium, .grid-row-gap-medium > .wp-block-group__inner-container {
+.gap-medium-row,	.grid-row-gap-medium,	.grid-row-gap-medium > .wp-block-group__inner-container {
   row-gap: var(--spacing-medium);
 }
-.grid-row-gap-medium2x, .grid-row-gap-medium2x > .wp-block-group__inner-container {
+.gap-medium2x-row,	.grid-row-gap-medium2x,	.grid-row-gap-medium2x > .wp-block-group__inner-container {
   row-gap: var(--spacing-medium2x);
 }
-.grid-row-gap-medium3x, .grid-row-gap-medium3x > .wp-block-group__inner-container {
+.gap-medium3x-row,	.grid-row-gap-medium3x,	.grid-row-gap-medium3x > .wp-block-group__inner-container {
   row-gap: var(--spacing-medium3x);
 }
-.grid-row-gap-medium4x, .grid-row-gap-medium4x > .wp-block-group__inner-container {
+.gap-medium4x-row,	.grid-row-gap-medium4x,	.grid-row-gap-medium4x > .wp-block-group__inner-container {
   row-gap: var(--spacing-medium4x);
 }
-.grid-row-gap-edges,  .grid-row-gap-edges > .wp-block-group__inner-container {
-  row-gap: var(--spacing-edges);
-}
-.grid-row-gap-large,  .grid-row-gap-large > .wp-block-group__inner-container {
+.gap-large-row,	.grid-row-gap-large,	.grid-row-gap-large > .wp-block-group__inner-container {
   row-gap: var(--spacing-large);
 }
-.grid-row-gap-larger, .grid-row-gap-larger > .wp-block-group__inner-container {
+.gap-larger-row,	.grid-row-gap-larger,	.grid-row-gap-larger > .wp-block-group__inner-container {
   row-gap: var(--spacing-larger);
 }
-.grid-row-gap-largest,  .grid-row-gap-largest > .wp-block-group__inner-container {
+.gap-largest-row,	.grid-row-gap-largest,	.grid-row-gap-largest > .wp-block-group__inner-container {
   row-gap: var(--spacing-largest);
 }
-.grid-row-gap-edges,  .grid-row-gap-edges > .wp-block-group__inner-container {
+.gap-edges-row,	.grid-row-gap-edges,	.grid-row-gap-edges > .wp-block-group__inner-container {
   row-gap: var(--spacing-edges);
 }
-.grid-column-gap, .grid-column-gap > .wp-block-group__inner-container {
+.gap-column, .grid-column-gap, .grid-column-gap > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-default);
   column-gap: var(--spacing-default);
 }
-.grid-column-gap-tiny,  .grid-column-gap-tiny > .wp-block-group__inner-container {
+.gap-tiny-column,	.grid-column-gap-tiny,	.grid-column-gap-tiny > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-tiny);
   column-gap: var(--spacing-tiny);
 }
-.grid-column-gap-smaller, .grid-column-gap-smaller > .wp-block-group__inner-container {
+.gap-smaller-column,	.grid-column-gap-smaller,	.grid-column-gap-smaller > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-smaller);
   column-gap: var(--spacing-smaller);
 }
-.grid-column-gap-small, .grid-column-gap-small > .wp-block-group__inner-container {
+.gap-small-column,	.grid-column-gap-small,	.grid-column-gap-small > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-small);
   column-gap: var(--spacing-small);
 }
-.grid-column-gap-base,  .grid-column-gap-base > .wp-block-group__inner-container {
+.gap-base-column,	.grid-column-gap-base,	.grid-column-gap-base > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-base);
   column-gap: var(--spacing-base);
 }
-.grid-column-gap-default, .grid-column-gap-default > .wp-block-group__inner-container {
+.gap-default-column,	.grid-column-gap-default,	.grid-column-gap-default > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-default);
   column-gap: var(--spacing-default);
 }
-.grid-column-gap-medium,  .grid-column-gap-medium > .wp-block-group__inner-container {
+.gap-medium-column,	.grid-column-gap-medium,	.grid-column-gap-medium > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-medium);
   column-gap: var(--spacing-medium);
 }
-.grid-column-gap-medium2x,  .grid-column-gap-medium2x > .wp-block-group__inner-container {
+.gap-medium2x-column,	.grid-column-gap-medium2x,	.grid-column-gap-medium2x > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-medium2x);
   column-gap: var(--spacing-medium2x);
 }
-.grid-column-gap-medium3x,  .grid-column-gap-medium3x > .wp-block-group__inner-container {
+.gap-medium3x-column,	.grid-column-gap-medium3x,	.grid-column-gap-medium3x > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-medium3x);
   column-gap: var(--spacing-medium3x);
 }
-.grid-column-gap-medium4x,  .grid-column-gap-medium4x > .wp-block-group__inner-container {
+.gap-medium4x-column,	.grid-column-gap-medium4x,	.grid-column-gap-medium4x > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-medium4x);
   column-gap: var(--spacing-medium4x);
 }
-.grid-column-gap-edges, .grid-column-gap-edges > .wp-block-group__inner-container {
-  -moz-column-gap: var(--spacing-edges);
-  column-gap: var(--spacing-edges);
-}
-.grid-column-gap-large, .grid-column-gap-large > .wp-block-group__inner-container {
+.gap-large-column,	.grid-column-gap-large,	.grid-column-gap-large > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-large);
   column-gap: var(--spacing-large);
 }
-.grid-column-gap-larger,  .grid-column-gap-larger > .wp-block-group__inner-container {
+.gap-larger-column,	.grid-column-gap-larger,	.grid-column-gap-larger > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-larger);
   column-gap: var(--spacing-larger);
 }
-.grid-column-gap-largest, .grid-column-gap-largest > .wp-block-group__inner-container {
+.gap-largest-column,	.grid-column-gap-largest,	.grid-column-gap-largest > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-largest);
   column-gap: var(--spacing-largest);
 }
-.grid-column-gap-edges, .grid-column-gap-edges > .wp-block-group__inner-container {
+.grid-edges-column,	.grid-column-gap-edges,	.grid-column-gap-edges > .wp-block-group__inner-container {
   -moz-column-gap: var(--spacing-edges);
   column-gap: var(--spacing-edges);
 }
@@ -3083,14 +3053,10 @@ nav.toggled ul ul.sub-menu {
   }
 }
 .intro {
-  font-size: var(--text-main-text);
-  line-height: var(--tw-leading, var(--text-main-text--line-height));
+  font-size: var(--text-intro-text);
+  line-height: var(--tw-leading, var(--text-intro-text--line-height));
   --tw-font-weight: var(--font-weight-intro);
   font-weight: var(--font-weight-intro);
-  @container (width >= 48rem) {
-    font-size: var(--text-intro-text);
-    line-height: var(--tw-leading, var(--text-intro-text--line-height));
-  }
 }
 .intro.tiny {
   font-size: var(--text-smaller-text);
@@ -3105,16 +3071,24 @@ nav.toggled ul ul.sub-menu {
   font-weight: var(--font-weight-intro);
 }
 .intro.small {
-  font-size: var(--text-base-text);
-  line-height: var(--tw-leading, var(--text-base-text--line-height));
+  font-size: var(--text-main-text);
+  line-height: var(--tw-leading, var(--text-main-text--line-height));
   --tw-font-weight: var(--font-weight-intro);
   font-weight: var(--font-weight-intro);
-  @container (width >= 48rem) {
-    font-size: var(--text-main-text);
-    line-height: var(--tw-leading, var(--text-main-text--line-height));
-  }
+}
+h6.intro {
+  font-size: var(--text-main-text);
+  line-height: var(--tw-leading, var(--text-main-text--line-height));
+  --tw-font-weight: var(--font-weight-intro);
+  font-weight: var(--font-weight-intro);
 }
 .intro.main {
+  font-size: var(--text-intro-text);
+  line-height: var(--tw-leading, var(--text-intro-text--line-height));
+  --tw-font-weight: var(--font-weight-intro);
+  font-weight: var(--font-weight-intro);
+}
+h5.intro {
   font-size: var(--text-main-text);
   line-height: var(--tw-leading, var(--text-main-text--line-height));
   --tw-font-weight: var(--font-weight-intro);
@@ -3129,6 +3103,8 @@ nav.toggled ul ul.sub-menu {
   line-height: var(--tw-leading, var(--text-medium-text--line-height));
   --tw-font-weight: var(--font-weight-intro);
   font-weight: var(--font-weight-intro);
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
   @container (width >= 48rem) {
     font-size: var(--text-medium2x-text);
     line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
@@ -3137,8 +3113,26 @@ nav.toggled ul ul.sub-menu {
 .intro.medium2x {
   font-size: var(--text-medium-text);
   line-height: var(--tw-leading, var(--text-medium-text--line-height));
-  --tw-font-weight: var(--font-weight-extralight);
-  font-weight: var(--font-weight-extralight);
+  --tw-font-weight: var(--font-weight-intro);
+  font-weight: var(--font-weight-intro);
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
+  @container (width >= 64rem) {
+    font-size: var(--text-medium3x-text);
+    line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
+  }
+}
+h4.intro {
+  font-size: var(--text-medium-text);
+  line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  --tw-font-weight: var(--font-weight-intro);
+  font-weight: var(--font-weight-intro);
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
   @container (width >= 48rem) {
     font-size: var(--text-medium2x-text);
     line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
@@ -3151,29 +3145,29 @@ nav.toggled ul ul.sub-menu {
 .intro.medium3x {
   font-size: var(--text-medium2x-text);
   line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  --tw-font-weight: var(--font-weight-extralight);
-  font-weight: var(--font-weight-extralight);
+  --tw-font-weight: var(--font-weight-intro);
+  font-weight: var(--font-weight-intro);
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
   @container (width >= 48rem) {
     font-size: var(--text-medium3x-text);
     line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
   }
   @container (width >= 64rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
+    font-size: var(--text-large-text);
+    line-height: var(--tw-leading, var(--text-large-text--line-height));
   }
 }
-.intro.medium4x {
+h3.intro {
   font-size: var(--text-medium2x-text);
   line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
   --tw-font-weight: var(--font-weight-extralight);
   font-weight: var(--font-weight-extralight);
-  @media (width >= 40rem) {
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
     font-size: var(--text-medium3x-text);
     line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
-  }
-  @container (width >= 48rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-large-text);
@@ -3185,10 +3179,24 @@ nav.toggled ul ul.sub-menu {
   line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
   --tw-font-weight: var(--font-weight-thin);
   font-weight: var(--font-weight-thin);
-  @media (width >= 40rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
+    font-size: var(--text-large-text);
+    line-height: var(--tw-leading, var(--text-large-text--line-height));
   }
+  @container (width >= 64rem) {
+    font-size: var(--text-larger-text);
+    line-height: var(--tw-leading, var(--text-larger-text--line-height));
+  }
+}
+h2.intro {
+  font-size: var(--text-medium3x-text);
+  line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
+  --tw-font-weight: var(--font-weight-thin);
+  font-weight: var(--font-weight-thin);
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
   @container (width >= 48rem) {
     font-size: var(--text-large-text);
     line-height: var(--tw-leading, var(--text-large-text--line-height));
@@ -3199,14 +3207,12 @@ nav.toggled ul ul.sub-menu {
   }
 }
 .intro.larger {
-  font-size: var(--text-medium4x-text);
-  line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
+  font-size: var(--text-large-text);
+  line-height: var(--tw-leading, var(--text-large-text--line-height));
   --tw-font-weight: var(--font-weight-thin);
   font-weight: var(--font-weight-thin);
-  @media (width >= 40rem) {
-    font-size: var(--text-large-text);
-    line-height: var(--tw-leading, var(--text-large-text--line-height));
-  }
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
   @container (width >= 48rem) {
     font-size: var(--text-larger-text);
     line-height: var(--tw-leading, var(--text-larger-text--line-height));
@@ -3217,14 +3223,28 @@ nav.toggled ul ul.sub-menu {
   }
 }
 .intro.largest {
-  font-size: var(--text-large-text);
-  line-height: var(--tw-leading, var(--text-large-text--line-height));
+  font-size: var(--text-larger-text);
+  line-height: var(--tw-leading, var(--text-larger-text--line-height));
   --tw-font-weight: var(--font-weight-thin);
   font-weight: var(--font-weight-thin);
-  @media (width >= 40rem) {
-    font-size: var(--text-larger-text);
-    line-height: var(--tw-leading, var(--text-larger-text--line-height));
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
+    font-size: var(--text-largest-text);
+    line-height: var(--tw-leading, var(--text-largest-text--line-height));
   }
+  @container (width >= 64rem) {
+    font-size: var(--text-huge-text);
+    line-height: var(--tw-leading, var(--text-huge-text--line-height));
+  }
+}
+h1.intro {
+  font-size: var(--text-larger-text);
+  line-height: var(--tw-leading, var(--text-larger-text--line-height));
+  --tw-font-weight: var(--font-weight-thin);
+  font-weight: var(--font-weight-thin);
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
   @container (width >= 48rem) {
     font-size: var(--text-largest-text);
     line-height: var(--tw-leading, var(--text-largest-text--line-height));
@@ -3242,10 +3262,6 @@ nav.toggled ul ul.sub-menu {
   background-color: var(--color-dark);
   color: var(--color-light);
 }
-.tiny3x {
-  font-size: var(--text-tiny3x-text);
-  line-height: var(--tw-leading, var(--text-tiny3x-text--line-height));
-}
 .tiny2x {
   font-size: var(--text-tiny2x-text);
   line-height: var(--tw-leading, var(--text-tiny2x-text--line-height));
@@ -3262,21 +3278,13 @@ nav.toggled ul ul.sub-menu {
   font-size: var(--text-small-text);
   line-height: var(--tw-leading, var(--text-small-text--line-height));
 }
-.base {
-  font-size: var(--text-small-text);
-  line-height: var(--tw-leading, var(--text-small-text--line-height));
-  @container (width >= 48rem) {
-    font-size: var(--text-base-text);
-    line-height: var(--tw-leading, var(--text-base-text--line-height));
-  }
-}
 .main {
-  font-size: var(--text-base-text);
-  line-height: var(--tw-leading, var(--text-base-text--line-height));
-  @container (width >= 48rem) {
-    font-size: var(--text-main-text);
-    line-height: var(--tw-leading, var(--text-main-text--line-height));
-  }
+  font-size: var(--text-main-text);
+  line-height: var(--tw-leading, var(--text-main-text--line-height));
+}
+.intro {
+  font-size: var(--text-intro-text);
+  line-height: var(--tw-leading, var(--text-intro-text--line-height));
 }
 .medium {
   font-size: var(--text-main-text);
@@ -3289,13 +3297,11 @@ nav.toggled ul ul.sub-menu {
 .medium2x {
   font-size: var(--text-medium-text);
   line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
   @container (width >= 48rem) {
     font-size: var(--text-medium2x-text);
     line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  }
-  @container (width >= 48rem) {
-    --tw-tracking: var(--tracking-tight);
-    letter-spacing: var(--tracking-tight);
   }
 }
 .medium3x {
@@ -3312,32 +3318,14 @@ nav.toggled ul ul.sub-menu {
     line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
   }
 }
-.medium4x {
-  font-size: var(--text-medium2x-text);
-  line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  --tw-tracking: var(--tracking-tighter);
-  letter-spacing: var(--tracking-tighter);
-  @container (width >= 48rem) {
-    font-size: var(--text-medium3x-text);
-    line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
-  }
-  @container (width >= 64rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
-  }
-}
 .large {
   font-size: var(--text-medium2x-text);
   line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
-  @container (width >= 32rem) {
+  @container (width >= 48rem) {
     font-size: var(--text-medium3x-text);
     line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
-  }
-  @container (width >= 48rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-large-text);
@@ -3349,10 +3337,6 @@ nav.toggled ul ul.sub-menu {
   line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
-  @container (width >= 32rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
-  }
   @container (width >= 48rem) {
     font-size: var(--text-large-text);
     line-height: var(--tw-leading, var(--text-large-text--line-height));
@@ -3363,14 +3347,10 @@ nav.toggled ul ul.sub-menu {
   }
 }
 .largest {
-  font-size: var(--text-medium4x-text);
-  line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
+  font-size: var(--text-large-text);
+  line-height: var(--tw-leading, var(--text-large-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
-  @container (width >= 32rem) {
-    font-size: var(--text-large-text);
-    line-height: var(--tw-leading, var(--text-large-text--line-height));
-  }
   @container (width >= 48rem) {
     font-size: var(--text-larger-text);
     line-height: var(--tw-leading, var(--text-larger-text--line-height));
@@ -3381,14 +3361,10 @@ nav.toggled ul ul.sub-menu {
   }
 }
 .huge {
-  font-size: var(--text-large-text);
-  line-height: var(--tw-leading, var(--text-large-text--line-height));
+  font-size: var(--text-larger-text);
+  line-height: var(--tw-leading, var(--text-larger-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
-  @container (width >= 32rem) {
-    font-size: var(--text-larger-text);
-    line-height: var(--tw-leading, var(--text-larger-text--line-height));
-  }
   @container (width >= 48rem) {
     font-size: var(--text-largest-text);
     line-height: var(--tw-leading, var(--text-largest-text--line-height));
@@ -3399,14 +3375,10 @@ nav.toggled ul ul.sub-menu {
   }
 }
 .huge2x {
-  font-size: var(--text-larger-text);
-  line-height: var(--tw-leading, var(--text-larger-text--line-height));
+  font-size: var(--text-largest-text);
+  line-height: var(--tw-leading, var(--text-largest-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
-  @container (width >= 32rem) {
-    font-size: var(--text-largest-text);
-    line-height: var(--tw-leading, var(--text-largest-text--line-height));
-  }
   @container (width >= 48rem) {
     font-size: var(--text-huge-text);
     line-height: var(--tw-leading, var(--text-huge-text--line-height));
@@ -3421,10 +3393,6 @@ nav.toggled ul ul.sub-menu {
   line-height: var(--tw-leading, var(--text-largest-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
-  @container (width >= 32rem) {
-    font-size: var(--text-huge-text);
-    line-height: var(--tw-leading, var(--text-huge-text--line-height));
-  }
   @container (width >= 48rem) {
     font-size: var(--text-huge2x-text);
     line-height: var(--tw-leading, var(--text-huge2x-text--line-height));
@@ -3470,94 +3438,80 @@ details > summary {
   grid-template-areas: "trigger .";
   grid-gap: 0.5rem;
 }
-.details-small > details > summary, details.details-small > summary {
+.details-small > details > summary,	details.details-small > summary {
   font-size: var(--text-small-text);
   line-height: var(--tw-leading, var(--text-small-text--line-height));
 }
-.details-medium > details > summary,  details.details-medium > summary {
+.details-medium > details > summary,	details.details-medium > summary {
   font-size: var(--text-main-text);
   line-height: var(--tw-leading, var(--text-main-text--line-height));
-  @media (width >= 48rem) {
+  @container (width >= 48rem) {
     font-size: var(--text-medium-text);
     line-height: var(--tw-leading, var(--text-medium-text--line-height));
   }
 }
-.details-medium2x > details > summary,  details.details-medium2x > summary {
+.details-medium2x > details > summary,	details.details-medium2x > summary {
   font-size: var(--text-medium-text);
   line-height: var(--tw-leading, var(--text-medium-text--line-height));
-  @media (width >= 48rem) {
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
+  @container (width >= 48rem) {
     font-size: var(--text-medium2x-text);
     line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
   }
 }
-.details-medium3x > details > summary,  details.details-medium3x > summary {
+.details-medium3x > details > summary,	details.details-medium3x > summary {
   font-size: var(--text-medium-text);
   line-height: var(--tw-leading, var(--text-medium-text--line-height));
-  @media (width >= 48rem) {
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
     font-size: var(--text-medium2x-text);
     line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
   }
-  @media (width >= 64rem) {
+  @container (width >= 64rem) {
     font-size: var(--text-medium3x-text);
     line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
   }
 }
-.details-medium4x > details > summary,  details.details-medium4x > summary {
+.details-large > details > summary,	details.details-large > summary {
   font-size: var(--text-medium2x-text);
   line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  @media (width >= 48rem) {
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
     font-size: var(--text-medium3x-text);
     line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
   }
-  @media (width >= 64rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
-  }
-}
-.details-large > details > summary, details.details-large > summary {
-  font-size: var(--text-medium2x-text);
-  line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  @media (width >= 40rem) {
-    font-size: var(--text-medium3x-text);
-    line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
-  }
-  @media (width >= 48rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
-  }
-  @media (width >= 64rem) {
+  @container (width >= 64rem) {
     font-size: var(--text-large-text);
     line-height: var(--tw-leading, var(--text-large-text--line-height));
   }
 }
-.details-larger > details > summary,  details.details-larger > summary {
+.details-larger > details > summary,	details.details-larger > summary {
   font-size: var(--text-medium3x-text);
   line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
-  @media (width >= 40rem) {
-    font-size: var(--text-medium4x-text);
-    line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
-  }
-  @media (width >= 48rem) {
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
     font-size: var(--text-large-text);
     line-height: var(--tw-leading, var(--text-large-text--line-height));
   }
-  @media (width >= 64rem) {
+  @container (width >= 64rem) {
     font-size: var(--text-larger-text);
     line-height: var(--tw-leading, var(--text-larger-text--line-height));
   }
 }
-.details-largest > details > summary, details.details-largest > summary {
-  font-size: var(--text-medium4x-text);
-  line-height: var(--tw-leading, var(--text-medium4x-text--line-height));
-  @media (width >= 40rem) {
-    font-size: var(--text-large-text);
-    line-height: var(--tw-leading, var(--text-large-text--line-height));
-  }
-  @media (width >= 48rem) {
+.details-largest > details > summary,	details.details-largest > summary {
+  font-size: var(--text-large-text);
+  line-height: var(--tw-leading, var(--text-large-text--line-height));
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
     font-size: var(--text-larger-text);
     line-height: var(--tw-leading, var(--text-larger-text--line-height));
   }
-  @media (width >= 64rem) {
+  @container (width >= 64rem) {
     font-size: var(--text-largest-text);
     line-height: var(--tw-leading, var(--text-largest-text--line-height));
   }
@@ -3626,7 +3580,7 @@ details[open] > summary {
 .mainside, .mainside-mainside {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "main" "side";
+  grid-template-areas: "main"	"side";
   @container contentarea (width >= 64rem) {
     grid-template-columns: 2fr 1fr;
     grid-template-areas: "main side";
@@ -3639,7 +3593,7 @@ details[open] > summary {
 .sidemain, .sidemain-sidemain {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "side" "main";
+  grid-template-areas: "side"	"main";
   @container contentarea (width >= 64rem) {
     grid-template-columns: 1fr 2fr;
     grid-template-areas: "side main";
@@ -3652,7 +3606,7 @@ details[open] > summary {
 .mainside-sidemain {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "side" "main";
+  grid-template-areas: "side"	"main";
   @container contentarea (width >= 64rem) {
     grid-template-columns: 2fr 1fr;
     grid-template-areas: "main side";
@@ -3665,7 +3619,7 @@ details[open] > summary {
 .sidemain-mainside {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "main" "side";
+  grid-template-areas: "main"	"side";
   @container contentarea (width >= 64rem) {
     grid-template-columns: 1fr 2fr;
     grid-template-areas: "side main";
@@ -3684,7 +3638,7 @@ details[open] > summary {
 .mediainfo, .mediainfo-mediainfo {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "media"  "info";
+  grid-template-areas: "media"	"info";
   @container contentarea (width >= 64rem) {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "media info";
@@ -3692,12 +3646,20 @@ details[open] > summary {
   @container responsivearea (width >= 64rem) {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "media info";
+  }
+}
+.mediainfo.ratio-21, .mediainfo-mediainfo.ratio-21 {
+  @container contentarea (width >= 64rem) {
+    grid-template-columns: 2fr 1fr;
+  }
+  @container responsivearea (width >= 64rem) {
+    grid-template-columns: 2fr 1fr;
   }
 }
 .infomedia, .infomedia-infomedia {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "info" "media";
+  grid-template-areas: "info"	"media";
   @container contentarea (width >= 64rem) {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "info media";
@@ -3705,12 +3667,20 @@ details[open] > summary {
   @container responsivearea (width >= 64rem) {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "info media";
+  }
+}
+.infomedia.ratio-12, .infomedia-infomedia.ratio-12 {
+  @container contentarea (width >= 64rem) {
+    grid-template-columns: 1fr 2fr;
+  }
+  @container responsivearea (width >= 64rem) {
+    grid-template-columns: 1fr 2fr;
   }
 }
 .mediainfo-infomedia {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "info" "media";
+  grid-template-areas: "info"	"media";
   @container contentarea (width >= 64rem) {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "media info";
@@ -3720,10 +3690,18 @@ details[open] > summary {
     grid-template-areas: "media info";
   }
 }
+.mediainfo-infomedia.ratio-12 {
+  @container contentarea (width >= 64rem) {
+    grid-template-columns: 1fr 2fr;
+  }
+  @container responsivearea (width >= 64rem) {
+    grid-template-columns: 1fr 2fr;
+  }
+}
 .infomedia-mediainfo {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-areas: "media"  "info";
+  grid-template-areas: "media"	"info";
   @container contentarea (width >= 64rem) {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "info media";
@@ -3731,6 +3709,14 @@ details[open] > summary {
   @container responsivearea (width >= 64rem) {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "info media";
+  }
+}
+.infomedia-mediainfo.ratio-21 {
+  @container contentarea (width >= 64rem) {
+    grid-template-columns: 2fr 1fr;
+  }
+  @container responsivearea (width >= 64rem) {
+    grid-template-columns: 2fr 1fr;
   }
 }
 .media {
@@ -3762,7 +3748,7 @@ details[open] > summary {
 .iconinfo {
   display: grid;
   grid-template-columns: auto 1fr;
-  grid-template-areas: "icon" "info";
+  grid-template-areas: "icon"	"info";
   @container contentarea (width >= 48rem) {
     grid-template-columns: auto 1fr;
     grid-template-areas: "icon info";
@@ -3775,7 +3761,7 @@ details[open] > summary {
 .infoicon {
   display: grid;
   grid-template-columns: auto 1fr;
-  grid-template-areas: "icon" "info";
+  grid-template-areas: "icon"	"info";
   @container contentarea (width >= 48rem) {
     grid-template-columns: 1fr auto;
     grid-template-areas: "info icon";
@@ -3823,3 +3809,4 @@ details[open] > summary {
     }
   }
 }
+/*# sourceMappingURL=style.css.map */

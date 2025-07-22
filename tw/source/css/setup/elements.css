@@ -103,17 +103,17 @@ fieldset legend {
 
 h1 {
 	text-transform: none;
-	@apply text-medium3x-text tracking-tight @small:text-medium4x-text @medium:text-large-text @large:text-larger-text;
+	@apply text-medium3x-text tracking-tighter @medium:text-large-text @large:text-larger-text;
 }
 
 h2 {
 	text-transform: none;
-	@apply text-medium2x-text tracking-tight @small:text-medium3x-text @medium:text-medium4x-text @large:text-large-text;
+	@apply text-medium2x-text tracking-tighter @medium:text-medium3x-text @large:text-large-text;
 }
 
 h3 {
 	text-transform: none;
-	@apply text-medium-text @medium:text-medium2x-text @medium:tracking-tight;
+	@apply text-medium-text tracking-tight @medium:text-medium2x-text
 }
 
 h4 {
@@ -121,7 +121,7 @@ h4 {
 }
 
 h5 {
-	@apply text-base-text @medium:text-main-text;
+	@apply text-intro-text;
 }
 
 h6 {

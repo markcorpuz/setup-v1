@@ -16,31 +16,27 @@ details > summary {
 	}
 	.details-medium > details > summary,
 	details.details-medium > summary {
-		@apply text-main-text md:text-medium-text;
+		@apply text-main-text @medium:text-medium-text;
 	}
 	.details-medium2x > details > summary,
 	details.details-medium2x > summary {
-		@apply text-medium-text md:text-medium2x-text;
+		@apply text-medium-text @medium:text-medium2x-text tracking-tight
 	}
 	.details-medium3x > details > summary,
 	details.details-medium3x > summary {
-		@apply text-medium-text md:text-medium2x-text lg:text-medium3x-text;
-	}
-	.details-medium4x > details > summary,
-	details.details-medium4x > summary {
-		@apply text-medium2x-text md:text-medium3x-text lg:text-medium4x-text;
+		@apply text-medium-text tracking-tighter @medium:text-medium2x-text @large:text-medium3x-text;
 	}
 	.details-large > details > summary,
 	details.details-large > summary {
-		@apply text-medium2x-text sm:text-medium3x-text md:text-medium4x-text lg:text-large-text;
+		@apply text-medium2x-text tracking-tighter @medium:text-medium3x-text @large:text-large-text;
 	}
 	.details-larger > details > summary,
 	details.details-larger > summary {
-		@apply text-medium3x-text sm:text-medium4x-text md:text-large-text lg:text-larger-text;
+		@apply text-medium3x-text tracking-tighter @medium:text-large-text @large:text-larger-text;
 	}
 	.details-largest > details > summary,
 	details.details-largest > summary {
-		@apply text-medium4x-text sm:text-large-text md:text-larger-text lg:text-largest-text;
+		@apply text-large-text tracking-tighter @medium:text-larger-text @large:text-largest-text;
 	}
 
 .details-rtrigger > details > summary,

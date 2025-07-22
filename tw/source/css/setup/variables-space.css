@@ -33,4 +33,20 @@
 	--spacing-largest-width:			96rem;			/* 1536px */
 	--spacing-huge-width:				120rem;			/* 1920px */
 
+	--radius-default:					1.25rem;		/* 20 */
+	--radius-edges:						2rem;			/* 32 */
+	--radius-line2x:					0.125rem;		/* 2 */
+	--radius-tiny3x: 					0.3125rem;		/* 5 */
+	--radius-tiny2x: 					0.5rem;			/* 8 */
+	--radius-tiny: 						0.625rem;		/* 10 */
+	--radius-smaller: 					0.75rem;		/* 12 */
+	--radius-small: 					0.875rem;		/* 14 */
+	--radius-base:						1rem;			/* 16 */
+	--radius-main:						1.125rem;		/* 18 */
+	--radius-medium:					1.25rem;		/* 20 */
+	--radius-medium2x:					1.5rem;			/* 24 */
+	--radius-medium3x:					1.875rem;		/* 30 */
+	--radius-medium4x:					2rem;			/* 32 */
+	--radius-large:						2.25rem;		/* 36 */
+
 }
