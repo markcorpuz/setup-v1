@@ -2,12 +2,14 @@
 
 	--text-tiny2x-text: 					0.5rem;			/* 8 */
 	--text-tiny-text: 						0.625rem;		/* 10 */
-	--text-smaller-text: 					0.75rem;		/* 12 */
+	--text-smallest-text: 					0.75rem;		/* 12 */
+	--text-smaller-text:					0.875rem;		/* 14 */
 	--text-small-text: 						1rem;			/* 16 */
 	--text-h6-text: 						1rem;
 
 		--text-tiny2x-text--line-height: 	1.5;
 		--text-tiny-text--line-height: 		1.5;
+		--text-smallest-text--line-height: 	1.5;
 		--text-smaller-text--line-height: 	1.5;
 		--text-small-text--line-height: 	1.5;
 		--text-h6-text--line-height:		1.5;
@@ -36,9 +38,9 @@
 
 		--text-medium-text--line-height:	1.5;
 		--text-h4-text--line-height:		1.5;
-		--text-medium2x-text--line-height:	1.5;
-		--text-h3-text--line-height:		1.5;
-		--text-medium3x-text--line-height:	1.5;
+		--text-medium2x-text--line-height:	1.4;
+		--text-h3-text--line-height:		1.4;
+		--text-medium3x-text--line-height:	1.4;
 		--text-large-text--line-height:		1.3;
 		--text-h2-text--line-height:		1.3;
 		--text-larger-text--line-height:	1.3;

@@ -6,6 +6,10 @@
 	@apply text-tiny-text;
 }
 
+.smallest {
+	@apply text-smallest-text;
+}
+
 .smaller {
 	@apply text-smaller-text;
 }

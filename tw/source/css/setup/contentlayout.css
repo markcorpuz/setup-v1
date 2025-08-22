@@ -128,6 +128,11 @@ body {
 
 }
 
+	.archive .content-area,
+	.blog .content-area {
+		@apply p-default;
+	}
+
 	.no-sidebar .content-area {}
 
 	.site-content .content-area {}

@@ -2,25 +2,29 @@
 
 	--spacing-text:						1.5em;
 	--spacing-default:					1.25rem;		/* 20 */
-	--spacing-edges:					2rem;			/* 32 */
+	--spacing-default2x:				2.5rem;			/* 40 */
+	--spacing-edges:					1.25rem;		/* 20 */
+	--spacing-edges2x:					2.5rem;			/* 40 */
 
 	--spacing-line:						0.063rem;		/* 1.008 */
 	--spacing-line2x:					0.125rem;		/* 2 */
 	--spacing-tiny3x: 					0.3125rem;		/* 5 */
 	--spacing-tiny2x: 					0.5rem;			/* 8 */
 	--spacing-tiny: 					0.625rem;		/* 10 */
-	--spacing-smaller: 					0.75rem;		/* 12 */
-	--spacing-small: 					0.875rem;		/* 14 */
-	--spacing-base:						1rem;			/* 16 */
+	--spacing-smallest: 				0.75rem;		/* 12 */
+	--spacing-smaller: 					0.875rem;		/* 14 */
+	--spacing-small: 					1rem;			/* 16 */
+		--spacing-base:					1rem;			/* 16 */
 	--spacing-main:						1.125rem;		/* 18 */
-	--spacing-medium:					1.25rem;		/* 20 */
-	--spacing-medium2x:					1.5rem;			/* 24 */
-	--spacing-medium3x:					1.875rem;		/* 30 */
-	--spacing-medium4x:					2rem;			/* 32 */
-	--spacing-large:					2.25rem;		/* 36 */
-	--spacing-larger:					3rem;			/* 48 */
-	--spacing-largest:					3.75rem;		/* 60 */
-	--spacing-huge:						4.5rem;			/* 72 */
+	--spacing-intro:					1.25rem;		/* 20 */
+	--spacing-medium:					1.5rem;			/* 24 */
+	--spacing-medium2x:					2rem;			/* 32 */
+	--spacing-medium3x:					2.5rem;			/* 40 */
+		--spacing-medium4x:				2.75rem;		/* 44 */
+	--spacing-large:					3em;			/* 48 */
+	--spacing-larger:					3.5rem;			/* 56 */
+	--spacing-largest:					4rem;			/* 64 */
+	--spacing-huge:						5rem;			/* 80 */
 	--spacing-huge2x:					6rem;			/* 96 */
 	--spacing-huge3x:					8rem;			/* 128 */
 

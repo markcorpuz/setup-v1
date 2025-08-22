@@ -1,0 +1,21 @@
+.blog {}
+
+.blog .entry-title {
+	@apply text-main-text @medium:text-medium-text;
+}
+
+.blog .entry-summary {
+	@apply text-smaller-text mt-small;
+}
+
+.blog .entry-meta {
+	@apply text-smaller-text mt-0;
+}
+
+.blog .cat-links {
+	@apply mt-tiny;
+}
+
+.blog .site-main {
+	@apply grid gap-default @medium:grid-cols-2 @medium:gap-medium @large:grid-cols-3 @large:gap-large;
+}

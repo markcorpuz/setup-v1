@@ -8,7 +8,7 @@ select,
 textarea {
 	font-family: "Inter", -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 	text-transform: none;
-	@apply bg-body text-text font-text;
+	@apply bg-body text-main-text font-text;
 }
 
 p {

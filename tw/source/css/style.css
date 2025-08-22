@@ -65,11 +65,8 @@
 @import "./setup/grid";
 @import "./setup/color";
 @import "./setup/space";
-@import "./setup/space-responsive";
 @import "./setup/lead";
-@import "./setup/lead-responsive";
 @import "./setup/edges";
-@import "./setup/edges-responsive";
 @import "./setup/text-intro";
 @import "./setup/text";
 @import "./setup/weight";
@@ -82,3 +79,4 @@
 @import "./setup/layout-mediainfo";
 @import "./setup/layout-iconinfo";
 @import "./setup/layout-feature";
+@import "./setup/layout-blog";

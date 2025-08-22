@@ -2,6 +2,20 @@
 	@apply mb-px;
 }
 
+.space {
+	@apply mb-default;
+}
+.space2x {
+	@apply mb-default2x;
+}
+
+.space-edges {
+	@apply mb-edges;
+}
+.space-edges2x {
+	@apply mb-edges;
+}
+
 .space-line {
 	@apply mb-line;
 }
@@ -17,55 +31,61 @@
 .space-tiny {
 	@apply mb-tiny;
 }
+.space-smallest {
+	@apply mb-smallest;
+}
 .space-smaller {
 	@apply mb-smaller;
 }
 .space-small {
 	@apply mb-small;
 }
-.space-base {
-	@apply mb-base;
-}
 .space-main {
 	@apply mb-main;
 }
-.space {
-	@apply mb-default;
+.space-intro {
+	@apply mb-intro;
 }
 .space-medium {
-	@apply mb-medium;
+	@apply mb-intro @medium:mb-intro @large:mb-medium;
 }
 .space-medium2x {
-	@apply mb-medium2x;
+	@apply mb-intro @medium:mb-medium @large:mb-medium2x;
 }
 .space-medium3x {
-	@apply mb-medium3x;
-}
-.space-medium4x {
-	@apply mb-medium4x;
-}
-.space-edges {
-	@apply mb-edges;
+	@apply mb-medium @medium:mb-medium2x @large:mb-medium3x;
 }
 .space-large {
-	@apply mb-large;
+	@apply mb-medium2x @medium:mb-medium3x @large:mb-large;
 }
 .space-larger {
-	@apply mb-larger;
+	@apply mb-medium3x @medium:mb-large @large:mb-larger;
 }
 .space-largest {
-	@apply mb-largest;
+	@apply mb-large @medium:mb-larger @large:mb-largest;
 }
 .space-huge {
-	@apply mb-huge;
+	@apply mb-larger @medium:mb-largest @large:mb-huge;
 }
 .space-huge2x {
-	@apply mb-huge2x;
+	@apply mb-largest @medium:mb-huge @large:mb-huge2x;
 }
 .space-huge3x {
-	@apply mb-huge3x;
+	@apply mb-huge @medium:mb-huge2x @large:mb-huge3x;
 }
 
 .nospace {
 	@apply mb-0;
+}
+.nospace-small {
+	@apply mb-0 @small:mb-default;
+}
+.nospace-medium {
+	@apply mb-0 @medium:mb-default;
+}
+.nospace-large {
+	@apply mb-0 @large:mb-default;
+}
+.nospace-largewedges {
+	@apply mb-0 @largewedges:mb-default;
 }
