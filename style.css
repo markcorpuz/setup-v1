@@ -95,7 +95,7 @@
     --spacing-medium2x: 2rem;
     --spacing-medium3x: 2.5rem;
     --spacing-medium4x: 2.75rem;
-    --spacing-large: 3em;
+    --spacing-large: 3rem;
     --spacing-larger: 3.5rem;
     --spacing-largest: 4rem;
     --spacing-huge: 5rem;
@@ -112,6 +112,12 @@
   }
 }
 @layer base {
+  ::-webkit-file-upload-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
   *, ::after, ::before, ::backdrop, ::file-selector-button {
     box-sizing: border-box;
     margin: 0;
@@ -196,6 +202,16 @@
     max-width: 100%;
     height: auto;
   }
+  ::-webkit-file-upload-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
   button, input, select, optgroup, textarea, ::file-selector-button {
     font: inherit;
     font-feature-settings: inherit;
@@ -210,9 +226,15 @@
     font-weight: bolder;
   }
   :where(select:is([multiple], [size])) optgroup option {
+    -webkit-padding-start: 20px;
     padding-inline-start: 20px;
   }
+  ::-webkit-file-upload-button {
+    -webkit-margin-end: 4px;
+    margin-inline-end: 4px;
+  }
   ::file-selector-button {
+    -webkit-margin-end: 4px;
     margin-inline-end: 4px;
   }
   ::-moz-placeholder {
@@ -256,6 +278,10 @@
   }
   :-moz-ui-invalid {
     box-shadow: none;
+  }
+  ::-webkit-file-upload-button {
+    -webkit-appearance: button;
+    appearance: button;
   }
   button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {
     -webkit-appearance: button;
@@ -741,6 +767,7 @@ a.wp-block-button__link:hover, a.wp-block-button__link:active {
 .screen-reader-text {
   border: 0;
   clip: rect(1px, 1px, 1px, 1px);
+  -webkit-clip-path: inset(50%);
   clip-path: inset(50%);
   height: 1px;
   margin: -1px;
@@ -755,6 +782,7 @@ a.wp-block-button__link:hover, a.wp-block-button__link:active {
   border-radius: 3px;
   box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
   clip: auto !important;
+  -webkit-clip-path: none;
   clip-path: none;
   color: #21759b;
   display: block;
