@@ -1,4 +1,4 @@
-@import "./setup/wp";
+@import "./setup-video/wp";
 @import "tailwindcss";
 
 @import "./setup/variables-color";
