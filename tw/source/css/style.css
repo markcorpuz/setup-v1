@@ -80,3 +80,6 @@
 @import "./setup/layout-iconinfo";
 @import "./setup/layout-feature";
 @import "./setup/layout-blog";
+
+/* TIMELINE */
+@import "./setup-timeline/layout-timeline";
