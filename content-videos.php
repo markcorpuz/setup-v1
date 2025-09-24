@@ -35,11 +35,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
         $video_dynamic_url = '';
         if (!empty($video_embed) && !empty($video_source) && !empty($video_post)) {
-            $video_dynamic_url = esc_url($video_post);
-        } elseif (!empty($video_post)) {
-            $video_dynamic_url = esc_url($video_post);
+            $video_dynamic_url = esc_url($video_source);
         } elseif (!empty($video_source)) {
             $video_dynamic_url = esc_url($video_source);
+        } elseif (!empty($video_post)) {
+            $video_dynamic_url = esc_url($video_post);
         } elseif (!empty($video_embed)) {
             $video_dynamic_url = $video_embed_url;
         } else {}
@@ -47,25 +47,43 @@ if ( ! defined( 'ABSPATH' ) ) {
         // VIDEO PLAY-ON
 
         $video_playon_output = '';
-        if ($video_playon === 'videoplayonembed') {
+        if ($video_playon === 'videoonembed') {
             $video_playon_output = $video_embed_url;
-        } elseif ($video_playon === 'videoplayonsource') {
-            $video_playon_output = $video_source;
-        } elseif ($video_playon === 'videoplayonpost') {
+        } elseif ($video_playon === 'videoonpost') {
             $video_playon_output = $video_post;
-        } else {
-            $video_playon_output = '';
-        }
+        } elseif ($video_playon === 'videoonsource') {
+            $video_playon_output = $video_source;
+        } elseif ($video_linkon === 'videolinkonembed') {
+            $video_playon_output = $video_embed_url;
+        } elseif ($video_linkon === 'videolinkonsource') {
+            $video_playon_output = $video_source;
+        } elseif ($video_linkon === 'videolinkonpost') {
+            $video_playon_output = $video_post;
+        } elseif (!empty($video_embed) && !empty($video_source) && !empty($video_post)) {
+            $video_playon_output = esc_url($video_source);
+        } elseif (!empty($video_source)) {
+            $video_playon_output = esc_url($video_source);
+        } elseif (!empty($video_post)) {
+            $video_playon_output = esc_url($video_post);
+        } elseif (!empty($video_embed)) {
+            $video_playon_output = $video_embed_url;
+        } else {}
 
         // VIDEO LINK-ON
 
         $video_linkon_output = '';
         if ($video_linkon === 'videolinkonembed') {
             $video_linkon_output = $video_embed_url;
-        } elseif ($video_linkon === 'videolinkonsource') {
-            $video_linkon_output = $video_source;
         } elseif ($video_linkon === 'videolinkonpost') {
             $video_linkon_output = $video_post;
+        } elseif ($video_linkon === 'videolinkonsource') {
+            $video_linkon_output = $video_source;
+        } elseif ($video_playon === 'videoonembed') {
+            $video_linkon_output = $video_embed_url;
+        } elseif ($video_playon === 'videoonpost') {
+            $video_linkon_output = $video_post;
+        } elseif ($video_playon === 'videoonsource') {
+            $video_linkon_output = $video_source;
         } elseif (!empty($video_embed) && !empty($video_source) && !empty($video_post)) {
             $video_linkon_output = $video_source;
         } elseif (!empty($video_source)) {
@@ -155,15 +173,52 @@ if ( ! defined( 'ABSPATH' ) ) {
                 // HIDE_THUMBNAIL & HIDE_EMBED
             } elseif (!empty($video_embed) && is_array($video_options) && in_array('videonothumbnail', $video_options)) {
                 // HIDE_THUMBNAIL & YES_EMBED
+                // <div class="small">EMBED & NO-THUMB</div>
                 ?>
                 <div class="media">
                     <div class="thumb">
                     <?php echo $video_thumb_play; ?>
                     <div class="embed"><?php echo $video_embed; ?></div>
+                    </div>
                 </div>
+                <?php
+            } elseif (!empty($video_thumb) && ($video_playon === 'videoonembed')) {
+                // VIDEO DISPLAYS ON THUMB CLICK
+                // <div class="small">THUMB & PLAY-EMBED</div>
+                ?>
+                <div class="media">
+                    <a class="medialink" href="<?php echo $video_playon_output; ?>">
+                    <div class="thumb" onclick="loadVideoEmbed(this);">
+                        <?php echo $video_thumb_play ?>
+                        <img src="<?php echo esc_url($video_thumb_image[0]); ?>" srcset="<?php echo esc_attr($video_thumb_srcset); ?>" sizes="<?php echo esc_attr($video_thumb_sizes); ?>" alt="<?php echo esc_attr($video_thumb['alt']); ?>">
+                    </div>
+                    </a>
+                    <div class="embed" style="display: none;"><?php echo $video_embed; ?></div>
+                </div>
+                <script>
+                    function loadVideoEmbed(thumbElement) {
+                        thumbElement.style.display = 'none';
+                        const embedElement = thumbElement.nextElementSibling;
+                        embedElement.style.display = 'block';
+                    }
+                </script>
                 <?php
             } elseif (!empty($video_thumb) && is_array($video_options) && in_array('videonoembed', $video_options)) {
                 // HIDE_EMBED & YES_THUMBNAIL
+                // <div class="small">THUMB & NO-EMBED</div>
+                ?>
+                <div class="media">
+                    <a class="medialink" href="<?php echo $video_playon_output; ?>">
+                    <div class="thumb">
+                        <?php echo $video_thumb_play ?>
+                        <img src="<?php echo esc_url($video_thumb_image[0]); ?>" srcset="<?php echo esc_attr($video_thumb_srcset); ?>" sizes="<?php echo esc_attr($video_thumb_sizes); ?>" alt="<?php echo esc_attr($video_thumb['alt']); ?>">
+                    </div>
+                    </a>
+                </div>
+                <?php
+            } elseif (!empty($video_thumb) && ($video_playon === 'videoonsource')) {
+                // HIDE_EMBED & YES_THUMBNAIL
+                // <div class="small">THUMB & PLAY-SOURCE</div>
                 ?>
                 <div class="media">
                     <a class="medialink" href="<?php echo $video_playon_output; ?>">
@@ -175,8 +230,42 @@ if ( ! defined( 'ABSPATH' ) ) {
                     </a>
                 </div>
                 <?php
+            } elseif (!empty($video_thumb) && ($video_playon === 'videoonpost')) {
+                // HIDE_EMBED & YES_THUMBNAIL
+                // <div class="small">THUMB & PLAY-POST</div>
+                ?>
+                <div class="media">
+                    <a class="medialink" href="<?php echo $video_playon_output; ?>">
+                    <div class="thumb">
+                        <?php echo $video_thumb_play ?>
+                        <img src="<?php echo esc_url($video_thumb_image[0]); ?>" srcset="<?php echo esc_attr($video_thumb_srcset); ?>" sizes="<?php echo esc_attr($video_thumb_sizes); ?>" alt="<?php echo esc_attr($video_thumb['alt']); ?>">
+                        
+                    </div>
+                    </a>
+                </div>
+                <?php
+            } elseif (!empty($video_thumb) && !empty($video_embed)) {
+                // VIDEO DISPLAYS ON THUMB CLICK
+                // <div class="small">THUMB & EMBED</div>
+                ?>
+                <div class="media">
+                    <div class="thumb" onclick="loadVideoEmbed(this);">
+                        <?php echo $video_thumb_play ?>
+                        <img src="<?php echo esc_url($video_thumb_image[0]); ?>" srcset="<?php echo esc_attr($video_thumb_srcset); ?>" sizes="<?php echo esc_attr($video_thumb_sizes); ?>" alt="<?php echo esc_attr($video_thumb['alt']); ?>">
+                    </div>
+                    <div class="embed" style="display: none;"><?php echo $video_embed; ?></div>
+                </div>
+                <script>
+                    function loadVideoEmbed(thumbElement) {
+                        thumbElement.style.display = 'none';
+                        const embedElement = thumbElement.nextElementSibling;
+                        embedElement.style.display = 'block';
+                    }
+                </script>
+                <?php
             } elseif (!empty($video_thumb)) {
                 // THUMBNAIL EXISTS
+                // <div class="small">THUMB</div>
                 ?>
                 <div class="media">
                     <a class="medialink" href="<?php echo $video_playon_output; ?>">
@@ -190,6 +279,7 @@ if ( ! defined( 'ABSPATH' ) ) {
                 <?php
             } elseif (!empty($video_embed)) {
                 // EMBED EXISTS (LAST CONDITION)
+                // <div class="small">EMBED (before END)</div>
                 ?>
                 <div class="media">
                     <div class="embed"><?php echo $video_embed; ?></div>
@@ -203,7 +293,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 
             // VIDEO META OPEN
 
-            if ( !empty($video_date) || !empty($video_source) ) {
+            if ( ($video_options && in_array('videonodate', $video_options)) && ($video_options && in_array('videonolink', $video_options)) ) {
+                // NODATE & NOLINK
+            } elseif ( !empty($video_date) || !empty($video_embed) || !empty($video_post) || !empty($video_source) ) {
                 echo $video_meta_open;
             } else {}
 
@@ -241,7 +333,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 
             // VIDEO META CLOSE
 
-            if ( !empty($video_date) || !empty($video_source) ) {
+            if ( ($video_options && in_array('videonodate', $video_options)) && ($video_options && in_array('videonolink', $video_options)) ) {
+                // NODATE & NOLINK
+            } elseif ( !empty($video_date) || !empty($video_embed) || !empty($video_post) || !empty($video_source) ) {
                 echo $video_meta_close;
             } else {}
 
@@ -265,22 +359,6 @@ if ( ! defined( 'ABSPATH' ) ) {
             } elseif (!empty($video_linkon)) {
                 ?>
                 <a class="linkcta" href="<?php echo $video_linkon_output ?>"><?php echo $video_watchcta_output ?></a>
-                <?php
-            } elseif (!empty($video_embed) && ($video_playon === 'videoonembed')) {
-                ?>
-                <a class="linkcta" href="<?php echo $video_embed_url ?>"><?php echo $video_watchcta_output ?></a>
-                <?php
-            } elseif (!empty($video_source) && ($video_playon === 'videoonsource')) {
-                ?>
-                <a class="linkcta" href="<?php echo $video_source ?>"><?php echo $video_watchcta_output ?></a>
-                <?php
-            } elseif (!empty($video_post) && ($video_playon === 'videoonpage')) {
-                ?>
-                <a class="linkcta" href="<?php echo $video_post ?>"><?php echo $video_watchcta_output ?></a>
-                <?php
-            } elseif (!empty($video_dynamic_url)) {
-                ?>
-                <a class="linkcta" href="<?php echo $video_dynamic_url ?>"><?php echo $video_watchcta_output ?></a>
                 <?php
             } else {}
 
