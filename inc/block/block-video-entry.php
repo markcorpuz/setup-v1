@@ -9,7 +9,7 @@ $video_posts = get_field('video_select'); // Get the array of post objects
 if ($video_posts) {
     foreach ($video_posts as $post) {
 
-        $video_id = get_the_ID('video');
+        $video_id = $post->ID;
         $video_id_url = get_permalink($video_id);
 
         $video_post = get_field('video_post', $video_id); // Get video post (internal)
@@ -171,12 +171,11 @@ if ($video_posts) {
 
             if (is_array($video_options) && in_array('videonothumbnail', $video_options) && in_array('videonoembed', $video_options)) {
                 // HIDE_THUMBNAIL & HIDE_EMBED
-                ?><div class="small">NO-EMBED & NO-THUMB</div><?php
             } elseif (!empty($video_embed) && is_array($video_options) && in_array('videonothumbnail', $video_options)) {
                 // HIDE_THUMBNAIL & YES_EMBED
+                // <div class="small">EMBED & NO-THUMB</div>
                 ?>
                 <div class="media">
-                    <div class="small">EMBED & NO-THUMB</div>
                     <div class="thumb">
                     <?php echo $video_thumb_play; ?>
                     <div class="embed"><?php echo $video_embed; ?></div>
@@ -185,9 +184,9 @@ if ($video_posts) {
                 <?php
             } elseif (!empty($video_thumb) && ($video_playon === 'videoonembed')) {
                 // VIDEO DISPLAYS ON THUMB CLICK
+                // <div class="small">THUMB & PLAY-EMBED</div>
                 ?>
                 <div class="media">
-                    <div class="small">THUMB & PLAY-EMBED</div>
                     <a class="medialink" href="<?php echo $video_playon_output; ?>">
                     <div class="thumb" onclick="loadVideoEmbed(this);">
                         <?php echo $video_thumb_play ?>
@@ -206,9 +205,9 @@ if ($video_posts) {
                 <?php
             } elseif (!empty($video_thumb) && is_array($video_options) && in_array('videonoembed', $video_options)) {
                 // HIDE_EMBED & YES_THUMBNAIL
+                // <div class="small">THUMB & NO-EMBED</div>
                 ?>
                 <div class="media">
-                    <div class="small">THUMB & NO-EMBED</div>
                     <a class="medialink" href="<?php echo $video_playon_output; ?>">
                     <div class="thumb">
                         <?php echo $video_thumb_play ?>
@@ -219,9 +218,9 @@ if ($video_posts) {
                 <?php
             } elseif (!empty($video_thumb) && ($video_playon === 'videoonsource')) {
                 // HIDE_EMBED & YES_THUMBNAIL
+                // <div class="small">THUMB & PLAY-SOURCE</div>
                 ?>
                 <div class="media">
-                    <div class="small">THUMB & PLAY-SOURCE</div>
                     <a class="medialink" href="<?php echo $video_playon_output; ?>">
                     <div class="thumb">
                         <?php echo $video_thumb_play ?>
@@ -233,9 +232,9 @@ if ($video_posts) {
                 <?php
             } elseif (!empty($video_thumb) && ($video_playon === 'videoonpost')) {
                 // HIDE_EMBED & YES_THUMBNAIL
+                // <div class="small">THUMB & PLAY-POST</div>
                 ?>
                 <div class="media">
-                    <div class="small">THUMB & PLAY-POST</div>
                     <a class="medialink" href="<?php echo $video_playon_output; ?>">
                     <div class="thumb">
                         <?php echo $video_thumb_play ?>
@@ -247,9 +246,9 @@ if ($video_posts) {
                 <?php
             } elseif (!empty($video_thumb) && !empty($video_embed)) {
                 // VIDEO DISPLAYS ON THUMB CLICK
+                // <div class="small">THUMB & EMBED</div>
                 ?>
                 <div class="media">
-                    <div class="small">THUMB & EMBED</div>
                     <div class="thumb" onclick="loadVideoEmbed(this);">
                         <?php echo $video_thumb_play ?>
                         <img src="<?php echo esc_url($video_thumb_image[0]); ?>" srcset="<?php echo esc_attr($video_thumb_srcset); ?>" sizes="<?php echo esc_attr($video_thumb_sizes); ?>" alt="<?php echo esc_attr($video_thumb['alt']); ?>">
@@ -266,9 +265,9 @@ if ($video_posts) {
                 <?php
             } elseif (!empty($video_thumb)) {
                 // THUMBNAIL EXISTS
+                // <div class="small">THUMB</div>
                 ?>
                 <div class="media">
-                    <div class="small">THUMB</div>
                     <a class="medialink" href="<?php echo $video_playon_output; ?>">
                     <div class="thumb">
                         <?php echo $video_thumb_play ?>
@@ -280,14 +279,13 @@ if ($video_posts) {
                 <?php
             } elseif (!empty($video_embed)) {
                 // EMBED EXISTS (LAST CONDITION)
+                // <div class="small">EMBED (before END)</div>
                 ?>
                 <div class="media">
-                    <div class="small">EMBED (before END)</div>
                     <div class="embed"><?php echo $video_embed; ?></div>
                 </div>
                 <?php
             } else {
-                ?><div class="small">END OF THE LINE</div><?php
                 // EMPTY
             }
 
@@ -370,3 +368,5 @@ if ($video_posts) {
         <?php
     }
 }
+
+?></div><?php

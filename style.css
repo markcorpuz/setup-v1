@@ -5,7 +5,7 @@
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.06.2
+	Version:      1.06.4
 */
 @layer properties;
 @layer theme, base, components, utilities;

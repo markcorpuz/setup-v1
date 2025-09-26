@@ -8,6 +8,18 @@
 if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly.
 }
+?>
+<article id="post-<?php the_ID(); ?>" <?php post_class(); ?> <?php generate_do_microdata( 'article' ); ?>>
+<?php
+
+        /**
+         * generate_before_content hook.
+         *
+         * @since 0.1
+         *
+         * @hooked generate_featured_page_header_inside_single - 10
+         */
+        do_action( 'generate_before_content' );
 
         $video_id = get_the_ID('video');
         $video_id_url = get_permalink($video_id);
@@ -383,3 +395,5 @@ if ( ! defined( 'ABSPATH' ) ) {
          */
         do_action( 'generate_after_content' );
         ?>
+
+</article>
