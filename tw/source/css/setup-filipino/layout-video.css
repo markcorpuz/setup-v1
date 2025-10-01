@@ -1,0 +1,3 @@
+.timeline-video-entry > .video .info {
+	@apply p-edges pt-0;
+}
