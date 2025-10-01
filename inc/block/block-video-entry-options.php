@@ -21,12 +21,10 @@ if ($video_posts) {
         $video_embed_url = get_post_meta($video_id, 'video_embed', true);
 
         $video_date = get_field('video_date', $video_id); // Get video date
+        $video_date_wp = get_the_date( '', $video_id ); // Retrieve the post date for the specific video ID
         $video_title = get_field('video_title', $video_id); // Get video title
         $video_summary = get_field('video_summary', $video_id); // Get video summary
         $video_cta = get_field('video_cta', $video_id); // Get cta
-
-        $video_url = get_field('video_url', $video_id); // Get video url
-        $video_link = get_field('video_link', $video_id); // Get video link (internal)
 
         $video_thumb = get_field('video_thumb', $video_id); // Get video thumbnail
 
@@ -147,23 +145,32 @@ if ($video_posts) {
         }
 
         // VIDEO DATE (VARIABLE)
-
-        if (!empty($video_date)) {
+        $video_date_to_use = ! empty( $video_date ) ? $video_date : $video_date_wp;
+        if ( ! empty( $video_date_to_use ) ) {
             $date_now = new DateTime();
-            $video_date_format = DateTime::createFromFormat('d/m/Y g:i a', $video_date);
+
+            // Check if $video_date is used, and format accordingly
+            if ( ! empty( $video_date ) ) {
+                $video_date_format = DateTime::createFromFormat( 'd/m/Y g:i a', $video_date ); // Format for ACF video date
+            } else {
+                $video_date_format = DateTime::createFromFormat( get_option( 'date_format' ), $video_date_wp ); // Use the format from WordPress settings
+            }
+
             $video_date_output = '';
-            if ($video_date_format) {
-                $days_difference = $date_now->diff($video_date_format)->days * ($date_now > $video_date_format ? -1 : 1);
-                if ($days_difference == 0) {
+            
+            if ( $video_date_format ) {
+                $days_difference = $date_now->diff( $video_date_format )->days * ( $date_now > $video_date_format ? -1 : 1 );
+                
+                if ( 0 == $days_difference ) {
                     $video_date_output = '<div class="date">Today</div>';
-                } elseif ($days_difference == 1) {
+                } elseif ( 1 == $days_difference ) {
                     $video_date_output = '<div class="date">Tomorrow</div>';
-                } elseif ($days_difference > 1 && $days_difference <= 7) {
-                    $video_date_output = '<div class="date">In ' . $days_difference . ' days</div>';
-                } elseif ($days_difference >= -7 && $days_difference < 0) {
-                    $video_date_output = '<div class="date">' . abs($days_difference) . ' days ago</div>';
+                } elseif ( $days_difference > 1 && $days_difference <= 7 ) {
+                    $video_date_output = '<div class="date">In ' . esc_html( $days_difference ) . ' days</div>';
+                } elseif ( -7 < $days_difference && $days_difference < 0 ) {
+                    $video_date_output = '<div class="date">' . esc_html( abs( $days_difference ) ) . ' days ago</div>';
                 } else {
-                    $video_date_output = '<div class="date">' . $video_date_format->format('M j, Y') . '</div>';
+                    $video_date_output = '<div class="date">' . esc_html( $video_date_format->format( 'M j, Y' ) ) . '</div>';
                 }
             }
         }
@@ -307,7 +314,9 @@ if ($video_posts) {
             if ($video_options && in_array('videonodate', $video_options)) {
             } elseif (!empty($video_date)) {
                 echo $video_date_output;
-            } else {}
+            } elseif (!empty($video_date_wp)) {
+                echo $video_date_output;
+            }
 
             // VIDEO WATCH CTA
 
