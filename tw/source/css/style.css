@@ -81,5 +81,8 @@
 @import "./setup/layout-feature";
 @import "./setup/layout-blog";
 
+/* VIDEO */
+@import "./setup-video/layout-video";
+
 /* TIMELINE */
 @import "./setup-timeline/layout-timeline";
