@@ -86,3 +86,5 @@
 
 /* TIMELINE */
 @import "./setup-timeline/layout-timeline";
+@import "./setup-timeline/layout-profile";
+@import "./setup-timeline/layout-topic";

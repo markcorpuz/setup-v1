@@ -5,7 +5,7 @@
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.06.2
+	Version:      1.06.3
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -4560,6 +4560,65 @@ details[open] > summary {
 }
 .timeline-entry .profile a:hover.link, .timeline-entry .profile a:active.link {
   color: var(--color-lighter);
+}
+.single-profile .content-area {
+  background-color: var(--color-lightest3x);
+  padding: var(--spacing-edges);
+  @container (width >= 48rem) {
+    padding: var(--spacing-edges2x);
+  }
+}
+.single-profile article .timeline-entry {
+  margin-bottom: var(--spacing-edges);
+  @container (width >= 48rem) {
+    margin-bottom: var(--spacing-edges2x);
+  }
+  background-color: #fff;
+}
+.single-profile .site-main {
+  max-width: 48rem;
+  background-color: transparent;
+  display: block;
+  gap: var(--spacing-default);
+}
+.profile-social {
+  display: flex;
+  gap: 1rem;
+}
+.profile-social a, .profile-social a:link, .profile-social a:visited {
+  color: var(--color-text);
+}
+.profile-social a:hover, .profile-social a:active {
+  color: var(--color-hover);
+}
+.profile-social-icon svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+.profile-social-icon {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.single-topic .content-area {
+  background-color: var(--color-lightest3x);
+  padding: var(--spacing-edges);
+  @container (width >= 48rem) {
+    padding: var(--spacing-edges2x);
+  }
+}
+.single-topic article .timeline-entry {
+  margin-bottom: var(--spacing-edges);
+  @container (width >= 48rem) {
+    margin-bottom: var(--spacing-edges2x);
+  }
+  background-color: #fff;
+}
+.single-topic .site-main {
+  max-width: 48rem;
+  background-color: transparent;
+  display: block;
+  gap: var(--spacing-default);
 }
 @property --tw-font-weight {
   syntax: "*";

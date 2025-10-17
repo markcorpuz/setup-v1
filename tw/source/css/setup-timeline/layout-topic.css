@@ -1,0 +1,15 @@
+.single-topic .content-area {
+	background-color: var(--color-lightest3x);
+	@apply p-edges @medium:p-edges2x;
+}
+
+.single-topic article .timeline-entry {
+	@apply mb-edges @medium:mb-edges2x;
+	background-color: #fff;
+}
+
+.single-topic .site-main {
+	max-width: 48rem;
+	background-color: transparent;
+	@apply block gap-default;
+}

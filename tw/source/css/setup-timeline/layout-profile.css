@@ -1,0 +1,41 @@
+.single-profile .content-area {
+	background-color: var(--color-lightest3x);
+	@apply p-edges @medium:p-edges2x;
+}
+
+.single-profile article .timeline-entry {
+	@apply mb-edges @medium:mb-edges2x;
+	background-color: #fff;
+}
+
+.single-profile .site-main {
+	max-width: 48rem;
+	background-color: transparent;
+	@apply block gap-default;
+}
+
+.profile-social {
+	display: flex;
+	gap: 1rem;
+}
+
+.profile-social a,
+.profile-social a:link,
+.profile-social a:visited {
+	color: var(--color-text);
+}
+.profile-social a:hover,
+.profile-social a:active {
+	color: var(--color-hover);
+}
+
+.profile-social-icon svg {
+	width: 1.125rem;
+	height: 1.125rem;
+}
+
+.profile-social-icon {
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+}
