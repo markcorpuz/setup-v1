@@ -80,8 +80,11 @@
 @import "./setup/layout-iconinfo";
 @import "./setup/layout-feature";
 @import "./setup/layout-blog";
-@import "./setup-filipino/layout-timeline";
 
 /* VIDEO */
 @import "./setup-video/layout-video";
-@import "./setup-filipino/layout-video";
+
+/* TIMELINE */
+@import "./setup-timeline/layout-timeline";
+@import "./setup-timeline/layout-profile";
+@import "./setup-timeline/layout-topic";
