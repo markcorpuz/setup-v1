@@ -5,7 +5,7 @@
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.06.3
+	Version:      1.06.4
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -4254,7 +4254,7 @@ details[open] > summary {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  margin-top: 0.5rem;
+  padding-top: 0.5rem;
 }
 .video .date {
   font-size: var(--text-smaller-text);

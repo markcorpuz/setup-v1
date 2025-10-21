@@ -359,7 +359,7 @@ if ($video_posts) {
 
             if ($video_options && in_array('videonosummary', $video_options)) {
             } elseif (!empty($video_summary)) {
-                    ?><div class="summary lead-smaller"><?php echo $video_summary; ?></div><?php
+                    ?><div class="summary"><?php echo $video_summary; ?></div><?php
             } else {}
 
             // VIDEO CTA LINK
