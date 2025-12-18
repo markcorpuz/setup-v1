@@ -5,7 +5,7 @@
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.05
+	Version:      1.07
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -1139,6 +1139,9 @@ footer.entry-meta .byline, footer.entry-meta .posted-on {
 .entry-title {
   margin-bottom: 0;
 }
+h1.entry-title {
+  padding-top: var(--spacing-edges);
+}
 .author .page-header .page-title {
   display: flex;
   align-items: center;
@@ -1310,10 +1313,7 @@ body {
   container-type: inline-size;
   container-name: contentarea;
   background-color: #FCFCFC;
-  padding-inline: var(--spacing-default);
-  @container sitecontent (width >= 68rem) {
-    padding-inline: calc(var(--spacing) * 0);
-  }
+  padding-inline: var(--spacing-edges);
 }
 .archive .content-area,	.blog .content-area {
   padding: var(--spacing-default);
@@ -1328,11 +1328,10 @@ body {
   margin-inline: auto;
 }
 .sidebar {
-  margin-right: 2rem;
-  margin-left: 2rem;
+  margin-inline: var(--spacing-edges);
 }
 .sidebar .widget, .page-header, .site-main > * {
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-edges);
 }
 .both-right .inside-left-sidebar, .both-left .inside-left-sidebar {
   margin-right: 0;
@@ -3701,6 +3700,10 @@ h1.intro {
 .medium {
   font-size: var(--text-main-text);
   line-height: var(--tw-leading, var(--text-main-text--line-height));
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium-text);
+    line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-medium-text);
     line-height: var(--tw-leading, var(--text-medium-text--line-height));
@@ -3711,6 +3714,10 @@ h1.intro {
   line-height: var(--tw-leading, var(--text-medium-text--line-height));
   --tw-tracking: var(--tracking-tight);
   letter-spacing: var(--tracking-tight);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-medium2x-text);
     line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
@@ -3721,9 +3728,17 @@ h1.intro {
   line-height: var(--tw-leading, var(--text-medium-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-medium2x-text);
     line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
+  @container responsivearea (width >= 64rem) {
+    font-size: var(--text-medium3x-text);
+    line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-medium3x-text);
@@ -3735,9 +3750,17 @@ h1.intro {
   line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium3x-text);
+    line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-medium3x-text);
     line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
+  }
+  @container responsivearea (width >= 64rem) {
+    font-size: var(--text-large-text);
+    line-height: var(--tw-leading, var(--text-large-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-large-text);
@@ -3749,9 +3772,17 @@ h1.intro {
   line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-large-text);
+    line-height: var(--tw-leading, var(--text-large-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-large-text);
     line-height: var(--tw-leading, var(--text-large-text--line-height));
+  }
+  @container responsivearea (width >= 64rem) {
+    font-size: var(--text-larger-text);
+    line-height: var(--tw-leading, var(--text-larger-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-larger-text);
@@ -3763,9 +3794,17 @@ h1.intro {
   line-height: var(--tw-leading, var(--text-large-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-larger-text);
+    line-height: var(--tw-leading, var(--text-larger-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-larger-text);
     line-height: var(--tw-leading, var(--text-larger-text--line-height));
+  }
+  @container responsivearea (width >= 64rem) {
+    font-size: var(--text-largest-text);
+    line-height: var(--tw-leading, var(--text-largest-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-largest-text);
@@ -3777,9 +3816,17 @@ h1.intro {
   line-height: var(--tw-leading, var(--text-larger-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-largest-text);
+    line-height: var(--tw-leading, var(--text-largest-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-largest-text);
     line-height: var(--tw-leading, var(--text-largest-text--line-height));
+  }
+  @container responsivearea (width >= 64rem) {
+    font-size: var(--text-huge-text);
+    line-height: var(--tw-leading, var(--text-huge-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-huge-text);
@@ -3791,9 +3838,17 @@ h1.intro {
   line-height: var(--tw-leading, var(--text-largest-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-huge-text);
+    line-height: var(--tw-leading, var(--text-huge-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-huge-text);
     line-height: var(--tw-leading, var(--text-huge-text--line-height));
+  }
+  @container responsivearea (width >= 64rem) {
+    font-size: var(--text-huge2x-text);
+    line-height: var(--tw-leading, var(--text-huge2x-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-huge2x-text);
@@ -3805,9 +3860,17 @@ h1.intro {
   line-height: var(--tw-leading, var(--text-largest-text--line-height));
   --tw-tracking: var(--tracking-tighter);
   letter-spacing: var(--tracking-tighter);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-huge2x-text);
+    line-height: var(--tw-leading, var(--text-huge2x-text--line-height));
+  }
   @container (width >= 48rem) {
     font-size: var(--text-huge2x-text);
     line-height: var(--tw-leading, var(--text-huge2x-text--line-height));
+  }
+  @container responsivearea (width >= 64rem) {
+    font-size: var(--text-huge3x-text);
+    line-height: var(--tw-leading, var(--text-huge3x-text--line-height));
   }
   @container (width >= 64rem) {
     font-size: var(--text-huge3x-text);

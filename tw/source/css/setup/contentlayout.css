@@ -42,65 +42,13 @@ body {
 
 	.one-container .site-content,
 	.grid-container .site-content {}
-	@media screen(mediummaxscreen) {
-		.one-container .site-content,
-		.grid-container .site-content {}
-	}
-	.sitecontent-noedges .site-content,
-	.sitecontent-noedges.one-container .site-content,
-	.sitecontent-noedges.grid-container .site-content {}
-	.sitecontent-noedges-v .site-content,
-	.sitecontent-noedges-v.one-container .site-content,
-	.sitecontent-noedges-v.grid-container .site-content {}
-	@media screen(mediummaxscreen) {
-		.sitecontent-noedges .site-content,
-		.sitecontent-noedges.one-container .site-content,
-		.sitecontent-noedges.grid-container .site-content {}
-		.sitecontent-noedges-v .site-content,
-		.sitecontent-noedges-v.one-container .site-content,
-		.sitecontent-noedges-v.grid-container .site-content {
-			/*
-			padding-top: 0;
-			padding-bottom: 0;
-			*/
-		}
-	}
 
 	.no-sidebar .site-content {}
-	@media screen(nosbarscreen) {
-		.no-sidebar .site-content {}
-		.no-sidebar.full-width-content .site-content {}
-	}
-
 	.left-sidebar .site-content {}
-	@media screen(onesbarscreen) {
-		.left-sidebar .site-content {}
-		.left-sidebar.full-width-content .site-content {}
-	}
-
 	.right-sidebar .site-content {}
-	@media screen(onesbarscreen) {
-		.right-sidebar .site-content {}
-		.right-sidebar.full-width-content .site-content {}
-	}
-
 	.both-sidebars .site-content {}
-	@media screen(twosbarscreen) {
-		.both-sidebars .site-content {}
-		.both-sidebars.full-width-content .site-content {}
-	}
-
 	.both-left .site-content {}
-	@media screen(twosbarscreen) {
-		.both-left .site-content {}
-		.both-left.full-width-content .site-content {}
-	}
-
 	.both-right .site-content {}
-	@media screen(twosbarscreen) {
-		.both-right .site-content {}
-		.both-right.full-width-content .site-content {}
-	}
 
 /* content-area editor */
 
@@ -118,13 +66,7 @@ body {
 
 	background-color: #FCFCFC;
 
-	@apply px-default;
-
-    @container sitecontent (width >= theme('spacing.large-width')) {}
-	@container sitecontent (width >= theme('spacing.largewedges-width')) {
-		@apply px-0;
-	}
-    @container sitecontent (width >= theme('spacing.larger-width')) {}
+	@apply px-edges;
 
 }
 
@@ -134,38 +76,11 @@ body {
 	}
 
 	.no-sidebar .content-area {}
-
-	.site-content .content-area {}
-	@media screen(nosbarscreen) {
-		.site-content .content-area {}
-	}
-
-	.no-sidebar .content-area {}
-	@media screen(nosbarscreen) {
-		.no-sidebar .content-area {}
-		.no-sidebar.full-width-content .content-area {}
-	}
-
 	.left-sidebar .content-area,
 	.right-sidebar .content-area {}
-	@media screen(onesbarscreen) {
-		.left-sidebar .content-area,
-		.right-sidebar .content-area {}
-		.left-sidebar.full-width-content .content-area,
-		.right-sidebar.full-width-content .content-area {}
-	}
-
 	.both-sidebars .content-area,
 	.both-left .content-area,
 	.both-right .content-area {}
-	@media screen(twosbarscreen) {
-		.both-sidebars .content-area,
-		.both-left .content-area,
-		.both-right .content-area {}
-		.both-sidebars.full-width-content .content-area,
-		.both-left.full-width-content .content-area,
-		.both-right.full-width-content .content-area {}
-	}
 
 /* content-area > site-main */
 
@@ -184,51 +99,23 @@ body {
 
 .sidebar .widget,
 .page-header,
-.site-main > * {
-	/*
-	margin-bottom: 20px;
-	*/
-}
+.site-main > * {}
 
 /* container */
 
 @container sitecontent (width < 769px) {
-	.separate-containers .inside-article {
-		/*
-		padding: 0;
-		*/
-	}
-	.container .site-content .content-area {
-		/*
-		width: 100%;
-		*/
-	}	
+	.separate-containers .inside-article {}
+	.container .site-content .content-area {}	
 }
 
 @container sitecontent (width < 1088px) {
-	.content-area {
-		/*
-		padding-right: 2rem;
-		padding-left: 2rem;
-		width: 100%;
-		*/
-	}
+	.content-area {}
 }
 
 @container sitecontent (width > 1087px) {
-	.content-area {
-		/*
-		padding-right: 2rem;
-		padding-left: 2rem;
-		*/
-	}
+	.content-area {}
 	.site-main,
-	.separate-containers.no-sidebar .site-main {
-		/*
-		max-width: var(--width-large);
-		margin: 0 auto;
-		*/
-	}
+	.separate-containers.no-sidebar .site-main {}
 }
 
 @container contentarea (width > 1087px) {
@@ -242,8 +129,7 @@ body {
  */
 
 .sidebar {
-	margin-right: 2rem;
-	margin-left: 2rem;
+	@apply mx-edges;
 }
 
 	.is-right-sidebar {}
@@ -274,7 +160,7 @@ body {
 .sidebar .widget,
 .page-header,
 .site-main > * {
-	margin-bottom: 20px;
+	@apply mb-edges;
 }
 
 .both-right .inside-left-sidebar,

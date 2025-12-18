@@ -29,7 +29,7 @@
 /* HEADER */
 @import "./setup/header";
 
-@import "./gp/11-postcontent";
+@import "./setup/postcontent";
 @import "./gp/12-media";
 @import "./gp/13-captions";
 @import "./gp/14-galleries";

@@ -67,6 +67,10 @@ footer.entry-meta .posted-on {
 	margin-bottom: 0;
 }
 
+h1.entry-title {
+	@apply pt-edges;
+}
+
 .author .page-header .page-title {
 	display: flex;
 	align-items: center;

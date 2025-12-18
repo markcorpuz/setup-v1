@@ -27,37 +27,37 @@
 }
 
 .medium {
-	@apply text-main-text @medium:text-medium-text;
+	@apply text-main-text @medium:text-medium-text @medium/responsivearea:text-medium-text;
 }
 
 .medium2x {
-	@apply text-medium-text @medium:text-medium2x-text tracking-tight;
+	@apply text-medium-text tracking-tight @medium:text-medium2x-text @medium/responsivearea:text-medium2x-text;
 }
 
 .medium3x {
-	@apply text-medium-text tracking-tighter @medium:text-medium2x-text @large:text-medium3x-text;
+	@apply text-medium-text tracking-tighter @medium:text-medium2x-text @medium/responsivearea:text-medium2x-text @large:text-medium3x-text @large/responsivearea:text-medium3x-text;
 }
 
 .large {
-	@apply text-medium2x-text tracking-tighter @medium:text-medium3x-text @large:text-large-text;
+	@apply text-medium2x-text tracking-tighter @medium:text-medium3x-text @medium/responsivearea:text-medium3x-text @large:text-large-text @large/responsivearea:text-large-text;
 }
 
 .larger {
-	@apply text-medium3x-text tracking-tighter @medium:text-large-text @large:text-larger-text;
+	@apply text-medium3x-text tracking-tighter @medium:text-large-text @medium/responsivearea:text-large-text @large:text-larger-text @large/responsivearea:text-larger-text;
 }
 
 .largest {
-	@apply text-large-text tracking-tighter @medium:text-larger-text @large:text-largest-text;
+	@apply text-large-text tracking-tighter @medium:text-larger-text @medium/responsivearea:text-larger-text @large:text-largest-text @large/responsivearea:text-largest-text;
 }
 
 .huge {
-	@apply text-larger-text tracking-tighter @medium:text-largest-text @large:text-huge-text;
+	@apply text-larger-text tracking-tighter @medium:text-largest-text @medium/responsivearea:text-largest-text @large:text-huge-text @large/responsivearea:text-huge-text;
 }
 
 .huge2x {
-	@apply text-largest-text tracking-tighter @medium:text-huge-text @large:text-huge2x-text;
+	@apply text-largest-text tracking-tighter @medium:text-huge-text @medium/responsivearea:text-huge-text @large:text-huge2x-text @large/responsivearea:text-huge2x-text;
 }
 
 .huge3x {
-	@apply text-largest-text tracking-tighter @medium:text-huge2x-text @large:text-huge3x-text;
+	@apply text-largest-text tracking-tighter @medium:text-huge2x-text @medium/responsivearea:text-huge2x-text @large:text-huge3x-text @large/responsivearea:text-huge3x-text;
 }
