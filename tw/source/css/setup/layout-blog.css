@@ -1,5 +1,10 @@
 .blog {}
 
+.blog article:not(.format-video, .format-image, .feature-thumb) {
+	border-top: 1px solid #f0f0f0;
+	@apply pt-small;
+}
+
 .blog .entry-title {
 	@apply text-main-text @medium:text-medium-text;
 }
@@ -16,6 +21,26 @@
 	@apply mt-tiny;
 }
 
-.blog .site-main {
+.blog .blog-loop {
 	@apply grid gap-default @medium:grid-cols-2 @medium:gap-medium @large:grid-cols-3 @large:gap-large;
 }
+
+.blog .post {}
+
+.blog .entry-header {}
+
+.blog a.titlelink {}
+
+.blog .title {
+	@apply text-main-text @medium:text-medium-text;
+}
+	.blog .video .title {
+		@apply text-main-text @medium:text-medium-text;
+		padding-top: 0;
+	}
+
+.blog .summary {
+	@apply text-small-text pt-tiny;
+}
+
+.blog .media {}

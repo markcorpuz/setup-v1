@@ -49,7 +49,7 @@
 /* FOOTER */
 @import "./setup/footer";
 
-@import "./gp/24-featuredimages";
+@import "./setup/featuredimages";
 @import "./gp/25-icons";
 @import "./setup/compatibility";
 @import "./setup/mobile";
@@ -80,3 +80,6 @@
 @import "./setup/layout-iconinfo";
 @import "./setup/layout-feature";
 @import "./setup/layout-blog";
+
+/* VIDEO */
+@import "./setup-video/layout-video";
