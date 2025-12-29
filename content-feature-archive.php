@@ -23,7 +23,9 @@ $feature_thumb = function_exists('get_field') ? get_field('feature_thumb') : nul
 // Prepare post classes
 $post_classes = array();
 if ( ! empty( $feature_thumb ) || has_post_thumbnail() ) {
-    $post_classes[] = 'feature-thumb';
+    $post_classes[] = 'feature-thumb responsivearea';
+} else {
+    $post_classes[] = 'responsivearea';
 }
 
 ?>

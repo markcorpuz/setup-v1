@@ -11,12 +11,12 @@
 .main-navigation a {
 	display: block;
 	text-decoration: none;
-	font-weight: 500;
+	font-weight: 700;
 	font-size: 1rem;
 	text-transform: uppercase;
 	color: #333;
 
-	@apply @medium/siteheader:text-main-text @large/siteheader:text-medium-text @medium/siteheader:normal-case;
+	@apply text-main-text;
 }
 
 .main-navigation ul {

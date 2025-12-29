@@ -1,12 +1,11 @@
-/*! tailwindcss v4.1.8 | MIT License | https://tailwindcss.com */
-/*!
+/*
 	Theme Name:   SETUP
 	Theme URI:    https://setup.basestructure.com/base
 	Description:  Custom theme designed by SmarterWebPackages.com
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.08
+	Version:      1.09
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -22,7 +21,6 @@
     --font-weight-thin: 100;
     --font-weight-extralight: 200;
     --font-weight-normal: 400;
-    --font-weight-bold: 700;
     --tracking-tighter: -0.05em;
     --tracking-tight: -0.025em;
     --default-font-family: var(--font-sans);
@@ -810,21 +808,12 @@ a.wp-block-button__link:hover, a.wp-block-button__link:active {
 .main-navigation a {
   display: block;
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 700;
   font-size: 1rem;
   text-transform: uppercase;
   color: #333;
-  @container siteheader (width >= 48rem) {
-    font-size: var(--text-main-text);
-    line-height: var(--tw-leading, var(--text-main-text--line-height));
-  }
-  @container siteheader (width >= 48rem) {
-    text-transform: none;
-  }
-  @container siteheader (width >= 64rem) {
-    font-size: var(--text-medium-text);
-    line-height: var(--tw-leading, var(--text-medium-text--line-height));
-  }
+  font-size: var(--text-main-text);
+  line-height: var(--tw-leading, var(--text-main-text--line-height));
 }
 .main-navigation ul {
   list-style: none;
@@ -1024,15 +1013,15 @@ nav ul ul .menu-item-has-children .dropdown-menu-toggle, .sidebar .menu-item-has
   margin: 0;
   word-wrap: break-word;
   text-transform: none;
-  font-size: var(--text-medium2x-text);
-  line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  --tw-leading: 1.2;
-  line-height: 1.2;
-  --tw-font-weight: var(--font-weight-bold);
-  font-weight: var(--font-weight-bold);
-  @media (width >= 48rem) {
-    font-size: var(--text-large-text);
-    line-height: var(--tw-leading, var(--text-large-text--line-height));
+  font-size: var(--text-main-text);
+  line-height: var(--tw-leading, var(--text-main-text--line-height));
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium-text);
+    line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  }
+  @container (width >= 48rem) {
+    font-size: var(--text-medium-text);
+    line-height: var(--tw-leading, var(--text-medium-text--line-height));
   }
 }
 .site-description {
@@ -1044,7 +1033,11 @@ nav ul ul .menu-item-has-children .dropdown-menu-toggle, .sidebar .menu-item-has
   line-height: 1.2;
   --tw-font-weight: var(--font-weight-normal);
   font-weight: var(--font-weight-normal);
-  @media (width >= 48rem) {
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium-text);
+    line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  }
+  @container (width >= 48rem) {
     font-size: var(--text-medium-text);
     line-height: var(--tw-leading, var(--text-medium-text--line-height));
   }
@@ -4255,7 +4248,7 @@ details[open] > summary {
 .info {
   grid-area: info;
 }
-.blog article:not(.format-video, .format-image, .feature-thumb) {
+.blog article:not(.format-video, .format-image, .format-aside, .format-status, .format-quote, .format-link, .feature-thumb, .feature-video) {
   border-top: 1px solid #f0f0f0;
   padding-top: var(--spacing-small);
 }
@@ -4297,21 +4290,32 @@ details[open] > summary {
   }
 }
 .blog .title {
-  font-size: var(--text-main-text);
-  line-height: var(--tw-leading, var(--text-main-text--line-height));
+  font-size: var(--text-medium-text);
+  line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
   @container (width >= 48rem) {
-    font-size: var(--text-medium-text);
-    line-height: var(--tw-leading, var(--text-medium-text--line-height));
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
   }
 }
 .blog .video .title {
-  font-size: var(--text-main-text);
-  line-height: var(--tw-leading, var(--text-main-text--line-height));
-  @container (width >= 48rem) {
-    font-size: var(--text-medium-text);
-    line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  font-size: var(--text-medium-text);
+  line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
   }
-  padding-top: 0;
+  @container (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
 }
 .blog .summary {
   padding-top: var(--spacing-tiny);

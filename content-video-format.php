@@ -8,8 +8,42 @@
 if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly.
 }
+
+$feature_thumb = function_exists('get_field') ? get_field('feature_thumb') : null;
+
+$video_id = get_the_ID('video');
+$video_id_url = get_permalink($video_id);
+
+$video_post = get_field('video_post', $video_id); // Get video post (internal)
+$video_source = get_field('video_source', $video_id); // Get video source
+$video_embed = get_field('video_embed', $video_id); // Get video embed
+$video_embed_url = get_post_meta($video_id, 'video_embed', true);
+
+$video_date = get_field('video_date', $video_id); // Get video date
+$video_date_wp = get_the_date( '', $video_id ); // Retrieve the post date for the specific video ID
+$video_title = get_field('video_title', $video_id); // Get video title
+$video_summary = get_field('video_summary', $video_id); // Get video summary
+$video_cta = get_field('video_cta', $video_id); // Get cta
+
+$video_url = get_field('video_url', $video_id); // Get video url
+$video_link = get_field('video_link', $video_id); // Get video link (internal)
+
+$video_thumb = get_field('video_thumb', $video_id); // Get video thumbnail
+
+$video_playon = get_field('video_playon', $video_id);
+$video_linkon = get_field('video_linkon', $video_id);
+$video_options = get_field('video_options', $video_id);
+
+// Prepare post classes
+$post_classes = array();
+if ( ! empty( $feature_thumb ) || has_post_thumbnail() ) {
+    $post_classes[] = 'feature-video responsivearea';
+} else {
+    $post_classes[] = 'responsivearea';
+}
+
 ?>
-<article id="post-<?php the_ID(); ?>" <?php post_class(); ?> <?php generate_do_microdata( 'article' ); ?>>
+<article id="post-<?php the_ID(); ?>" <?php post_class( $post_classes ); ?> <?php generate_do_microdata( 'article' ); ?>>
     <div class="inside-article">
         <?php
         /**
@@ -78,29 +112,6 @@ if ( ! defined( 'ABSPATH' ) ) {
          * @hooked generate_featured_page_header_inside_single - 10
          */
         do_action( 'generate_before_content' );
-
-        $video_id = get_the_ID('video');
-        $video_id_url = get_permalink($video_id);
-
-        $video_post = get_field('video_post', $video_id); // Get video post (internal)
-        $video_source = get_field('video_source', $video_id); // Get video source
-        $video_embed = get_field('video_embed', $video_id); // Get video embed
-        $video_embed_url = get_post_meta($video_id, 'video_embed', true);
-
-        $video_date = get_field('video_date', $video_id); // Get video date
-        $video_date_wp = get_the_date( '', $video_id ); // Retrieve the post date for the specific video ID
-        $video_title = get_field('video_title', $video_id); // Get video title
-        $video_summary = get_field('video_summary', $video_id); // Get video summary
-        $video_cta = get_field('video_cta', $video_id); // Get cta
-
-        $video_url = get_field('video_url', $video_id); // Get video url
-        $video_link = get_field('video_link', $video_id); // Get video link (internal)
-
-        $video_thumb = get_field('video_thumb', $video_id); // Get video thumbnail
-
-        $video_playon = get_field('video_playon', $video_id);
-        $video_linkon = get_field('video_linkon', $video_id);
-        $video_options = get_field('video_options', $video_id);
 
         // DYNAMIC VIDEO SOURCE
 

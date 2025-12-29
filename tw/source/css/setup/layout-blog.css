@@ -1,6 +1,6 @@
 .blog {}
 
-.blog article:not(.format-video, .format-image, .feature-thumb) {
+.blog article:not(.format-video, .format-image, .format-aside, .format-status, .format-quote, .format-link, .feature-thumb, .feature-video) {
 	border-top: 1px solid #f0f0f0;
 	@apply pt-small;
 }
@@ -32,11 +32,10 @@
 .blog a.titlelink {}
 
 .blog .title {
-	@apply text-main-text @medium:text-medium-text;
+	@apply text-medium-text tracking-tight @medium:text-medium2x-text @medium/responsivearea:text-medium2x-text;
 }
 	.blog .video .title {
-		@apply text-main-text @medium:text-medium-text;
-		padding-top: 0;
+		@apply text-medium-text tracking-tight @medium:text-medium2x-text @medium/responsivearea:text-medium2x-text;
 	}
 
 .blog .summary {

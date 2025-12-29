@@ -17,14 +17,14 @@
 	word-wrap: break-word;
 	text-transform: none;
 
-	@apply text-medium2x-text md:text-large-text font-bold leading-[1.2];
+	@apply text-main-text @medium:text-medium-text @medium/responsivearea:text-medium-text;
 }
 
 .site-description {
 	margin: 0;
 	text-transform: none;
 
-	@apply text-main-text md:text-medium-text font-normal leading-[1.2];
+	@apply text-main-text font-normal leading-[1.2] @medium:text-medium-text @medium/responsivearea:text-medium-text;
 }
 
 .site-logo {

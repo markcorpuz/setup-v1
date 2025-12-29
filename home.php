@@ -21,68 +21,58 @@ get_header(); ?>
              */
             do_action( 'generate_before_main_content' );
 
-            // Custom query to include both posts and video custom post type
-            $paged = ( get_query_var( 'paged' ) ) ? absint( get_query_var( 'paged' ) ) : 1;
+            if ( generate_has_default_loop() ) {
+                if ( have_posts() ) :
 
-            $args = [
-                'post_type' => ['post', 'video'],
-                'posts_per_page' => 9,
-                'paged' => $paged,
-            ];
+                    /**
+                     * generate_archive_title hook.
+                     *
+                     * @since 0.1
+                     *
+                     * @hooked generate_archive_title - 10
+                     */
+                    do_action( 'generate_archive_title' );
 
-            $combined_query = new WP_Query( $args );
+                    /**
+                     * generate_before_loop hook.
+                     *
+                     * @since 3.1.0
+                     */
+                    do_action( 'generate_before_loop', 'archive' );
 
-            if ( $combined_query->have_posts() ) :
+                    ?><section class="blog-loop"><?php
 
-                /**
-                 * generate_archive_title hook.
-                 *
-                 * @since 0.1
-                 *
-                 * @hooked generate_archive_title - 10
-                 */
-                do_action( 'generate_archive_title' );
+                    while ( have_posts() ) :
 
-                /**
-                 * generate_before_loop hook.
-                 *
-                 * @since 3.1.0
-                 */
-                do_action( 'generate_before_loop', 'archive' );
+                        the_post();
 
-                ?><div class="blog-loop"><?php
+                        if ( 'video' === get_post_type() ) {
+                            generate_do_template_part( 'video-archive' );
+                        } elseif ( has_post_format( 'video' ) ) {
+                            generate_do_template_part( 'video-format' );
+                        } elseif ( has_post_format( 'aside' ) ) {
+                            generate_do_template_part( 'aside-format' );
+                        } else {
+                            generate_do_template_part( 'feature-archive' );
+                        }
 
-                while ( $combined_query->have_posts() ) :
-                    $combined_query->the_post();
+                    endwhile;
 
-                    if ( 'video' === get_post_type() ) {
-                        generate_do_template_part( 'video-archive' );
-                    } elseif ( has_post_format( 'video' ) ) {
-                        remove_action( 'generate_after_entry_title', 'generate_post_meta' );
-                        generate_do_template_part( 'video-format' );
-                    } elseif ( has_post_format( 'aside' ) ) {
-                        generate_do_template_part( 'aside-format' );
-                    } else {
-                        generate_do_template_part( 'feature-archive' );
-                    }
+                    ?></section><?php
 
-                endwhile;
+                    /**
+                     * generate_after_loop hook.
+                     *
+                     * @since 2.3
+                     */
+                    do_action( 'generate_after_loop', 'archive' );
 
-                ?></div><?php
+                else :
 
-                /**
-                 * generate_after_loop hook.
-                 *
-                 * @since 2.3
-                 */
-                do_action( 'generate_after_loop', 'archive' );
+                    generate_do_template_part( 'none' );
 
-            else :
-                generate_do_template_part( 'none' );
-            endif;
-
-            // Reset post data
-            wp_reset_postdata();
+                endif;
+            }
 
             /**
              * generate_after_main_content hook.
