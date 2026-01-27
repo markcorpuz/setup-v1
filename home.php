@@ -40,25 +40,17 @@ get_header(); ?>
                      */
                     do_action( 'generate_before_loop', 'archive' );
 
-                    ?><section class="blog-loop"><?php
-
                     while ( have_posts() ) :
 
                         the_post();
 
                         if ( 'video' === get_post_type() ) {
                             generate_do_template_part( 'video-archive' );
-                        } elseif ( has_post_format( 'video' ) ) {
-                            generate_do_template_part( 'video-format' );
-                        } elseif ( has_post_format( 'aside' ) ) {
-                            generate_do_template_part( 'aside-format' );
                         } else {
-                            generate_do_template_part( 'feature-archive' );
+                            generate_do_template_part( 'archive' );
                         }
 
                     endwhile;
-
-                    ?></section><?php
 
                     /**
                      * generate_after_loop hook.

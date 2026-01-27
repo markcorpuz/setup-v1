@@ -1,8 +1,14 @@
 .blog {}
 
+/*
 .blog article:not(.format-video, .format-image, .format-aside, .format-status, .format-quote, .format-link, .feature-thumb, .feature-video) {
 	border-top: 1px solid #f0f0f0;
 	@apply pt-small;
+}
+*/
+
+.blog article {
+	border-top: 1px solid #f0f0f0;
 }
 
 .blog .entry-title {
@@ -21,9 +27,11 @@
 	@apply mt-tiny;
 }
 
+/*
 .blog .blog-loop {
 	@apply grid gap-default @medium:grid-cols-2 @medium:gap-medium @large:grid-cols-3 @large:gap-large;
 }
+*/
 
 .blog .post {}
 
@@ -42,4 +50,10 @@
 	@apply text-small-text pt-tiny;
 }
 
-.blog .media {}
+.blog .media {
+	@apply mb-smaller;
+}
+
+.blog.post-image-below-header.post-image-aligned-center .inside-article .featured-image {
+	@apply mt-0 mb-smaller;
+}

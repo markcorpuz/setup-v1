@@ -128,15 +128,29 @@
 
 .mediainfo.mediafull,
 .mediainfo-mediainfo.mediafull,
-.mediainfo-infomedia {
+.mediainfo-infomedia.mediafull {
 
-	@container contentarea (width >= theme('spacing.large-width')) {
-		grid-template-columns: 1fr 512px 512px 1fr;
+	@container contentarea (width >= theme('spacing.large-width')) and (width < theme('spacing.larger-width')) {
+  		background-color: red;
+  		grid-template-columns: 1fr 512px 512px 1fr;
 		grid-template-areas: 
 			"media media info .";
 	}
-	@container responsivearea (width >= theme('spacing.large-width')) {
-		grid-template-columns: 1fr 512px 512px 1fr;
+	@container contentarea (width >= theme('spacing.larger-width')) {
+		background-color: blue;
+		grid-template-columns: 1fr 640px 640px 1fr;
+		grid-template-areas: 
+			"media media info .";
+	}
+	@container responsivearea (width >= theme('spacing.large-width')) and (width < theme('spacing.larger-width')) {
+  		background-color: red;
+  		grid-template-columns: 1fr 512px 512px 1fr;
+		grid-template-areas: 
+			"media media info .";
+	}
+	@container responsivearea (width >= theme('spacing.larger-width')) {
+		background-color: blue;
+		grid-template-columns: 1fr 640px 640px 1fr;
 		grid-template-areas: 
 			"media media info .";
 	}
@@ -146,13 +160,27 @@
 .infomedia-infomedia.mediafull,
 .infomedia-mediainfo.mediafull {
 
-	@container contentarea (width >= theme('spacing.large-width')) {
-		grid-template-columns: 1fr 512px 512px 1fr;
+	@container contentarea (width >= theme('spacing.large-width')) and (width < theme('spacing.larger-width')) {
+  		background-color: red;
+  		grid-template-columns: 1fr 512px 512px 1fr;
 		grid-template-areas: 
 			". info media media";
 	}
-	@container responsivearea (width >= theme('spacing.large-width')) {
-		grid-template-columns: 1fr 512px 512px 1fr;
+	@container contentarea (width >= theme('spacing.larger-width')) {
+		background-color: blue;
+		grid-template-columns: 1fr 640px 640px 1fr;
+		grid-template-areas: 
+			". info media media";
+	}
+	@container responsivearea (width >= theme('spacing.large-width')) and (width < theme('spacing.larger-width')) {
+  		background-color: red;
+  		grid-template-columns: 1fr 512px 512px 1fr;
+		grid-template-areas: 
+			". info media media";
+	}
+	@container responsivearea (width >= theme('spacing.larger-width')) {
+		background-color: blue;
+		grid-template-columns: 1fr 640px 640px 1fr;
 		grid-template-areas: 
 			". info media media";
 	}

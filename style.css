@@ -5,7 +5,7 @@
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.09
+	Version:      1.10
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -4191,23 +4191,47 @@ details[open] > summary {
 .info {
   grid-area: info;
 }
-.mediainfo.mediafull, .mediainfo-mediainfo.mediafull, .mediainfo-infomedia {
-  @container contentarea (width >= 64rem) {
+.mediainfo.mediafull, .mediainfo-mediainfo.mediafull, .mediainfo-infomedia.mediafull {
+  @container contentarea (width >= 64rem) and (width < 80rem) {
+    background-color: red;
     grid-template-columns: 1fr 512px 512px 1fr;
     grid-template-areas: "media media info .";
   }
-  @container responsivearea (width >= 64rem) {
+  @container contentarea (width >= 80rem) {
+    background-color: blue;
+    grid-template-columns: 1fr 640px 640px 1fr;
+    grid-template-areas: "media media info .";
+  }
+  @container responsivearea (width >= 64rem) and (width < 80rem) {
+    background-color: red;
     grid-template-columns: 1fr 512px 512px 1fr;
+    grid-template-areas: "media media info .";
+  }
+  @container responsivearea (width >= 80rem) {
+    background-color: blue;
+    grid-template-columns: 1fr 640px 640px 1fr;
     grid-template-areas: "media media info .";
   }
 }
 .infomedia.mediafull, .infomedia-infomedia.mediafull, .infomedia-mediainfo.mediafull {
-  @container contentarea (width >= 64rem) {
+  @container contentarea (width >= 64rem) and (width < 80rem) {
+    background-color: red;
     grid-template-columns: 1fr 512px 512px 1fr;
     grid-template-areas: ". info media media";
   }
-  @container responsivearea (width >= 64rem) {
+  @container contentarea (width >= 80rem) {
+    background-color: blue;
+    grid-template-columns: 1fr 640px 640px 1fr;
+    grid-template-areas: ". info media media";
+  }
+  @container responsivearea (width >= 64rem) and (width < 80rem) {
+    background-color: red;
     grid-template-columns: 1fr 512px 512px 1fr;
+    grid-template-areas: ". info media media";
+  }
+  @container responsivearea (width >= 80rem) {
+    background-color: blue;
+    grid-template-columns: 1fr 640px 640px 1fr;
     grid-template-areas: ". info media media";
   }
 }
@@ -4248,9 +4272,8 @@ details[open] > summary {
 .info {
   grid-area: info;
 }
-.blog article:not(.format-video, .format-image, .format-aside, .format-status, .format-quote, .format-link, .feature-thumb, .feature-video) {
+.blog article {
   border-top: 1px solid #f0f0f0;
-  padding-top: var(--spacing-small);
 }
 .blog .entry-title {
   font-size: var(--text-main-text);
@@ -4272,22 +4295,6 @@ details[open] > summary {
 }
 .blog .cat-links {
   margin-top: var(--spacing-tiny);
-}
-.blog .blog-loop {
-  display: grid;
-  gap: var(--spacing-default);
-  @container (width >= 48rem) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  @container (width >= 48rem) {
-    gap: var(--spacing-medium);
-  }
-  @container (width >= 64rem) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-  @container (width >= 64rem) {
-    gap: var(--spacing-large);
-  }
 }
 .blog .title {
   font-size: var(--text-medium-text);
@@ -4321,6 +4328,13 @@ details[open] > summary {
   padding-top: var(--spacing-tiny);
   font-size: var(--text-small-text);
   line-height: var(--tw-leading, var(--text-small-text--line-height));
+}
+.blog .media {
+  margin-bottom: var(--spacing-smaller);
+}
+.blog.post-image-below-header.post-image-aligned-center .inside-article .featured-image {
+  margin-top: calc(var(--spacing) * 0);
+  margin-bottom: var(--spacing-smaller);
 }
 .video .title {
   margin-top: 1rem;
