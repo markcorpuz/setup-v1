@@ -5,7 +5,7 @@
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.10
+	Version:      1.11
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -4272,8 +4272,15 @@ details[open] > summary {
 .info {
   grid-area: info;
 }
-.blog article {
-  border-top: 1px solid #f0f0f0;
+.blog-loop {
+  grid-gap: 1.5rem;
+  display: grid;
+  @container (width >= 48rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @container (width >= 64rem) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 .blog .entry-title {
   font-size: var(--text-main-text);
@@ -4283,6 +4290,9 @@ details[open] > summary {
     line-height: var(--tw-leading, var(--text-medium-text--line-height));
   }
 }
+.blog .entry-content {
+  margin-top: var(--spacing-small);
+}
 .blog .entry-summary {
   margin-top: var(--spacing-small);
   font-size: var(--text-smaller-text);
@@ -4290,8 +4300,8 @@ details[open] > summary {
 }
 .blog .entry-meta {
   margin-top: calc(var(--spacing) * 0);
-  font-size: var(--text-smaller-text);
-  line-height: var(--tw-leading, var(--text-smaller-text--line-height));
+  font-size: var(--text-smallest-text);
+  line-height: var(--tw-leading, var(--text-smallest-text--line-height));
 }
 .blog .cat-links {
   margin-top: var(--spacing-tiny);

@@ -40,6 +40,8 @@ get_header(); ?>
                      */
                     do_action( 'generate_before_loop', 'archive' );
 
+                    ?><div class="blog-loop"><?php
+
                     while ( have_posts() ) :
 
                         the_post();
@@ -51,6 +53,8 @@ get_header(); ?>
                         }
 
                     endwhile;
+
+                    ?></div><?php
 
                     /**
                      * generate_after_loop hook.

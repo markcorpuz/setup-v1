@@ -1,3 +1,8 @@
+.blog-loop {
+	grid-gap: 1.5rem;
+	@apply grid @medium:grid-cols-2 @large:grid-cols-3;
+}
+
 .blog {}
 
 /*
@@ -7,12 +12,14 @@
 }
 */
 
-.blog article {
-	border-top: 1px solid #f0f0f0;
-}
+.blog article {}
 
 .blog .entry-title {
 	@apply text-main-text @medium:text-medium-text;
+}
+
+.blog .entry-content {
+	@apply mt-small;
 }
 
 .blog .entry-summary {
@@ -20,7 +27,7 @@
 }
 
 .blog .entry-meta {
-	@apply text-smaller-text mt-0;
+	@apply text-smallest-text mt-0;
 }
 
 .blog .cat-links {

@@ -13,7 +13,7 @@ $video_id = get_the_ID();
 $video_embed = function_exists('get_field') ? get_field('video_embed', $video_id) : null;
 
 ?>
-<article id="post-<?php the_ID(); ?>" <?php post_class(); ?> <?php generate_do_microdata( 'article' ); ?>>
+<article id="post-<?php the_ID(); ?>" <?php post_class('responsivearea'); ?> <?php generate_do_microdata( 'article' ); ?>>
     <div class="inside-article">
         <?php
         /**
