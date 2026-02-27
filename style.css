@@ -5,7 +5,7 @@
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.11
+	Version:      1.12
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -991,6 +991,7 @@ nav ul ul .menu-item-has-children .dropdown-menu-toggle, .sidebar .menu-item-has
   display: none;
 }
 .paging-navigation .nav-links > * {
+  font-weight: bold;
   padding: 0 5px;
 }
 .paging-navigation .nav-links .current {
@@ -1131,10 +1132,14 @@ footer.entry-meta .byline, footer.entry-meta .posted-on {
   word-wrap: break-word;
 }
 .entry-title {
+  font-weight: 700;
   margin-bottom: 0;
 }
 h1.entry-title {
   padding-top: var(--spacing-edges);
+}
+.page-title {
+  font-weight: 700;
 }
 .author .page-header .page-title {
   display: flex;
@@ -4272,6 +4277,70 @@ details[open] > summary {
 .info {
   grid-area: info;
 }
+.archive .entry-title, .blog .entry-title {
+  font-size: var(--text-main-text);
+  line-height: var(--tw-leading, var(--text-main-text--line-height));
+  @container (width >= 48rem) {
+    font-size: var(--text-medium-text);
+    line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  }
+}
+.archive .entry-content, .blog .entry-content {
+  margin-top: var(--spacing-small);
+}
+.archive .entry-summary, .blog .entry-summary {
+  margin-top: var(--spacing-small);
+  font-size: var(--text-smaller-text);
+  line-height: var(--tw-leading, var(--text-smaller-text--line-height));
+}
+.archive .entry-meta, .blog .entry-meta {
+  margin-top: calc(var(--spacing) * 0);
+  font-size: var(--text-smallest-text);
+  line-height: var(--tw-leading, var(--text-smallest-text--line-height));
+}
+.archive .cat-links, .blog .cat-links {
+  margin-top: var(--spacing-tiny);
+}
+.archive .title, .blog .title {
+  font-size: var(--text-medium-text);
+  line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
+  @container (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
+}
+.archive .video .title,	.blog .video .title {
+  font-size: var(--text-medium-text);
+  line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
+  @container responsivearea (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
+  @container (width >= 48rem) {
+    font-size: var(--text-medium2x-text);
+    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
+  }
+}
+.archive .summary, .blog .summary {
+  padding-top: var(--spacing-tiny);
+  font-size: var(--text-small-text);
+  line-height: var(--tw-leading, var(--text-small-text--line-height));
+}
+.archive .media, .blog .media {
+  margin-bottom: var(--spacing-smaller);
+}
+.archive.post-image-below-header.post-image-aligned-center .inside-article .featured-image, .blog.post-image-below-header.post-image-aligned-center .inside-article .featured-image {
+  margin-top: calc(var(--spacing) * 0);
+  margin-bottom: var(--spacing-smaller);
+}
 .blog-loop {
   grid-gap: 1.5rem;
   display: grid;
@@ -4281,70 +4350,6 @@ details[open] > summary {
   @container (width >= 64rem) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-}
-.blog .entry-title {
-  font-size: var(--text-main-text);
-  line-height: var(--tw-leading, var(--text-main-text--line-height));
-  @container (width >= 48rem) {
-    font-size: var(--text-medium-text);
-    line-height: var(--tw-leading, var(--text-medium-text--line-height));
-  }
-}
-.blog .entry-content {
-  margin-top: var(--spacing-small);
-}
-.blog .entry-summary {
-  margin-top: var(--spacing-small);
-  font-size: var(--text-smaller-text);
-  line-height: var(--tw-leading, var(--text-smaller-text--line-height));
-}
-.blog .entry-meta {
-  margin-top: calc(var(--spacing) * 0);
-  font-size: var(--text-smallest-text);
-  line-height: var(--tw-leading, var(--text-smallest-text--line-height));
-}
-.blog .cat-links {
-  margin-top: var(--spacing-tiny);
-}
-.blog .title {
-  font-size: var(--text-medium-text);
-  line-height: var(--tw-leading, var(--text-medium-text--line-height));
-  --tw-tracking: var(--tracking-tight);
-  letter-spacing: var(--tracking-tight);
-  @container responsivearea (width >= 48rem) {
-    font-size: var(--text-medium2x-text);
-    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  }
-  @container (width >= 48rem) {
-    font-size: var(--text-medium2x-text);
-    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  }
-}
-.blog .video .title {
-  font-size: var(--text-medium-text);
-  line-height: var(--tw-leading, var(--text-medium-text--line-height));
-  --tw-tracking: var(--tracking-tight);
-  letter-spacing: var(--tracking-tight);
-  @container responsivearea (width >= 48rem) {
-    font-size: var(--text-medium2x-text);
-    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  }
-  @container (width >= 48rem) {
-    font-size: var(--text-medium2x-text);
-    line-height: var(--tw-leading, var(--text-medium2x-text--line-height));
-  }
-}
-.blog .summary {
-  padding-top: var(--spacing-tiny);
-  font-size: var(--text-small-text);
-  line-height: var(--tw-leading, var(--text-small-text--line-height));
-}
-.blog .media {
-  margin-bottom: var(--spacing-smaller);
-}
-.blog.post-image-below-header.post-image-aligned-center .inside-article .featured-image {
-  margin-top: calc(var(--spacing) * 0);
-  margin-bottom: var(--spacing-smaller);
 }
 .video .title {
   margin-top: 1rem;

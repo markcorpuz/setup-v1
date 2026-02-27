@@ -25,12 +25,6 @@ $video_embed = function_exists('get_field') ? get_field('video_embed', $video_id
          */
         do_action( 'generate_before_content' );
 
-        /**
-         * open "info"
-         * 
-         */
-        ?><div class="info"><?php
-
         // Display video embed if available
         if ( ! empty( $video_embed ) ) :
             ?>
@@ -39,6 +33,12 @@ $video_embed = function_exists('get_field') ? get_field('video_embed', $video_id
             </div></div>
             <?php
         endif;
+
+        /**
+         * open "info"
+         * 
+         */
+        ?><div class="info"><?php
 
         if ( generate_show_entry_header() ) :
             ?>

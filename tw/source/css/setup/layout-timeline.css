@@ -1,0 +1,18 @@
+.site-main {
+	max-width: 770px;
+}
+
+.blog-loop {
+	grid-gap: 1.5rem;
+	@apply grid @medium:grid-cols-1 @large:grid-cols-1;
+}
+
+.blog-loop article {
+	background-color: #fff;
+	border: 1px solid #eee;
+	border-radius: 1rem;
+}
+
+.blog-loop .inside-article {
+	@apply p-edges;
+}

@@ -64,11 +64,16 @@ footer.entry-meta .posted-on {
 }
 
 .entry-title {
+	font-weight: 700;
 	margin-bottom: 0;
 }
 
 h1.entry-title {
 	@apply pt-edges;
+}
+
+.page-title {
+	font-weight: 700;
 }
 
 .author .page-header .page-title {

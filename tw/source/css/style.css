@@ -24,7 +24,7 @@
 
 /* NAVIGATION */
 @import "./gp/08-sidebarnavigation";
-@import "./gp/09-postnavigation";
+@import "./setup/postnavigation";
 
 /* HEADER */
 @import "./setup/header";
@@ -79,7 +79,8 @@
 @import "./setup/layout-mediainfo";
 @import "./setup/layout-iconinfo";
 @import "./setup/layout-feature";
-@import "./setup/layout-blog";
+@import "./setup/layout-archive";
+@import "./setup/layout-grid";
 
 /* VIDEO */
 @import "./setup-video/layout-video";

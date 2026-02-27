@@ -1,0 +1,4 @@
+.blog-loop {
+	grid-gap: 1.5rem;
+	@apply grid @medium:grid-cols-2 @large:grid-cols-3;
+}
