@@ -81,6 +81,8 @@
 @import "./setup/layout-feature";
 @import "./setup/layout-archive";
 @import "./setup/layout-grid";
+@import "./setup/layout-timeline";
+@import "./setup/layout-extend";
 
 /* VIDEO */
 @import "./setup-video/layout-video";

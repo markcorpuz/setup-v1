@@ -5,7 +5,7 @@
 	Author:       Mark Corpuz
 	Author URI:   https://markcorpuz.com
 	Template:     generatepress
-	Version:      1.12
+	Version:      1.13
 */
 @layer properties;
 @layer theme, base, components, utilities;
@@ -4351,8 +4351,52 @@ details[open] > summary {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+.timeline .content-area {
+  background-color: #eee;
+}
+.timeline .site-main {
+  background-color: transparent;
+  max-width: 770px;
+}
+.timeline .blog-loop {
+  grid-gap: 1.5rem;
+  display: grid;
+  @container (width >= 48rem) {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  @container (width >= 64rem) {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}
+.timeline .blog-loop article {
+  background-color: #fff;
+  border: 1px solid #eee;
+}
+.timeline .blog-loop .inside-article {
+  padding: var(--spacing-edges);
+}
+.overhead {
+  font-size: var(--text-smaller-text);
+  line-height: var(--tw-leading, var(--text-smaller-text--line-height));
+}
+.video-section {
+  background-color: #eee;
+  padding: 1rem;
+  margin-left: calc( -100vw / 2 + 100% / 2);
+  margin-right: calc( -100vw / 2 + 100% / 2);
+  max-width: 100vw;
+  width: auto;
+  padding: var(--spacing-edges);
+}
+.video-section .inside-section {
+  padding: 1rem;
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 770px;
+  background-color: var(--color-white);
+  padding: var(--spacing-edges);
+}
 .video .title {
-  margin-top: 1rem;
   font-size: var(--text-main-text);
   line-height: var(--tw-leading, var(--text-main-text--line-height));
   @container (width >= 48rem) {
@@ -4360,9 +4404,31 @@ details[open] > summary {
     line-height: var(--tw-leading, var(--text-medium-text--line-height));
   }
 }
+.single .video .title {
+  font-size: var(--text-medium3x-text);
+  line-height: var(--tw-leading, var(--text-medium3x-text--line-height));
+  --tw-tracking: var(--tracking-tighter);
+  letter-spacing: var(--tracking-tighter);
+  @container (width >= 48rem) {
+    font-size: var(--text-large-text);
+    line-height: var(--tw-leading, var(--text-large-text--line-height));
+  }
+  @container (width >= 64rem) {
+    font-size: var(--text-larger-text);
+    line-height: var(--tw-leading, var(--text-larger-text--line-height));
+  }
+}
 .video .summary {
   font-size: var(--text-small-text);
   line-height: var(--tw-leading, var(--text-small-text--line-height));
+}
+.single .video .summary {
+  font-size: var(--text-main-text);
+  line-height: var(--tw-leading, var(--text-main-text--line-height));
+  @container (width >= 48rem) {
+    font-size: var(--text-medium-text);
+    line-height: var(--tw-leading, var(--text-medium-text--line-height));
+  }
 }
 .video .meta {
   display: flex;
@@ -4429,6 +4495,92 @@ details[open] > summary {
   width: 100%;
   height: 100%;
   aspect-ratio: 16 / 9;
+}
+lite-youtube button, input[type="button"], input[type="reset"], input[type="submit"] {
+  &:hover {
+    @media (hover: hover) {
+      background-color: transparent;
+    }
+  }
+}
+lite-youtube {
+  background-color: #000;
+  position: relative;
+  display: block;
+  contain: content;
+  background-position: center center;
+  background-size: cover;
+  cursor: pointer;
+  width: 100%;
+}
+lite-youtube::before {
+  content: attr(data-title);
+  display: block;
+  position: absolute;
+  top: 0;
+  background-image: linear-gradient(180deg, rgb(0 0 0 / 67%) 0%, rgb(0 0 0 / 54%) 14%, rgb(0 0 0 / 15%) 54%, rgb(0 0 0 / 5%) 72%, rgb(0 0 0 / 0%) 94%);
+  height: 99px;
+  width: 100%;
+  font-family: "YouTube Noto", Roboto, Arial, Helvetica, sans-serif;
+  color: hsl(0deg 0% 93%);
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+  font-size: 18px;
+  padding: 25px 20px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
+lite-youtube:hover::before {
+  color: white;
+}
+lite-youtube::after {
+  content: "";
+  display: block;
+  padding-bottom: calc(100% / (16 / 9));
+}
+lite-youtube > iframe {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 0;
+}
+lite-youtube > .lty-playbtn {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: no-repeat center / 68px 48px;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="red"/><path d="M45 24 27 14v20" fill="white"/></svg>');
+  position: absolute;
+  cursor: pointer;
+  z-index: 1;
+  filter: grayscale(100%);
+  transition: filter 0.1s cubic-bezier(0, 0, 0.2, 1);
+  border: 0;
+  opacity: 70%;
+}
+lite-youtube:hover > button.lty-playbtn, lite-youtube button.lty-playbtn:focus, lite-youtube:hover > .lty-playbtn, lite-youtube .lty-playbtn:focus {
+  filter: none;
+  opacity: 100%;
+}
+lite-youtube.lyt-activated {
+  cursor: unset;
+}
+lite-youtube.lyt-activated::before, lite-youtube.lyt-activated > .lty-playbtn {
+  opacity: 0;
+  pointer-events: none;
+}
+.lyt-visually-hidden {
+  clip: rect(0 0 0 0);
+  -webkit-clip-path: inset(50%);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
 }
 .video .iconinfo {
   display: flex;

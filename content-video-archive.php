@@ -9,8 +9,23 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly.
 }
 
-$video_id = get_the_ID();
-$video_embed = function_exists('get_field') ? get_field('video_embed', $video_id) : null;
+$video_id    = get_the_ID();
+$video_embed = function_exists( 'get_field' ) ? get_field( 'video_embed', $video_id ) : null;
+
+// Resolve YouTube ID and thumbnail for lite-youtube-embed
+$yt_id       = ! empty( $video_embed ) ? setup_extract_youtube_id( $video_embed ) : '';
+$thumb_style = '';
+
+if ( ! empty( $yt_id ) ) {
+    // Priority 1: video_thumb ACF field
+    $video_thumb = function_exists( 'get_field' ) ? get_field( 'video_thumb', $video_id ) : null;
+    if ( ! empty( $video_thumb ) && ! empty( $video_thumb['url'] ) ) {
+        $thumb_style = ' style="background-image: url(\'' . esc_url( $video_thumb['url'] ) . '\')"';
+    }
+    // Priority 2 (no video_thumb): lite-youtube-embed auto-pulls from YouTube CDN
+    // GP featured image suppression is handled centrally in functions.php
+    // via the generate_featured_image_output filter — no remove_action needed here.
+}
 
 ?>
 <article id="post-<?php the_ID(); ?>" <?php post_class('responsivearea'); ?> <?php generate_do_microdata( 'article' ); ?>>
@@ -25,12 +40,12 @@ $video_embed = function_exists('get_field') ? get_field('video_embed', $video_id
          */
         do_action( 'generate_before_content' );
 
-        // Display video embed if available
-        if ( ! empty( $video_embed ) ) :
+        // Display lite-youtube facade if a valid YouTube ID was found
+        if ( ! empty( $yt_id ) ) :
             ?>
-            <div class="media"><div class="embed">
-                <?php echo $video_embed; ?>
-            </div></div>
+            <div class="media">
+                <lite-youtube videoid="<?php echo esc_attr( $yt_id ); ?>"<?php echo $thumb_style; ?> title="<?php echo esc_attr( get_the_title() ); ?>"></lite-youtube>
+            </div>
             <?php
         endif;
 
@@ -39,6 +54,12 @@ $video_embed = function_exists('get_field') ? get_field('video_embed', $video_id
          * 
          */
         ?><div class="info"><?php
+
+        /**
+         * setup_overhead hook
+         *
+         */
+        do_action( 'setup_overhead' );
 
         if ( generate_show_entry_header() ) :
             ?>

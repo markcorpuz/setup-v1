@@ -23,9 +23,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 
         /**
          * open "info"
-         * 
+         *
          */
         ?><div class="info"><?php
+
+        /**
+         * setup_overhead hook
+         *
+         */
+        do_action( 'setup_overhead' );
 
         if ( generate_show_entry_header() ) :
             ?>
